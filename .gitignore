@@ -9,3 +9,4 @@ data/og.log
 .DS_Store
 __pycache__/
 data/down.json
+data/memory.json

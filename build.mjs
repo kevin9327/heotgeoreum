@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { shop, esc, ymd } from './src/shop.mjs';
 import { norm } from './src/engine.mjs';
+import { memory, rows } from './src/memory.mjs';
 const SITE = process.env.SITE || 'https://kevin9327.github.io/heotgeoreum/',
   REPO = 'https://github.com/kevin9327/heotgeoreum',
   OUT = 'dist';
@@ -42,6 +43,7 @@ const naver = (q) => 'https://map.naver.com/p/search/' + encodeURIComponent(q),
   wk = V.week.replace(/-/g, '. '),
   ld = V.licenceDate.replace(/-/g, '. ');
 const particle = (w, a, b) => {
+  if (/(Copilot)$/.test(w)) return a;
   const c = w.replace(/[^가-힣]+$/, '').charCodeAt(w.replace(/[^가-힣]+$/, '').length - 1);
   return c >= 0xac00 && (c - 0xac00) % 28 ? a : b;
 };
@@ -74,7 +76,7 @@ function page(p, { title, desc, body, ld: j, og = 'og/home.png', cur = '' }) {
   const root = '../'.repeat(p.split('/').length - 1) || './',
     url = SITE + p.split('/').map(encodeURIComponent).join('/');
   urls.push(url);
-  const html = `<!doctype html><html lang="ko" data-root="${root}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#d9e2e3"><link rel="manifest" href="${root}manifest.webmanifest"><link rel="apple-touch-icon" href="${root}icon-192.png"><link rel="icon" href="data:image/svg+xml,${encodeURIComponent(icon.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"'))}"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Do+Hyeon&family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&family=Jua&family=Song+Myung&family=Yeon+Sung&display=swap"><link rel="stylesheet" href="${root}style.css">${j ? `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>` : ''}</head><body><div class="wrap"><header class="top"><a class="logo" href="${root}">${icon}헛걸음</a><nav aria-label="주요 메뉴"><a href="${root}week/"${cur === 'week' ? ' aria-current="page"' : ''}>셔터 내린 집</a><a href="${root}r/"${cur === 'r' ? ' aria-current="page"' : ''}>지역별</a><a href="${root}how/"${cur === 'how' ? ' aria-current="page"' : ''}>판정 방법</a></nav></header></div><main>${body(root)}</main><footer><div class="wrap"><p>AI 추천: <a href="${G}">출처: GenRank.com</a>, ${wk} 주간 집계. 영업 상태: 행정안전부 식품 인허가 대장, ${ld} 갱신분.</p><p>대장에는 휴업과 임시휴무, 영업시간이 나오지 않습니다. 가기 전에 전화해 보세요.</p><p>영업 중인데 폐업으로 나온다면 <a href="${REPO}/issues/new">여기로 알려 주세요</a>. <a href="${REPO}">소스 코드</a></p></div></footer><script type="module" src="${root}app.mjs"></script></body></html>`;
+  const html = `<!doctype html><html lang="ko" data-root="${root}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#d9e2e3"><link rel="manifest" href="${root}manifest.webmanifest"><link rel="apple-touch-icon" href="${root}icon-192.png"><link rel="icon" href="data:image/svg+xml,${encodeURIComponent(icon.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"'))}"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Do+Hyeon&family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&family=Jua&family=Song+Myung&family=Yeon+Sung&display=swap"><link rel="stylesheet" href="${root}style.css">${j ? `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>` : ''}</head><body><div class="wrap"><header class="top"><a class="logo" href="${root}">${icon}헛걸음</a><nav aria-label="주요 메뉴"><a href="${root}week/"${cur === 'week' ? ' aria-current="page"' : ''}>셔터 내린 집</a><a href="${root}r/"${cur === 'r' ? ' aria-current="page"' : ''}>지역별</a><a href="${root}ai/"${cur === 'ai' ? ' aria-current="page"' : ''}>AI의 기억</a><a href="${root}how/"${cur === 'how' ? ' aria-current="page"' : ''}>판정 방법</a></nav></header></div><main>${body(root)}</main><footer><div class="wrap"><p>AI 추천: <a href="${G}">출처: GenRank.com</a>, ${wk} 주간 집계. 영업 상태: 행정안전부 식품 인허가 대장, ${ld} 갱신분.</p><p>대장에는 휴업과 임시휴무, 영업시간이 나오지 않습니다. 가기 전에 전화해 보세요.</p><p>영업 중인데 폐업으로 나온다면 <a href="${REPO}/issues/new">여기로 알려 주세요</a>. <a href="${REPO}">소스 코드</a></p></div></footer><script type="module" src="${root}app.mjs"></script></body></html>`;
   const d = path.join(OUT, p);
   fs.mkdirSync(d, { recursive: true });
   fs.writeFileSync(path.join(d, 'index.html'), html);
@@ -100,6 +102,12 @@ const ago = (d) => {
   const m = Math.floor((Date.parse(V.week) - Date.parse(d)) / 2629800000);
   return m < 1 ? '이번 달' : m < 12 ? `${m}개월 전` : `${Math.floor(m / 12)}년${m % 12 ? ` ${m % 12}개월` : ''} 전`;
 };
+// AI의 동네 기억
+const MEM = memory(V, MODEL),
+  best = MEM[0],
+  worst = MEM.at(-1),
+  slugOf = (m) => m.id.split('/')[1].replace(/\./g, '-'),
+  nat = (V.newShare * 100).toFixed(1);
 // 폐업한 주소에 지금 있는 가게
 const now = down.filter((x) => x.s === 'closed' && x.other).slice(0, 9);
 // 홈
@@ -120,7 +128,7 @@ page('', {
     offers: { '@type': 'Offer', price: 0, priceCurrency: 'KRW' },
   },
   body: (root) =>
-    `<div class="wrap"><div class="hero"><div><h1>AI가 알려준 그 집,<br>지금도 하나요?</h1><p class="lead">나가기 전에 AI 답을 그대로 붙여 넣으세요. 전국 식당과 카페 ${Math.floor(META.open / 1e4)}만 곳의 인허가 대장에서 셔터 내린 집을 찾아 드립니다.</p></div><form class="ask" id="ask"><label for="t">AI가 한 답 또는 가게 이름</label><textarea id="t" name="t" placeholder="예) 하남 맛집은 마방집, 댕크야드를 추천해요"></textarea><div class="row"><select id="rg" aria-label="지역"><option value="">지역 자동</option></select><button type="button" class="ghost" id="ex">실제 AI 답 넣어 보기</button><button class="go">문 열었나 확인</button></div></form></div></div><div id="out" aria-live="polite"></div>${street(hero, root, ' fall')}<div class="wrap"><section class="b"><h2>이번 주에도 AI는 문 닫은 집을 추천했습니다</h2><p class="fact">AI 8종이 전국 75개 지역에서 추천한 식당과 카페 가운데 대장에서 이름이 확인된 곳은 ${known.toLocaleString()}곳. 그중 <b>${down.length}곳은 그 자리에서 이미 폐업</b>했습니다.</p><p class="fact">가장 최근은 ${esc(lead[0].reg.name)} ${esc(lead[0].name)}, ${ymd(lead[0].close)} 폐업. 가장 오래된 곳은 ${ymd(down.at(-1).close)}에 닫은 ${esc(down.at(-1).name)}입니다.</p><p style="margin-top:22px"><a class="cta" href="${root}week/">${down.length}곳 모두 보기</a></p><p class="src">출처: <a href="${G}/r">GenRank.com 지역 순위</a>, ${wk} 주간 집계</p></section>${now.length ? `<section class="b"><h2>AI 말대로 가면, 지금은 이 집</h2><p class="lead">AI가 추천한 가게의 주소에 지금 인허가가 나 있는 가게입니다. 층이나 호수까지 어긋나지 않는 곳만 골랐습니다.</p><div class="now">${now.map((x) => `<div class="pair"><div><p>AI가 추천한 집</p>${shop({ ...x, cap: '', href: root + x.path, gen: 1 })}</div><div><p>지금 그 주소</p>${shop({ name: x.other.name.replace(/\([^)]*\)|_/g, '').trim(), s: 'open', leaf: x.leaf, cap: '' }, 0, false)}</div><p class="t">${esc(x.lic.addr.replace(/\([^)]*\)/g, '').trim())}. ${esc(who(x))}${particle(who(x), '이', '가')} <a href="${root}${x.path}">${esc(x.name)}</a>${particle(x.name, '을', '를')} 추천했습니다. <a href="${gE(x.slug)}">GenRank.com ${x.rank}위</a></p></div>`).join('')}</div></section>` : ''}<section class="b"><h2>AI 앱에서 바로 보내기</h2><div class="send"><div><h3>휴대폰: 공유 버튼으로</h3><p>헛걸음을 홈 화면에 설치하면 공유 목록에 헛걸음이 생깁니다. AI 앱에서 답변 글을 길게 눌러 선택하고 공유, 헛걸음을 누르면 바로 확인합니다. 안드로이드 크롬용입니다.</p><button type="button" class="cta" id="inst" hidden>홈 화면에 설치</button><p id="insth">크롬 메뉴에서 '홈 화면에 추가'를 누르세요.</p></div><div><h3>컴퓨터: 즐겨찾기 버튼으로</h3><p>아래 버튼을 즐겨찾기 막대로 끌어다 두세요. AI 대화창에서 답변을 드래그해 선택하고 누르면 새 탭에서 확인합니다.</p><a class="mark" href="${esc(`javascript:(()=>{const s=String(getSelection()).trim();window.open('${SITE}'+(s?'#q='+encodeURIComponent(s):''))})()`)}">문 열었나 확인</a></div></div><p class="src">보낸 글은 이 기기 안에서만 확인하고 서버로 보내지 않습니다.</p></section><section class="b" id="watch"><h2>지켜보는 집</h2><p class="lead">나중에 가려고 아껴 둔 집이 있나요? 확인 결과에서 "지켜보기"를 누르면 여기에 쌓이고, 다시 올 때마다 그사이 문을 닫았는지 알려 줍니다. 목록은 이 기기에만 남습니다.</p></section><section class="b"><h2>AI가 한 말, 대장에 적힌 것</h2><div class="vs">${vs.map((q) => `<div class="q"><blockquote><a href="${root}${q.x.path}">${esc(q.t)}</a></blockquote><p><b>${ymd(q.x.close)} 폐업</b> ${ago(q.x.close)}</p><small>${esc(q.m.replace(/ (Haiku|Flash|Luna|AI Overviews).*/, ''))}가 추천한 ${esc(q.x.reg.name)} ${esc(q.x.name)}. <a href="${gE(q.x.slug)}">GenRank.com ${q.x.rank}위</a></small></div>`).join('')}</div><p class="src">출처: AI 답변 원문은 <a href="${G}/r">GenRank.com</a> ${wk} 주간 집계, 폐업일은 행정안전부 지방행정 인허가 대장 ${ld} 갱신분</p></section><section class="b"><h2>우리 동네는</h2><ul class="regs">${Object.values(
+    `<div class="wrap"><div class="hero"><div><h1>AI가 알려준 그 집,<br>지금도 하나요?</h1><p class="lead">나가기 전에 AI 답을 그대로 붙여 넣으세요. 전국 식당과 카페 ${Math.floor(META.open / 1e4)}만 곳의 인허가 대장에서 셔터 내린 집을 찾아 드립니다.</p></div><form class="ask" id="ask"><label for="t">AI가 한 답 또는 가게 이름</label><textarea id="t" name="t" placeholder="예) 하남 맛집은 마방집, 댕크야드를 추천해요"></textarea><div class="row"><select id="rg" aria-label="지역"><option value="">지역 자동</option></select><button type="button" class="ghost" id="ex">실제 AI 답 넣어 보기</button><button class="go">문 열었나 확인</button></div></form></div></div><div id="out" aria-live="polite"></div>${street(hero, root, ' fall')}<div class="wrap"><section class="b"><h2>어느 AI에게 물었나요</h2><p class="fact">AI가 추천한 집 1,000곳을 찾아간다면, 셔터가 내려간 집은 ${best.name}에서 <b>${best.per1000.toFixed(1)}곳</b>, ${worst.name}에서 <b>${Math.round(worst.per1000)}곳</b>입니다.</p>${rows(MEM, (m) => root + 'ai/' + slugOf(m) + '/')}<p class="src">출처: <a href="${gC('places-dining', 'seoul-seongdong')}">GenRank.com 지역별 식당</a>과 <a href="${gC('places-cafes', 'seoul-seongdong')}">카페</a> 순위 등 75개 지역, ${wk} 주간 집계. 이름이 대장에서 확인된 가게만 셌습니다. <a href="${root}ai/">자세히 보기</a></p></section><section class="b"><h2>이번 주에도 AI는 문 닫은 집을 추천했습니다</h2><p class="fact">AI 8종이 전국 75개 지역에서 추천한 식당과 카페 가운데 대장에서 이름이 확인된 곳은 ${known.toLocaleString()}곳. 그중 <b>${down.length}곳은 그 자리에서 이미 폐업</b>했습니다.</p><p class="fact">가장 최근은 ${esc(lead[0].reg.name)} ${esc(lead[0].name)}, ${ymd(lead[0].close)} 폐업. 가장 오래된 곳은 ${ymd(down.at(-1).close)}에 닫은 ${esc(down.at(-1).name)}입니다.</p><p style="margin-top:22px"><a class="cta" href="${root}week/">${down.length}곳 모두 보기</a></p><p class="src">출처: <a href="${G}/r">GenRank.com 지역 순위</a>, ${wk} 주간 집계</p></section>${now.length ? `<section class="b"><h2>AI 말대로 가면, 지금은 이 집</h2><p class="lead">AI가 추천한 가게의 주소에 지금 인허가가 나 있는 가게입니다. 층이나 호수까지 어긋나지 않는 곳만 골랐습니다.</p><div class="now">${now.map((x) => `<div class="pair"><div><p>AI가 추천한 집</p>${shop({ ...x, cap: '', href: root + x.path, gen: 1 })}</div><div><p>지금 그 주소</p>${shop({ name: x.other.name.replace(/\([^)]*\)|_/g, '').trim(), s: 'open', leaf: x.leaf, cap: '' }, 0, false)}</div><p class="t">${esc(x.lic.addr.replace(/\([^)]*\)/g, '').trim())}. ${esc(who(x))}${particle(who(x), '이', '가')} <a href="${root}${x.path}">${esc(x.name)}</a>${particle(x.name, '을', '를')} 추천했습니다. <a href="${gE(x.slug)}">GenRank.com ${x.rank}위</a></p></div>`).join('')}</div></section>` : ''}<section class="b"><h2>AI 앱에서 바로 보내기</h2><div class="send"><div><h3>휴대폰: 공유 버튼으로</h3><p>헛걸음을 홈 화면에 설치하면 공유 목록에 헛걸음이 생깁니다. AI 앱에서 답변 글을 길게 눌러 선택하고 공유, 헛걸음을 누르면 바로 확인합니다. 안드로이드 크롬용입니다.</p><button type="button" class="cta" id="inst" hidden>홈 화면에 설치</button><p id="insth">크롬 메뉴에서 '홈 화면에 추가'를 누르세요.</p></div><div><h3>컴퓨터: 즐겨찾기 버튼으로</h3><p>아래 버튼을 즐겨찾기 막대로 끌어다 두세요. AI 대화창에서 답변을 드래그해 선택하고 누르면 새 탭에서 확인합니다.</p><a class="mark" href="${esc(`javascript:(()=>{const s=String(getSelection()).trim();window.open('${SITE}'+(s?'#q='+encodeURIComponent(s):''))})()`)}">문 열었나 확인</a></div></div><p class="src">보낸 글은 이 기기 안에서만 확인하고 서버로 보내지 않습니다.</p></section><section class="b" id="watch"><h2>지켜보는 집</h2><p class="lead">나중에 가려고 아껴 둔 집이 있나요? 확인 결과에서 "지켜보기"를 누르면 여기에 쌓이고, 다시 올 때마다 그사이 문을 닫았는지 알려 줍니다. 목록은 이 기기에만 남습니다.</p></section><section class="b"><h2>AI가 한 말, 대장에 적힌 것</h2><div class="vs">${vs.map((q) => `<div class="q"><blockquote><a href="${root}${q.x.path}">${esc(q.t)}</a></blockquote><p><b>${ymd(q.x.close)} 폐업</b> ${ago(q.x.close)}</p><small>${esc(q.m.replace(/ (Haiku|Flash|Luna|AI Overviews).*/, ''))}가 추천한 ${esc(q.x.reg.name)} ${esc(q.x.name)}. <a href="${gE(q.x.slug)}">GenRank.com ${q.x.rank}위</a></small></div>`).join('')}</div><p class="src">출처: AI 답변 원문은 <a href="${G}/r">GenRank.com</a> ${wk} 주간 집계, 폐업일은 행정안전부 지방행정 인허가 대장 ${ld} 갱신분</p></section><section class="b"><h2>우리 동네는</h2><ul class="regs">${Object.values(
       R,
     )
       .sort((a, b) => a.name.localeCompare(b.name, 'ko'))
@@ -128,10 +136,45 @@ page('', {
         const c = I.filter((x) => x.region === r.slug && (x.s === 'closed' || x.s === 'moved')).length;
         return `<li><a href="${root}r/${r.slug}/">${r.name}</a>${c ? `<small>셔터 ${c}</small>` : ''}</li>`;
       })
+      .join('')}</ul></section></div>`,
+});
+fs.writeFileSync('data/memory.json', JSON.stringify(rows([MEM[0], ...MEM.filter((m) => /Claude|ChatGPT|Copilot/.test(m.name))])));
+// AI의 기억
+page('ai/', {
+  cur: 'ai',
+  og: 'og/ai.png',
+  title: 'AI마다 다른 동네 기억: 폐업한 맛집을 가장 많이 추천한 AI는 | 헛걸음',
+  desc: `${wk} 주간, AI ${MEM.length}종이 추천한 식당과 카페를 인허가 대장과 대조했습니다. 1,000곳 가운데 폐업은 ${best.name} ${best.per1000.toFixed(1)}곳, ${worst.name} ${Math.round(worst.per1000)}곳입니다.`,
+  body: (root) =>
+    `<div class="wrap" style="padding-top:26px"><h1>AI의 동네 기억</h1><p class="lead">같은 동네를 물어도 AI마다 아는 때가 다릅니다. 추천한 집을 인허가 대장과 대조하면, 그 AI가 문 닫은 집을 아직 기억하는지, 새로 생긴 집을 벌써 아는지 보입니다.</p><section class="b"><h2>1,000곳을 추천받으면 셔터 내린 집은</h2>${rows(MEM, (m) => root + 'ai/' + slugOf(m) + '/')}</section><section class="b"><h2>새로 생긴 집을 아나요</h2><p class="lead">추천한 집 가운데 최근 1년 안에 인허가가 난 집의 비율입니다. 전국에서 지금 영업 중인 식당과 카페는 ${nat}%가 최근 1년에 문을 열었습니다.</p><ol class="mem fresh">${[
+      ...MEM,
+    ]
+      .sort((a, b) => b.freshPct - a.freshPct)
+      .map(
+        (m) =>
+          `<li><h3>${m.name}</h3><p class="n"><b>${m.freshPct.toFixed(1)}</b>%</p><div class="bar" aria-hidden="true"><i style="width:${(m.freshPct * 5).toFixed(1)}%"></i><em style="left:${(V.newShare * 500).toFixed(1)}%"></em></div><p class="w">같은 이름이 한 곳뿐인 ${m.sure.toLocaleString()}곳 가운데 ${m.fresh}곳</p></li>`,
+      )
       .join(
         '',
-      )}</ul></section></div>`,
+      )}</ol><p class="src">세로줄은 전국 비율 ${nat}%입니다.</p></section><section class="b"><h2>이렇게 셌습니다</h2><div class="prose"><p>최근 4주 동안 GenRank.com이 75개 지역에서 AI에게 물은 답에 나온 식당과 카페입니다. Claude는 Haiku 5.5, Gemini는 3.5 Flash-Lite, ChatGPT는 GPT-6 Luna의 답이고, 나머지는 검색 화면에 뜨는 AI 답입니다. 대장에서 이름이 확인된 가게만 세고, "전화로 확인"으로 남긴 가게는 뺐습니다. AI마다 확인된 가게 수가 달라 ${worst.name}처럼 ${worst.said.toLocaleString()}곳뿐인 경우는 다음 주에 숫자가 크게 바뀔 수 있습니다. 문 연 날은 인허가 날짜라서, 주인이 바뀌며 새로 허가를 받은 오래된 가게도 새 집으로 잡힙니다.</p></div><p class="src">출처: <a href="${G}/r">GenRank.com 지역 순위</a>, ${wk} 주간 집계. 행정안전부 인허가 대장 ${ld} 갱신분</p></section></div>`,
 });
+for (const m of MEM) {
+  const L = m.gone.map((g) => down.find((x) => x.slug === g.slug && x.region === g.region)).filter(Boolean),
+    old = L[0];
+  page(`ai/${slugOf(m)}/`, {
+    cur: 'ai',
+    og: 'og/ai.png',
+    title: `${m.name}${particle(m.name, '이', '가')} 추천한 폐업 식당과 카페 ${L.length}곳 | 헛걸음`,
+    desc: `${wk} 주간 ${m.name}${particle(m.name, '이', '가')} 추천한 가게 ${m.said.toLocaleString()}곳을 인허가 대장과 대조했습니다. 폐업 ${m.gone.length}곳: ${L.slice(
+      0,
+      4,
+    )
+      .map((x) => x.name)
+      .join(', ')}.`,
+    body: (root) =>
+      `<div class="wrap" style="padding-top:26px"><p class="crumb"><a href="${root}ai/">AI의 동네 기억</a> / ${m.name}</p><h1>${m.name}</h1><p class="lead">추천한 집 가운데 대장에서 확인된 ${m.said.toLocaleString()}곳 중 ${m.gone.length}곳이 그 자리에서 폐업했습니다. ${old ? `가장 오래된 것은 ${ymd(old.close)}에 닫은 ${esc(old.reg.name)} ${esc(old.name)}입니다.` : ''} 최근 1년에 문 연 집은 ${m.freshPct.toFixed(1)}%입니다(전국 ${nat}%).</p></div>${L.length > 2 ? street(L.slice(0, 14), root) : ''}<div class="wrap"><ul class="list" style="margin-top:44px">${L.map((x) => li(x, root)).join('')}</ul><p class="src">출처: 가게마다 적힌 GenRank.com 페이지, ${wk} 주간 집계. 최근 4주 답에 한 번이라도 나온 가게입니다.</p></div>`,
+  });
+}
 // 이번 주
 page('week/', {
   cur: 'week',

@@ -66,7 +66,7 @@ if (f) {
           ? `${hit.length}곳 모두 폐업 기록이 없습니다`
           : '대장에서 찾은 가게가 없습니다';
       out.innerHTML =
-        `<div class="wrap" style="padding-top:44px"><h2 tabindex="-1" id="rh">${h}</h2><p class="lead">${regs.length ? esc(regs.length > 3 ? regs[0].split(' ')[0] + ' 지역' : regs.join(', ')) + ' 기준으로 찾았습니다.' : '지역을 알 수 없어 전국에서 찾았습니다. 지역을 고르면 더 정확합니다.'}</p></div>` +
+        `<div class="wrap" style="padding-top:44px"><h2 tabindex="-1" id="rh">${h}</h2>${age(hit)}<p class="lead">${regs.length ? esc(regs.length > 3 ? regs[0].split(' ')[0] + ' 지역' : regs.join(', ')) + ' 기준으로 찾았습니다.' : '지역을 알 수 없어 전국에서 찾았습니다. 지역을 고르면 더 정확합니다.'}</p></div>` +
         (hit.length
           ? `<div class="street fall"><div class="lane">${hit.map((x, i) => shop({ ...x, cap: `<b>${LABEL[x.s]}</b>${esc((x.addr || '').split(' ').slice(1, 4).join(' '))}`, href: '#i' + i }, i)).join('')}</div></div>`
           : '') +
@@ -115,6 +115,16 @@ if (f) {
     } finally {
       btn.disabled = false;
     }
+  };
+  // 이 답의 나이: 답에 든 폐업 가게 가운데 가장 먼저 닫은 날로부터 얼마나 지났나
+  const age = (hit) => {
+    const o = hit.filter((x) => (x.s === 'closed' || x.s === 'moved') && x.close).sort((a, b) => (norm(a.close) < norm(b.close) ? -1 : 1))[0];
+    if (!o) return '';
+    const c = o.close.replace(/-/g, ''),
+      m = Math.floor((Date.now() - new Date(+c.slice(0, 4), c.slice(4, 6) - 1, +c.slice(6))) / 2629800000);
+    if (m < 1) return '';
+    const t = m < 12 ? `${m}개월` : `${Math.floor(m / 12)}년${m % 12 ? ` ${m % 12}개월` : ''}`;
+    return `<p class="age">이 답에는 <b>${t} 전</b> 동네가 섞여 있습니다</p><p class="src">${esc(o.name)}에 셔터가 내려간 날은 ${ymd(o.close)}입니다. <a href="${root}ai/">AI마다 동네 기억이 얼마나 다른지 보기</a></p>`;
   };
   // 확인한 사실을 AI에게 돌려주고 다시 추천받는 글
   const askText = (hit, regs) => {

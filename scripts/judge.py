@@ -48,8 +48,10 @@ def pub(x):
 
 def judge(name, r, act, byname, byaddr):
     n = norm(name); b = BR.sub('', n); b = b if len(b) >= 2 else n
+    judge.hits = 0
     if len(n) < 2: return 'unknown', '이름이 너무 짧아 대조하지 않았습니다', None, None
     hit = [x for x in act if x[3] == n] or [x for x in act if x[3].startswith(n)] or ([x for x in act if n in x[3]] if len(n) >= 3 else [])
+    judge.hits = len(hit)
     if hit: return 'open', '', max(hit, key=lambda x: x[5] or ''), None
     core = [x for x in act if len(b) >= 3 and b in x[3]]
     cl = sorted((x for x in byname.get(n, []) if x[4] == '폐업' and x[6]), key=lambda x: x[6])
@@ -100,9 +102,11 @@ for rid, ds in docs.items():
                         quotes.append(dict(model=m['name'], text=ln))
             out.append(dict(leaf=d['leafKey'], region=r['slug'], slug=i['slug'], name=i['name'], rank=i['rank'], m4=i['mentions4w'], t4=i['trials4w'],
                             models=sorted((i.get('modelMentions4w') or {}), key=lambda k: k) and [k for k, v in i['modelMentions4w'].items() if v['mentions']],
-                            s=s, why=why, lic=pub(L), other=pub(o), quotes=quotes))
+                            s=s, why=why, hits=judge.hits, lic=pub(L), other=pub(o), quotes=quotes))
 wk = next(iter(docs.values()))[0]
-json.dump(dict(week=wk['weekStart'], windowFrom=wk['windowFrom'], windowTo=wk['windowTo'], licenceDate=max(x[12] for x in ALL), items=out), open(sys.argv[2], 'w'), ensure_ascii=False)
+yago = (dt.date.fromisoformat(wk['weekStart']) - dt.timedelta(365)).isoformat()
+json.dump(dict(week=wk['weekStart'], windowFrom=wk['windowFrom'], windowTo=wk['windowTo'], licenceDate=max(x[12] for x in ALL),
+               newShare=sum(x[4].startswith('영업') and yago <= x[5] <= wk['weekStart'] for x in ALL if x[5]) / sum(x[4].startswith('영업') for x in ALL), items=out), open(sys.argv[2], 'w'), ensure_ascii=False)
 for k, v in sorted(tally.items()): print(k, v)
 for s in ('closed', 'moved'):
     L = sorted((x for x in out if x['s'] == s), key=lambda x: x['lic']['close'], reverse=True); print(s, len(L))

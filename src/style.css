@@ -805,3 +805,96 @@ footer p + p {
 .regs li {
   flex-wrap: wrap;
 }
+
+/* AI의 동네 기억 */
+.mem {
+  list-style: none;
+  padding: 0;
+  margin-top: 26px;
+  border-top: 2px solid var(--ink);
+}
+.mem li {
+  display: grid;
+  grid-template-columns: 9.5em 4.6em 1fr;
+  gap: 4px 20px;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.mem h3 {
+  font-size: 18px;
+}
+.mem .n {
+  color: var(--stop);
+  white-space: nowrap;
+}
+.mem .n b {
+  font:
+    400 34px/1 'Black Han Sans',
+    sans-serif;
+  margin-right: 2px;
+}
+.mem .w {
+  grid-column: 3;
+  color: var(--sub);
+  font-size: 15px;
+}
+.sh {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.sh i {
+  width: 17px;
+  height: 21px;
+  background: linear-gradient(var(--stop) 0 5px, transparent 5px), repeating-linear-gradient(#b9c2c4 0 2px, #7b878a 2px 4px);
+}
+.fresh .n {
+  color: var(--go);
+}
+.bar {
+  position: relative;
+  height: 21px;
+  background: #c6d0cf;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: #e9b949;
+}
+.bar em {
+  position: absolute;
+  top: -5px;
+  bottom: -5px;
+  width: 2px;
+  background: var(--ink);
+}
+.age {
+  font:
+    400 clamp(21px, 3.4vw, 30px)/1.35 'Black Han Sans',
+    sans-serif;
+  margin-top: 12px;
+}
+.age b {
+  font-weight: 400;
+  color: var(--stop);
+}
+@media (max-width: 560px) {
+  .mem li {
+    grid-template-columns: 1fr auto;
+    gap: 8px 14px;
+  }
+  .mem .sh,
+  .mem .bar,
+  .mem .w {
+    grid-column: 1/-1;
+  }
+  .sh i {
+    width: 14px;
+    height: 18px;
+  }
+  .top nav {
+    gap: 13px;
+    font-size: 15px;
+  }
+}

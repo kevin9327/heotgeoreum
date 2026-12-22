@@ -46,6 +46,13 @@ shot(
   ),
   'og/home.png',
 );
+const mem = JSON.parse(fs.readFileSync('data/memory.json'));
+shot(
+  wrap(
+    `<style>.mem{position:absolute;left:64px;right:64px;top:226px;margin:0}.mem li{padding:12px 0;grid-template-columns:270px 130px 1fr}.mem h3{font-size:31px}.mem .n b{font-size:52px}.mem .w{display:none}.sh i{width:13px;height:30px}</style><div class="f"><div class="t">AI 추천 1,000곳 가운데<br>문 닫은 집</div><div class="b">헛걸음</div>${mem}</div>`,
+  ),
+  'og/ai.png',
+);
 const only = process.argv[2] ? +process.argv[2] : 1e9;
 let k = 0;
 for (const x of down) {
