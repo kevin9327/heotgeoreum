@@ -169,13 +169,19 @@ page('', {
 });
 fs.writeFileSync('data/memory.json', JSON.stringify(rows([MEM[0], ...MEM.filter((m) => /Claude|ChatGPT|Copilot/.test(m.name))])));
 // AI의 기억
+// 유통기한이 가장 오래전에 끝난 목록과 그 목록의 GenRank.com 원문
+const oldest = (o) => {
+  const e = o.filter((x) => x.end !== 'never').sort((a, b) => (a.end < b.end ? -1 : 1))[0];
+  return e ? `. 가장 오래 지난 목록은 <a href="${gC(e.leaf, e.region)}">GenRank.com ${R[e.region].name} ${LEAF[e.leaf]}</a>, ${endText(e)}` : '';
+};
+const srcLine = `<p class="src">출처: <a href="${G}/r">GenRank.com 지역별 AI 추천</a>, ${wk} 주간 집계</p>`;
 page('ai/', {
   cur: 'ai',
   og: 'og/ai.png',
   title: 'AI마다 다른 동네 기억: 폐업한 맛집을 가장 많이 추천한 AI는 | 헛걸음',
   desc: `${wk} 주간, AI ${MEM.length}종이 추천한 식당과 카페를 인허가 대장과 대조했습니다. 1,000곳 가운데 폐업은 ${best.name} ${best.per1000.toFixed(1)}곳, ${worst.name} ${Math.round(worst.per1000)}곳입니다.`,
   body: (root) =>
-    `<div class="wrap" style="padding-top:26px"><h1>AI의 동네 기억</h1><p class="lead">같은 동네를 물어도 AI마다 아는 때가 다릅니다. 추천한 집을 인허가 대장과 대조하면, 그 AI가 문 닫은 집을 아직 기억하는지, 새로 생긴 집을 벌써 아는지 보입니다.</p><section class="b"><h2>1,000곳을 추천받으면 셔터 내린 집은</h2>${rows(MEM, (m) => root + 'ai/' + slugOf(m) + '/')}</section><section class="b"><h2>유통기한이 지난 추천 목록</h2><p class="lead">지역과 업종마다 AI가 추천한 목록을 하나로 보고, 문 닫은 집이 하나라도 섞인 목록을 셌습니다.</p><ol class="mem">${MEM.map(
+    `<div class="wrap" style="padding-top:26px"><h1>AI의 동네 기억</h1><p class="lead">같은 동네를 물어도 AI마다 아는 때가 다릅니다. 추천한 집을 인허가 대장과 대조하면, 그 AI가 문 닫은 집을 아직 기억하는지, 새로 생긴 집을 벌써 아는지 보입니다.</p><section class="b"><h2>1,000곳을 추천받으면 셔터 내린 집은</h2>${rows(MEM, (m) => root + 'ai/' + slugOf(m) + '/')}${srcLine}</section><section class="b"><h2>유통기한이 지난 추천 목록</h2><p class="lead">지역과 업종마다 AI가 추천한 목록을 하나로 보고, 문 닫은 집이 하나라도 섞인 목록을 셌습니다.</p><ol class="mem">${MEM.map(
       (m) => {
         const a = EX.filter((e) => e.id === m.id),
           o = a.filter((e) => e.end);
@@ -185,11 +191,11 @@ page('ai/', {
       .sort((x, y) => x.p - y.p)
       .map(
         ({ m, a, o, p }) =>
-          `<li><h3>${m.name}</h3><p class="n"><b>${Math.round(p)}</b>%</p><div class="bar" aria-hidden="true"><i style="width:${p.toFixed(1)}%"></i></div><p class="w">목록 ${a.length}개 가운데 ${o.length}개</p></li>`,
+          `<li><h3>${m.name}</h3><p class="n"><b>${Math.round(p)}</b>%</p><div class="bar" aria-hidden="true"><i style="width:${p.toFixed(1)}%"></i></div><p class="w">목록 ${a.length}개 가운데 ${o.length}개${oldest(o)}</p></li>`,
       )
       .join(
         '',
-      )}</ol></section><section class="b"><h2>새로 생긴 집을 아나요</h2><p class="lead">추천한 집 가운데 최근 1년 안에 인허가가 난 집의 비율입니다. 전국에서 지금 영업 중인 식당과 카페는 ${nat}%가 최근 1년에 문을 열었습니다.</p><ol class="mem fresh">${[
+      )}</ol>${srcLine}</section><section class="b"><h2>새로 생긴 집을 아나요</h2><p class="lead">추천한 집 가운데 최근 1년 안에 인허가가 난 집의 비율입니다. 전국에서 지금 영업 중인 식당과 카페는 ${nat}%가 최근 1년에 문을 열었습니다.</p><ol class="mem fresh">${[
       ...MEM,
     ]
       .sort((a, b) => b.freshPct - a.freshPct)
@@ -199,7 +205,7 @@ page('ai/', {
       )
       .join(
         '',
-      )}</ol><p class="src">세로줄은 전국 비율 ${nat}%입니다.</p></section><section class="b"><h2>이렇게 셌습니다</h2><div class="prose"><p>최근 4주 동안 GenRank.com이 75개 지역에서 AI에게 물은 답에 나온 식당과 카페입니다. Claude는 Haiku 5.5, Gemini는 3.5 Flash-Lite, ChatGPT는 GPT-6 Luna의 답이고, 나머지는 검색 화면에 뜨는 AI 답입니다. 대장에서 이름이 확인된 가게만 세고, "전화로 확인"으로 남긴 가게는 뺐습니다. AI마다 확인된 가게 수가 달라 ${worst.name}처럼 ${worst.said.toLocaleString()}곳뿐인 경우는 다음 주에 숫자가 크게 바뀔 수 있습니다. 문 연 날은 인허가 날짜라서, 주인이 바뀌며 새로 허가를 받은 오래된 가게도 새 집으로 잡힙니다.</p></div><p class="src">출처: <a href="${G}/r">GenRank.com 지역 순위</a>, ${wk} 주간 집계. 행정안전부 인허가 대장 ${ld} 갱신분</p></section></div>`,
+      )}</ol><p class="src">세로줄은 전국 비율 ${nat}%입니다.</p>${srcLine}</section><section class="b"><h2>이렇게 셌습니다</h2><div class="prose"><p>최근 4주 동안 GenRank.com이 75개 지역에서 AI에게 물은 답에 나온 식당과 카페입니다. Claude는 Haiku 5.5, Gemini는 3.5 Flash-Lite, ChatGPT는 GPT-6 Luna의 답이고, 나머지는 검색 화면에 뜨는 AI 답입니다. 대장에서 이름이 확인된 가게만 세고, "전화로 확인"으로 남긴 가게는 뺐습니다. AI마다 확인된 가게 수가 달라 ${worst.name}처럼 ${worst.said.toLocaleString()}곳뿐인 경우는 다음 주에 숫자가 크게 바뀔 수 있습니다. 문 연 날은 인허가 날짜라서, 주인이 바뀌며 새로 허가를 받은 오래된 가게도 새 집으로 잡힙니다.</p></div><p class="src">출처: <a href="${G}/r">GenRank.com 지역 순위</a>, ${wk} 주간 집계. 행정안전부 인허가 대장 ${ld} 갱신분</p></section></div>`,
 });
 for (const m of MEM) {
   const L = m.gone.map((g) => down.find((x) => x.slug === g.slug && x.region === g.region)).filter(Boolean),
