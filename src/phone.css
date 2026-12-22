@@ -1,0 +1,51 @@
+/* 휴대폰(560px 이하) 화면. 입력 칸과 확인 버튼이 390x844 첫 화면에 다 들어오게 맞췄다. */
+.top {
+  gap: 8px 16px;
+}
+.top nav {
+  gap: 15px;
+  width: 100%;
+  order: 3;
+}
+.go {
+  width: 100%;
+  margin: 0;
+}
+.ask .row select {
+  flex: 1 1 55%;
+}
+.shop {
+  width: 196px;
+}
+.shop.w {
+  width: 232px;
+}
+.sign {
+  height: 60px;
+}
+.front {
+  height: 166px;
+}
+section.b {
+  padding-top: 52px;
+}
+.ret .cta {
+  width: 100%;
+}
+.mem li {
+  grid-template-columns: 1fr auto;
+  gap: 8px 14px;
+}
+.mem .sh,
+.mem .bar,
+.mem .w {
+  grid-column: 1/-1;
+}
+.sh i {
+  width: 14px;
+  height: 18px;
+}
+.top nav {
+  gap: 13px;
+  font-size: 15px;
+}

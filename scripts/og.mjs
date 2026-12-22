@@ -37,7 +37,7 @@ const shot = (h, o) => {
 const S = down.filter((x) => x.s === 'closed' && [...x.name].length < 9);
 shot(
   wrap(
-    `<div class="f"><div class="t">AI가 알려준 그 집,<br>지금도 하나요?</div><div class="b">헛걸음</div><div class="lane" style="transform:scale(.99)">${S.slice(
+    `<div class="f"><div class="t">이 AI 맛집 추천,<br>몇 년 전 동네일까?</div><div class="b">헛걸음</div><div class="lane" style="transform:scale(.99)">${S.slice(
       0,
       6,
     )
