@@ -2,6 +2,7 @@ name: 매주 다시 확인
 on:
   schedule:
     - cron: '20 21 * * 0'   # 월요일 06:20 KST, GenRank 주간 집계가 끝난 뒤
+    - cron: '20 21 * * 1'   # 호출 한도로 멈췄으면 화요일에 이어서 받는다
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,9 +21,14 @@ jobs:
           mkdir -p work
           gh release download registry -p registry.csv.gz -D work
           python3 scripts/registry.py work
+      - uses: actions/cache/restore@v4
+        with: { path: work/raw, key: 'raw-${{ github.run_id }}', restore-keys: raw- }
       - name: 이번 주 AI 추천 받기
         env: { GENRANK_PROXY: "${{ vars.GENRANK_PROXY || 'https://opencheck-genrank.vercel.app/api/genrank' }}" }
         run: python3 scripts/collect.py work
+      - uses: actions/cache/save@v4   # 중간에 멈춰도 받은 만큼 남긴다
+        if: always()
+        with: { path: work/raw, key: 'raw-${{ github.run_id }}' }
       - name: 판정하고 사이트 만들기
         run: |
           python3 scripts/judge.py work data/verdict.json > /dev/null

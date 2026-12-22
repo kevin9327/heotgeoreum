@@ -31,7 +31,7 @@ AI가 추천한 식당과 카페를 붙여 넣으면, 전국 인허가 대장에
 
 ## 매주 갱신
 
-[`weekly.yml`](.github/workflows/weekly.yml)이 월요일 아침에 새 주간 집계를 받아 다시 판정하고 배포합니다. 수집이 실패하면 지난주 사이트가 그대로 남습니다.
+[`weekly.yml`](.github/workflows/weekly.yml)이 월요일 아침에 새 주간 집계를 받아 다시 판정하고 배포합니다. 수집이 실패하면 지난주 사이트가 그대로 남고, 하루 호출 한도로 멈추면 다음 실행이 받은 데까지 이어받습니다.
 인허가 대장은 자동으로 받을 수 없어, 내려받은 파일을 [`registry` 릴리스](https://github.com/kevin9327/heotgeoreum/releases/tag/registry)에 올려 갱신합니다. 사이트 아래쪽에 대장 기준일을 적어 둡니다.
 
 ## 브라우저에서 하는 일
