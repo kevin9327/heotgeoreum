@@ -1,5 +1,6 @@
 import { Engine, norm } from './engine.mjs';
 import { shop, esc, ymd } from './shop.mjs';
+import { addSaid, saidLine } from './said.mjs';
 const root = document.documentElement.dataset.root,
   E = new Engine(root + 'data/'),
   $ = (s) => document.querySelector(s);
@@ -57,6 +58,7 @@ if (f) {
         say('가게 이름을 골라내지 못했습니다. 이름만 한 줄에 하나씩 넣어 보세요.');
         return;
       }
+      await addSaid(root + 'data/', E.k.regions, hit);
       const bad = hit.filter((x) => x.s === 'closed' || x.s === 'moved').length;
       const alts =
         bad || hit.some((x) => x.s === 'check') ? await alt(hit.find((x) => x.s === 'closed' || x.s === 'moved' || x.s === 'check')) : null;
@@ -141,7 +143,7 @@ if (f) {
       : '';
   };
   const row = (x, i) =>
-    `<li id="i${i}"><span class="nm">${esc(x.name)}</span><span class="st ${x.s}">${LABEL[x.s]}${x.close && x.s !== 'open' ? ' ' + ymd(x.close) : ''}</span><p>${esc(x.addr || '')}${x.why ? '<br>' + esc(x.why) : ''}${x.other && x.s === 'moved' ? `<br>${esc(x.other.name)}: ${esc(x.other.addr)}` : ''}${x.other && x.s === 'closed' ? `<br>지금 그 주소에는 ${esc(x.other.name)}` : ''}</p><div class="act">${x.s === 'moved' ? `<a href="${naver(x.other.addr + ' ' + x.name)}">옮긴 주소 지도</a>` : `<a href="${naver((x.addr || '').split(' ').slice(0, 2).join(' ') + ' ' + x.name)}">${x.s === 'open' ? '지도에서 길 찾기' : '지도에서 전화번호 보기'}</a>`}${x.known && x.href ? `<a href="${root + x.href}">AI가 뭐라고 했나</a>` : ''}${x.known && x.gen ? `<a href="${x.gen}">GenRank.com ${x.rank}위</a>` : ''}${x.s === 'open' ? `<button type="button" data-w="${i}">지켜보기</button>` : ''}</div></li>`;
+    `<li id="i${i}"><span class="nm">${esc(x.name)}</span><span class="st ${x.s}">${LABEL[x.s]}${x.close && x.s !== 'open' ? ' ' + ymd(x.close) : ''}</span><p>${esc(x.addr || '')}${x.why ? '<br>' + esc(x.why) : ''}${x.other && x.s === 'moved' ? `<br>${esc(x.other.name)}: ${esc(x.other.addr)}` : ''}${x.other && x.s === 'closed' ? `<br>지금 그 주소에는 ${esc(x.other.name)}` : ''}</p>${saidLine(x)}<div class="act">${x.s === 'moved' ? `<a href="${naver(x.other.addr + ' ' + x.name)}">옮긴 주소 지도</a>` : `<a href="${naver((x.addr || '').split(' ').slice(0, 2).join(' ') + ' ' + x.name)}">${x.s === 'open' ? '지도에서 길 찾기' : '지도에서 전화번호 보기'}</a>`}${x.known && x.href ? `<a href="${root + x.href}">AI가 뭐라고 했나</a>` : ''}${x.known && x.gen && !x.said ? `<a href="${x.gen}">GenRank.com ${x.rank}위</a>` : ''}${x.s === 'open' ? `<button type="button" data-w="${i}">지켜보기</button>` : ''}</div></li>`;
   const alt = async (x) => {
     const map = E.k.regions.find((r) => x.addr && r.match.every((m) => x.addr.slice(0, 26).includes(m)));
     if (!map) return '';
@@ -195,8 +197,11 @@ if (f) {
       b = $('#watch');
     if (!b) return;
     b.dataset.empty ??= b.innerHTML;
+    const bk = $('#back');
+    bk.dataset.empty ??= bk.innerHTML;
     if (!w.length) {
       b.innerHTML = b.dataset.empty;
+      bk.innerHTML = bk.dataset.empty;
       return;
     }
     try {
@@ -210,6 +215,8 @@ if (f) {
           was: y.s,
         })),
       );
+      const diff = L.filter((x) => x.s !== x.was);
+      bk.innerHTML = `지켜보는 집 <b>${L.length}곳</b>: ${diff.length ? `${diff.map((x) => `${esc(x.name)} ${LABEL[x.s]}`).join(', ')}, 지난번과 달라졌습니다.` : '지난번 확인한 뒤로 달라진 집이 없습니다.'} <a href="#watch">목록 보기</a>`;
       b.innerHTML = `<h2>지켜보는 집</h2><ul class="list">${L.map((x, i) => `<li><span class="nm">${esc(x.name)}</span><span class="st ${x.s}">${LABEL[x.s]}</span><p>${x.s !== x.was ? '지난번과 달라졌습니다. ' : '지난번과 같습니다. '}${esc(x.addr || '')}</p><div class="act"><button type="button" data-x="${i}">그만 보기</button></div></li>`).join('')}</ul>`;
       b.querySelectorAll('[data-x]').forEach(
         (q) =>

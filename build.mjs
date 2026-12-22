@@ -67,7 +67,18 @@ const known = I.filter((x) => ['open', 'closed', 'moved', 'check'].includes(x.s)
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT + '/data/r', { recursive: true });
 fs.cpSync('data/n', OUT + '/data/n', { recursive: true });
-for (const f of ['engine.mjs', 'shop.mjs', 'app.mjs', 'style.css', 'phone.css', 'sw.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'])
+for (const f of [
+  'said.mjs',
+  'engine.mjs',
+  'shop.mjs',
+  'app.mjs',
+  'style.css',
+  'phone.css',
+  'sw.js',
+  'manifest.webmanifest',
+  'icon-192.png',
+  'icon-512.png',
+])
   fs.copyFileSync('src/' + f, `${OUT}/${f}`);
 if (fs.existsSync('og')) fs.cpSync('og', OUT + '/og', { recursive: true });
 const icon =
@@ -112,6 +123,7 @@ const MEM = memory(V, MODEL),
 // 폐업한 주소에 지금 있는 가게
 const now = down.filter((x) => x.s === 'closed' && x.other).slice(0, 9);
 // 홈
+const fresh30 = down.filter((x) => x.s === 'closed' && Date.parse(V.licenceDate) - Date.parse(x.close) <= 30 * 864e5);
 const lead = down.filter((x) => x.s === 'closed' && [...x.name].length < 13),
   mv = down.filter((x) => x.s === 'moved'),
   hero = [lead[0], lead[1], mv.find((x) => x.name === '을지면옥') || mv[0], ...lead.slice(2, 16)].filter(Boolean);
@@ -129,7 +141,12 @@ page('', {
     offers: { '@type': 'Offer', price: 0, priceCurrency: 'KRW' },
   },
   body: (root) =>
-    `<div class="wrap"><div class="hero"><div><h1>이 AI 맛집 추천,<br>몇 년 전 동네일까요?</h1><p class="lead">AI 답을 그대로 붙여 넣으세요. 전국 식당과 카페 ${Math.floor(META.open / 1e4)}만 곳의 인허가 대장에서 문 닫은 집을 찾아, 이 답이 언제 적 동네를 말하는지 알려 드립니다.</p></div><form class="ask" id="ask"><label for="t">AI가 한 답 또는 가게 이름</label><textarea id="t" name="t" placeholder="예) 하남 맛집은 마방집, 댕크야드를 추천해요"></textarea><div class="row"><select id="rg" aria-label="지역"><option value="">지역 자동</option></select><button type="button" class="ghost" id="ex">실제 AI 답 넣어 보기</button><button class="go">문 열었나 확인</button></div></form></div></div><div id="out" aria-live="polite"></div>${street(hero, root, ' fall')}<div class="wrap"><section class="b"><h2>어느 AI에게 물었나요</h2><p class="fact">AI가 추천한 집 1,000곳을 찾아간다면, 셔터가 내려간 집은 ${best.name}에서 <b>${best.per1000.toFixed(1)}곳</b>, ${worst.name}에서 <b>${Math.round(worst.per1000)}곳</b>입니다.</p>${rows(MEM, (m) => root + 'ai/' + slugOf(m) + '/')}<p class="src">출처: <a href="${gC('places-dining', 'seoul-seongdong')}">GenRank.com 지역별 식당</a>과 <a href="${gC('places-cafes', 'seoul-seongdong')}">카페</a> 순위 등 75개 지역, ${wk} 주간 집계. 이름이 대장에서 확인된 가게만 셌습니다. <a href="${root}ai/">자세히 보기</a></p></section><section class="b"><h2>이번 주에도 AI는 문 닫은 집을 추천했습니다</h2><p class="fact">AI 8종이 전국 75개 지역에서 추천한 식당과 카페 가운데 대장에서 이름이 확인된 곳은 ${known.toLocaleString()}곳. 그중 <b>${down.length}곳은 그 자리에서 이미 폐업</b>했습니다.</p><p class="fact">가장 최근은 ${esc(lead[0].reg.name)} ${esc(lead[0].name)}, ${ymd(lead[0].close)} 폐업. 가장 오래된 곳은 ${ymd(down.at(-1).close)}에 닫은 ${esc(down.at(-1).name)}입니다.</p><p style="margin-top:22px"><a class="cta" href="${root}week/">${down.length}곳 모두 보기</a></p><p class="src">출처: <a href="${G}/r">GenRank.com 지역 순위</a>, ${wk} 주간 집계</p></section>${now.length ? `<section class="b"><h2>AI 말대로 가면, 지금은 이 집</h2><p class="lead">AI가 추천한 가게의 주소에 지금 인허가가 나 있는 가게입니다. 층이나 호수까지 어긋나지 않는 곳만 골랐습니다.</p><div class="now">${now.map((x) => `<div class="pair"><div><p>AI가 추천한 집</p>${shop({ ...x, cap: '', href: root + x.path, gen: 1 })}</div><div><p>지금 그 주소</p>${shop({ name: x.other.name.replace(/\([^)]*\)|_/g, '').trim(), s: 'open', leaf: x.leaf, cap: '' }, 0, false)}</div><p class="t">${esc(x.lic.addr.replace(/\([^)]*\)/g, '').trim())}. ${esc(who(x))}${particle(who(x), '이', '가')} <a href="${root}${x.path}">${esc(x.name)}</a>${particle(x.name, '을', '를')} 추천했습니다. <a href="${gE(x.slug)}">GenRank.com ${x.rank}위</a></p></div>`).join('')}</div></section>` : ''}<section class="b"><h2>AI 앱에서 바로 보내기</h2><div class="send"><div><h3>휴대폰: 공유 버튼으로</h3><p>헛걸음을 홈 화면에 설치하면 공유 목록에 헛걸음이 생깁니다. AI 앱에서 답변 글을 길게 눌러 선택하고 공유, 헛걸음을 누르면 바로 확인합니다. 안드로이드 크롬용입니다.</p><button type="button" class="cta" id="inst" hidden>홈 화면에 설치</button><p id="insth">크롬 메뉴에서 '홈 화면에 추가'를 누르세요.</p></div><div><h3>컴퓨터: 즐겨찾기 버튼으로</h3><p>아래 버튼을 즐겨찾기 막대로 끌어다 두세요. AI 대화창에서 답변을 드래그해 선택하고 누르면 새 탭에서 확인합니다.</p><a class="mark" href="${esc(`javascript:(()=>{const s=String(getSelection()).trim();window.open('${SITE}'+(s?'#q='+encodeURIComponent(s):''))})()`)}">문 열었나 확인</a></div></div><p class="src">보낸 글은 이 기기 안에서만 확인하고 서버로 보내지 않습니다.</p></section><section class="b" id="watch"><h2>지켜보는 집</h2><p class="lead">나중에 가려고 아껴 둔 집이 있나요? 확인 결과에서 "지켜보기"를 누르면 여기에 쌓이고, 다시 올 때마다 그사이 문을 닫았는지 알려 줍니다. 목록은 이 기기에만 남습니다.</p></section><section class="b"><h2>AI가 한 말, 대장에 적힌 것</h2><div class="vs">${vs.map((q) => `<div class="q"><blockquote><a href="${root}${q.x.path}">${esc(q.t)}</a></blockquote><p><b>${ymd(q.x.close)} 폐업</b> ${ago(q.x.close)}</p><small>${esc(q.m.replace(/ (Haiku|Flash|Luna|AI Overviews).*/, ''))}가 추천한 ${esc(q.x.reg.name)} ${esc(q.x.name)}. <a href="${gE(q.x.slug)}">GenRank.com ${q.x.rank}위</a></small></div>`).join('')}</div><p class="src">출처: AI 답변 원문은 <a href="${G}/r">GenRank.com</a> ${wk} 주간 집계, 폐업일은 행정안전부 지방행정 인허가 대장 ${ld} 갱신분</p></section><section class="b"><h2>우리 동네는</h2><ul class="regs">${Object.values(
+    `<div class="wrap"><div class="hero"><div><h1>이 AI 맛집 추천,<br>몇 년 전 동네일까요?</h1><p class="lead">주말에 갈 집을 AI에게 물었다면, 나서기 전에 답을 붙여 넣으세요. 식당과 카페 ${Math.floor(META.open / 1e4)}만 곳의 인허가 대장에서 문 닫은 집을 찾아 드립니다.</p></div><form class="ask" id="ask"><label for="t">AI가 한 답 또는 가게 이름</label><textarea id="t" name="t" placeholder="예) 하남 맛집은 마방집, 댕크야드를 추천해요"></textarea><div class="row"><select id="rg" aria-label="지역"><option value="">지역 자동</option></select><button type="button" class="ghost" id="ex">실제 AI 답 넣어 보기</button><button class="go">문 열었나 확인</button></div></form></div><p class="back" id="back">최근 30일 사이 셔터 내린 추천 맛집 <b>${fresh30.length}곳</b>. ${fresh30
+      .slice(0, 2)
+      .map((x) => `${esc(x.reg.name)} ${esc(x.name)}`)
+      .join(
+        ', ',
+      )} 등. <a href="${root}week/">새로 닫은 집 보기</a></p></div><div id="out" aria-live="polite"></div>${street(hero, root, ' fall')}<div class="wrap"><section class="b"><h2>어느 AI에게 물었나요</h2><p class="fact">AI가 추천한 집 1,000곳을 찾아간다면, 셔터가 내려간 집은 ${best.name}에서 <b>${best.per1000.toFixed(1)}곳</b>, ${worst.name}에서 <b>${Math.round(worst.per1000)}곳</b>입니다.</p>${rows(MEM, (m) => root + 'ai/' + slugOf(m) + '/')}<p class="src">출처: <a href="${gC('places-dining', 'seoul-seongdong')}">GenRank.com 지역별 식당</a>과 <a href="${gC('places-cafes', 'seoul-seongdong')}">카페</a> 순위 등 75개 지역, ${wk} 주간 집계. 이름이 대장에서 확인된 가게만 셌습니다. <a href="${root}ai/">자세히 보기</a></p></section><section class="b"><h2>이번 주에도 AI는 문 닫은 집을 추천했습니다</h2><p class="fact">AI 8종이 전국 75개 지역에서 추천한 식당과 카페 가운데 대장에서 이름이 확인된 곳은 ${known.toLocaleString()}곳. 그중 <b>${down.length}곳은 그 자리에서 이미 폐업</b>했습니다.</p><p class="fact">가장 최근은 ${esc(lead[0].reg.name)} ${esc(lead[0].name)}, ${ymd(lead[0].close)} 폐업. 가장 오래된 곳은 ${ymd(down.at(-1).close)}에 닫은 ${esc(down.at(-1).name)}입니다.</p><p style="margin-top:22px"><a class="cta" href="${root}week/">${down.length}곳 모두 보기</a></p><p class="src">출처: <a href="${G}/r">GenRank.com 지역 순위</a>, ${wk} 주간 집계</p></section>${now.length ? `<section class="b"><h2>AI 말대로 가면, 지금은 이 집</h2><p class="lead">AI가 추천한 가게의 주소에 지금 인허가가 나 있는 가게입니다. 층이나 호수까지 어긋나지 않는 곳만 골랐습니다.</p><div class="now">${now.map((x) => `<div class="pair"><div><p>AI가 추천한 집</p>${shop({ ...x, cap: '', href: root + x.path, gen: 1 })}</div><div><p>지금 그 주소</p>${shop({ name: x.other.name.replace(/\([^)]*\)|_/g, '').trim(), s: 'open', leaf: x.leaf, cap: '' }, 0, false)}</div><p class="t">${esc(x.lic.addr.replace(/\([^)]*\)/g, '').trim())}. ${esc(who(x))}${particle(who(x), '이', '가')} <a href="${root}${x.path}">${esc(x.name)}</a>${particle(x.name, '을', '를')} 추천했습니다. <a href="${gE(x.slug)}">GenRank.com ${x.rank}위</a></p></div>`).join('')}</div></section>` : ''}<section class="b"><h2>AI 앱에서 바로 보내기</h2><div class="send"><div><h3>휴대폰: 공유 버튼으로</h3><p>헛걸음을 홈 화면에 설치하면 공유 목록에 헛걸음이 생깁니다. AI 앱에서 답변 글을 길게 눌러 선택하고 공유, 헛걸음을 누르면 바로 확인합니다. 안드로이드 크롬용입니다.</p><button type="button" class="cta" id="inst" hidden>홈 화면에 설치</button><p id="insth">크롬 메뉴에서 '홈 화면에 추가'를 누르세요.</p></div><div><h3>컴퓨터: 즐겨찾기 버튼으로</h3><p>아래 버튼을 즐겨찾기 막대로 끌어다 두세요. AI 대화창에서 답변을 드래그해 선택하고 누르면 새 탭에서 확인합니다.</p><a class="mark" href="${esc(`javascript:(()=>{const s=String(getSelection()).trim();window.open('${SITE}'+(s?'#q='+encodeURIComponent(s):''))})()`)}">문 열었나 확인</a></div></div><p class="src">보낸 글은 이 기기 안에서만 확인하고 서버로 보내지 않습니다.</p></section><section class="b" id="watch"><h2>지켜보는 집</h2><p class="lead">나중에 가려고 아껴 둔 집이 있나요? 확인 결과에서 "지켜보기"를 누르면 여기에 쌓이고, 다시 올 때마다 그사이 문을 닫았는지 알려 줍니다. 목록은 이 기기에만 남습니다.</p></section><section class="b"><h2>AI가 한 말, 대장에 적힌 것</h2><div class="vs">${vs.map((q) => `<div class="q"><blockquote><a href="${root}${q.x.path}">${esc(q.t)}</a></blockquote><p><b>${ymd(q.x.close)} 폐업</b> ${ago(q.x.close)}</p><small>${esc(q.m.replace(/ (Haiku|Flash|Luna|AI Overviews).*/, ''))}가 추천한 ${esc(q.x.reg.name)} ${esc(q.x.name)}. <a href="${gE(q.x.slug)}">GenRank.com ${q.x.rank}위</a></small></div>`).join('')}</div><p class="src">출처: AI 답변 원문은 <a href="${G}/r">GenRank.com</a> ${wk} 주간 집계, 폐업일은 행정안전부 지방행정 인허가 대장 ${ld} 갱신분</p></section><section class="b"><h2>우리 동네는</h2><ul class="regs">${Object.values(
       R,
     )
       .sort((a, b) => a.name.localeCompare(b.name, 'ko'))
@@ -325,6 +342,17 @@ fs.writeFileSync(
       .map((r) => ({ slug: r.slug, name: r.name, match: match(r), gen: `${G}/r/${r.slug}` })),
   }),
 );
+// 붙여 넣은 답의 가게에 'GenRank에서 이 집을 추천한 AI'를 붙이는 자료
+const AI = Object.values(MODEL);
+fs.mkdirSync(OUT + '/data/a', { recursive: true });
+for (const r of Object.values(R)) {
+  const items = {};
+  for (const x of I.filter((x) => x.region === r.slug).sort((a, b) => b.rank - a.rank)) {
+    const ai = x.models.map((m) => AI.indexOf(MODEL[m])).filter((i) => i >= 0);
+    if (ai.length) items[norm(x.name)] = { ai, rank: x.rank, kind: LEAF[x.leaf], gen: gE(x.slug) };
+  }
+  fs.writeFileSync(`${OUT}/data/a/${r.slug}.json`, JSON.stringify({ week: V.week, ai: AI, items }));
+}
 fs.writeFileSync(OUT + '/data/regions.json', JSON.stringify([...META.sgg].sort((a, b) => a.localeCompare(b, 'ko'))));
 fs.copyFileSync('data/example.json', OUT + '/data/example.json');
 fs.writeFileSync(

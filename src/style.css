@@ -843,3 +843,22 @@ footer p + p {
 .hero h1 {
   font-size: clamp(36px, 9.4vw, 51px);
 }
+/* 첫 화면에서 다시 올 이유: 새로 닫은 집, 또는 내가 지켜보는 집의 변화 */
+.back {
+  margin: 16px 0 0;
+  padding: 11px 0;
+  border-top: 2px solid var(--ink);
+  font-size: 16px;
+}
+.back b,
+.said b {
+  font-weight: 600;
+}
+.list .said {
+  margin-top: 5px;
+  color: var(--ink);
+}
+.said a,
+.back a {
+  display: inline-block;
+}
