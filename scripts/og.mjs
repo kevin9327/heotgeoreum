@@ -7,7 +7,7 @@ import { shop, ymd, esc } from '../src/shop.mjs';
 const CH = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
   tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'og-'));
 const css = fs.readFileSync('src/style.css', 'utf8'),
-  font = (fs.readFileSync('build.mjs', 'utf8').match(/https:\/\/fonts\.googleapis\.com\/css2[^"]+/) || [''])[0];
+  font = (fs.readFileSync('src/head.mjs', 'utf8').match(/https:\/\/fonts\.googleapis\.com\/css2[^"]+/) || [''])[0];
 const down = JSON.parse(fs.readFileSync('data/down.json'));
 fs.mkdirSync('og/s', { recursive: true });
 const wrap = (b) => `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="${font}"><style>${css}
