@@ -76,8 +76,8 @@ export class Engine {
           })
           .then((t) =>
             t.split('\n').map((l) => {
-              const [a, b, c, g, d] = l.split('\t');
-              return { n: a, name: b || a, close: c, g: +g, addr: d };
+              const [a, b, c, g, d, o] = l.split('\t');
+              return { n: a, name: b || a, close: c, g: +g, addr: d, open: o };
             }),
           )
           .catch((e) => {
@@ -244,6 +244,7 @@ export class Engine {
         s: regs.length || p.length < 4 ? 'open' : 'check',
         addr: full(p[0]),
         count: p.length,
+        since: p.length === 1 ? p[0].open : '',
         why: regs.length || p.length < 4 ? '' : `같은 이름의 가게가 전국에 ${p.length}곳 있습니다. 지역을 고르면 정확해집니다.`,
       };
     }
@@ -251,7 +252,7 @@ export class Engine {
       const L = cl[0],
         b = n.replace(BR, ''),
         core = b.length > 2 && b !== n ? (await this.shard(b)).filter((x) => !x.close && R(x) && x.n.startsWith(b)) : [];
-      const o = { ...c, close: L.close, addr: full(L) };
+      const o = { ...c, close: L.close, addr: full(L), since: L.open };
       if (core.length) return { ...o, s: 'check', why: `같은 이름의 다른 지점이 영업 중입니다: ${core[0].name}, ${full(core[0])}` };
       if ((!regs.length && cl.length > 1) || n.length < 3 || ex.length > 12 || cl.length > 3)
         return { ...o, s: 'check', why: '같은 이름의 기록이 여러 건이라 어느 가게인지 확실하지 않습니다.' };

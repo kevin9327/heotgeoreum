@@ -1,6 +1,7 @@
-import { Engine, norm } from './engine.mjs';
+import { Engine } from './engine.mjs';
 import { shop, esc, ymd } from './shop.mjs';
 import { addSaid, saidLine } from './said.mjs';
+import { truth, verdict, clockHtml, runClock } from './clock.mjs';
 const root = document.documentElement.dataset.root,
   E = new Engine(root + 'data/'),
   $ = (s) => document.querySelector(s);
@@ -62,17 +63,24 @@ if (f) {
       const bad = hit.filter((x) => x.s === 'closed' || x.s === 'moved').length;
       const alts =
         bad || hit.some((x) => x.s === 'check') ? await alt(hit.find((x) => x.s === 'closed' || x.s === 'moved' || x.s === 'check')) : null;
-      const h = bad
-        ? `${hit.length}곳 가운데 ${bad}곳은 셔터가 내려갔습니다`
-        : hit.length
-          ? `${hit.length}곳 모두 폐업 기록이 없습니다`
-          : '대장에서 찾은 가게가 없습니다';
+      const h =
+        bad && hit.length === 1
+          ? hit[0].s === 'moved'
+            ? '이 자리는 폐업했고, 다른 주소에서 영업 중입니다'
+            : '이 집은 지금 셔터가 내려가 있습니다'
+          : bad
+            ? `${hit.length}곳 가운데 ${bad}곳은 지금 셔터가 내려가 있습니다`
+            : hit.length
+              ? `${hit.length}곳 모두 폐업 기록이 없습니다`
+              : '대장에서 찾은 가게가 없습니다';
+      const T = truth(hit, E.m.date);
       out.innerHTML =
-        `<div class="wrap" style="padding-top:44px">${age(hit, h)}<p class="lead">${regs.length ? esc(regs.length > 3 ? regs[0].split(' ')[0] + ' 지역' : regs.join(', ')) + ' 기준으로 찾았습니다.' : '지역을 알 수 없어 전국에서 찾았습니다. 지역을 고르면 더 정확합니다.'}</p></div>` +
+        `<div class="wrap" style="padding-top:44px">${top(T, h, hit)}<p class="lead">${regs.length ? esc(regs.length > 3 ? regs[0].split(' ')[0] + ' 지역' : regs.join(', ')) + ' 기준으로 찾았습니다.' : '지역을 알 수 없어 전국에서 찾았습니다. 지역을 고르면 더 정확합니다.'}</p></div>` +
         (hit.length
           ? `<div class="street fall"><div class="lane">${hit.map((x, i) => shop({ ...x, cap: `<b>${LABEL[x.s]}</b>${esc((x.addr || '').split(' ').slice(1, 4).join(' '))}`, href: '#i' + i }, i)).join('')}</div></div>`
           : '') +
-        `<div class="wrap"><ul class="list">${hit.map((x, i) => row(x, i)).join('')}</ul>${un.length ? `<p class="src">대장에서 못 찾은 이름: ${un.map((x) => esc(x.name)).join(', ')}. 간판과 등록 상호가 다르거나, 식당이 아닌 말일 수 있습니다.</p>` : ''}${ask(hit, regs)}${alts || ''}<div class="act" style="margin-top:14px"><button type="button" id="share">이 결과 주소 복사</button></div><p class="src">인허가 대장 ${E.m.date.replace(/-/g, '. ')} 갱신분. 휴업, 임시휴무, 영업시간은 대장에 나오지 않습니다.</p></div>`;
+        `<div class="wrap"><ul class="list">${hit.map((x, i) => row(x, i)).join('')}</ul>${un.length ? `<p class="src">대장에서 못 찾은 이름: ${un.map((x) => esc(x.name)).join(', ')}. 간판과 등록 상호가 다르거나, 식당이 아닌 말일 수 있습니다.</p>` : ''}${ask(hit, regs)}${alts || ''}<div class="act" style="margin-top:14px"><button type="button" id="share">이 결과 보내기</button></div><p class="src">인허가 대장 ${E.m.date.replace(/-/g, '. ')} 갱신분. 휴업, 임시휴무, 영업시간은 대장에 나오지 않습니다.</p></div>`;
+      runClock(out, hit, T);
       $('#rh').focus({ preventScroll: true });
       out.scrollIntoView({ block: 'start' });
       $('#share').onclick = async (e) => {
@@ -83,8 +91,10 @@ if (f) {
           encodeURIComponent(hit.map((x) => x.name).join('\n')) +
           (sel.value || regs.length === 1 ? '&r=' + encodeURIComponent(sel.value || regs[0]) : '');
         try {
-          await navigator.clipboard.writeText(u);
-          e.target.textContent = '복사했습니다';
+          await navigator.clipboard.writeText(
+            `${$('#rh').className === 'age' ? $('#rh').innerText.replace(/\s*\n\s*/g, ' ') + '. ' : ''}${h}.\n${u}`,
+          );
+          e.target.textContent = '복사했습니다. 친구에게 붙여 넣으세요';
         } catch {
           prompt('주소를 복사하세요', u);
         }
@@ -118,16 +128,12 @@ if (f) {
       btn.disabled = false;
     }
   };
-  // 이 답의 나이: 답에 든 폐업 가게 가운데 가장 먼저 닫은 날로부터 얼마나 지났나
-  const age = (hit, count) => {
-    const plain = `<h2 tabindex="-1" id="rh">${count}</h2>`;
-    const o = hit.filter((x) => (x.s === 'closed' || x.s === 'moved') && x.close).sort((a, b) => (norm(a.close) < norm(b.close) ? -1 : 1))[0];
-    if (!o) return plain;
-    const c = o.close.replace(/-/g, ''),
-      m = Math.floor((Date.now() - new Date(+c.slice(0, 4), c.slice(4, 6) - 1, +c.slice(6))) / 2629800000);
-    if (m < 1) return plain;
-    const t = m < 12 ? `${m}개월` : `${Math.floor(m / 12)}년${m % 12 ? ` ${m % 12}개월` : ''}`;
-    return `<h2 tabindex="-1" id="rh" class="age">이 답에는<br><b>${t} 전</b> 동네가 있습니다</h2><p class="fact">${count}.</p><p class="src">${esc(o.name)}에 셔터가 내려간 날은 ${ymd(o.close)}입니다. <a href="${root}ai/">AI마다 동네 기억이 얼마나 다른지 보기</a></p>`;
+  // 큰 글씨: 이 답의 유통기한. 날짜를 댈 수 없으면 폐업 수만 알린다
+  const top = (T, count, hit) => {
+    const v = verdict(T, count, hit);
+    return v
+      ? `<h2 tabindex="-1" id="rh" class="age">${v.h}</h2><p class="fact">${v.p}</p>${clockHtml(T)}`
+      : `<h2 tabindex="-1" id="rh">${count}</h2>`;
   };
   // 확인한 사실을 AI에게 돌려주고 다시 추천받는 글
   const askText = (hit, regs) => {

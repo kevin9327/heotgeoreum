@@ -1,4 +1,5 @@
 import { Engine } from '../src/engine.mjs';
+import { truth } from '../src/clock.mjs';
 import fs from 'fs';
 globalThis.fetch = async (u) => {
   const p = 'dist/data/' + u;
@@ -32,5 +33,20 @@ for (const [t, r, w] of T) {
     }
   }
 }
-console.log(bad ? `실패 ${bad}` : `${T.length}개 입력 모두 통과`);
+// 유통기한: 가장 먼저 닫은 날의 전날. 함께 영업한 날이 없으면 ok가 거짓. 이전한 집은 끝내지 않는다
+const S = (s, since, close) => ({ name: 'x', s, since, close });
+const day = (t) => new Date(t).toISOString().slice(0, 10);
+const X = [
+  [[S('open', '20200101'), S('closed', '20100101', '20241213')], (t) => t.ok && day(t.to) === '2024-12-12' && day(t.from) === '2020-01-01'],
+  [[S('open', '20250601'), S('closed', '20100101', '20241213')], (t) => t && !t.ok],
+  [[S('open', '20200101'), S('moved', '20100101', '20240408')], (t) => t === null],
+  [[S('closed', '20100101', '20240301')], (t) => day(t.to) === '2024-02-29'],
+];
+X.forEach(([h, f], i) => {
+  if (!f(truth(h, '2026-12-22'))) {
+    bad++;
+    console.log('유통기한 실패', i);
+  }
+});
+console.log(bad ? `실패 ${bad}` : `${T.length + X.length}개 입력 모두 통과`);
 process.exit(bad ? 1 : 0);
