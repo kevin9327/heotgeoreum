@@ -24,7 +24,9 @@ jobs:
       - uses: actions/cache/restore@v4
         with: { path: work/raw, key: 'raw-${{ github.run_id }}', restore-keys: raw- }
       - name: 이번 주 AI 추천 받기
-        env: { GENRANK_PROXY: "${{ vars.GENRANK_PROXY || 'https://opencheck-genrank.vercel.app/api/genrank' }}" }
+        env:
+          GENRANK_API_KEY: '${{ secrets.GENRANK_API_KEY }}'   # 있으면 GenRank API를 직접, 없으면 중계 서버로
+          GENRANK_PROXY: "${{ vars.GENRANK_PROXY || 'https://opencheck-genrank.vercel.app/api/genrank' }}"
         run: python3 scripts/collect.py work
       - uses: actions/cache/save@v4   # 중간에 멈춰도 받은 만큼 남긴다
         if: always()

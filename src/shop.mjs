@@ -15,7 +15,8 @@ export function shop(s,i=0,link=true){
  const h=hash(s.name),[bg,fg]=SIGN[h%SIGN.length],n=[...s.name].length,w=n>9?'w':n<4&&h%3==0?'n':'';
  const fs=n<4?33:n<6?29:n<9?25:n<13?21:17,cafe=/cafes/.test(s.leaf||'')||/카페|커피|coffee|cafe|베이커리|빵|제과|디저트/i.test(s.name),v=cafe?[1,4,2][(h>>>7)%3]:[0,3,2][(h>>>7)%3],dn=s.s!=='open';
  const note=s.s==='moved'?'이 자리 폐업':'폐업',cap=s.cap??'';
- const body=`<div class="up" style="--h:${34+(h>>>5)%58}px"></div><div class="sign">${esc(s.name)}</div><div class="front"><svg viewBox="0 0 228 186" preserveAspectRatio="none" aria-hidden="true">${inside[v](bg)}</svg>${dn?`<div class="shut">${s.s==='check'?'':`<div class="note"><b>${note}</b>${ymd(s.close)}</div>`}</div>`:''}</div><div class="cap">${cap}</div>`;
+ const pic=`<div class="up" style="--h:${34+(h>>>5)%58}px"></div><div class="sign">${esc(s.name)}</div><div class="front"><svg viewBox="0 0 228 186" preserveAspectRatio="none" aria-hidden="true">${inside[v](bg)}</svg>${dn?`<div class="shut">${s.s==='check'?'':`<div class="note"><b>${note}</b>${ymd(s.close)}</div>`}</div>`:''}</div>`,body=pic+`<div class="cap">${cap}</div>`;
  const st=`--i:${i};--sign:${bg};--fg:${fg};--ff:${FACE[(h>>>3)%FACE.length].replace(/"/g,"'")},sans-serif;--fs:${fs}px;--wallc:${WALL[(h>>>9)%WALL.length]};--rot:${((h>>>11)%50-25)/10}deg`;
+ if(link&&s.href&&s.gen)return`<div class="shop ${s.s} ${w}" style="${st}"><a class="pic" href="${s.href}" aria-label="${esc(s.name)} 자세히 보기">${pic}</a><div class="cap">${cap}</div></div>`;
  return link&&s.href?`<a class="shop ${s.s} ${w}" style="${st}" href="${s.href}">${body}</a>`:`<div class="shop ${s.s} ${w}" style="${st}">${body}</div>`;
 }

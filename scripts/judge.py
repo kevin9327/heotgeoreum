@@ -26,6 +26,12 @@ def inreg(a, r):
 def addr(a):
     m = re.match(r'^(.*?(?:로|길)\s?\d+(?:번길)?\s?\d*(?:-\d+)?)', a or '')
     return re.sub(r'\s', '', m.group(1)) if m else None
+def exact(a, b):
+    """도로명과 건물 번호가 똑같고 층이 서로 어긋나지 않을 때만 '그 주소에 지금 있는 가게'로 본다."""
+    k = lambda t: re.match(r'^(.*?(?:로|길)\S*?\s+\d+(?:-\d+)?)(?=[\s,(]|$)', t or '')
+    fl = lambda t: set(re.findall(r'(지하\s?\d*|\d+)\s?층', re.sub(r'\([^)]*\)', '', t or '')))
+    x, y = k(a), k(b)
+    return bool(x and y and re.sub(r'\s', '', x[1]) == re.sub(r'\s', '', y[1]) and (fl(a) & fl(b) or (rooms(a) & rooms(b)) or (fl(a) and not fl(b) and not rooms(b))))
 rooms = lambda a: set(re.findall(r'(\d+)호', a or ''))
 days = lambda a, b: (dt.date.fromisoformat(a) - dt.date.fromisoformat(b)).days
 big = lambda s: {s[k:k + 2] for k in range(len(s) - 1)}
@@ -64,7 +70,7 @@ def judge(name, r, act, byname, byaddr):
     # 같은 상호가 드물고, 같은 생활권에서 영업 중이면 옮긴 것으로 안내
     sd = road[:2]; other = [x for x in actname.get(n, []) if ((x[7] or x[8])[:2] == sd or {sd, (x[7] or x[8])[:2]} <= CAP)]
     if len(actname.get(n, [])) == 1 and other: return 'moved', '이 자리는 폐업 처리됐고, 같은 이름의 가게가 다른 주소에서 영업 중입니다', L, other[0]
-    after = sorted((x for x in same if x[5] and x[5] > L[6]), key=lambda x: x[5])
+    after = sorted((x for x in same if x[5] and x[5] > L[6] and exact(road, x[7])), key=lambda x: x[5])
     return 'closed', '', L, (after[-1] if after else None)
 
 out, tally = [], collections.Counter()
