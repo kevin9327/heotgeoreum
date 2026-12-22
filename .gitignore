@@ -8,3 +8,4 @@ data/og.log
 .claude/
 .DS_Store
 __pycache__/
+data/down.json

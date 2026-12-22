@@ -1,0 +1,11 @@
+{
+  "name": "heotgeoreum",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "헛걸음: AI가 알려준 그 집, 지금도 하나요",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node scripts/test_engine.mjs"
+  }
+}

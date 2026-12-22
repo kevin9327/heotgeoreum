@@ -1,6 +1,6 @@
 """이번 주 AI 추천 목록을 받아 온다. 이미 받은 지역은 건너뛴다.
 GENRANK_API_KEY가 있으면 GenRank API(https://www.genrank.com/api/v2)를 직접 부른다. scripts/genrank.py 참고.
-없으면 키를 서버에만 둔 중계 서버(GENRANK_PROXY)를 거친다. 중계 서버의 코드는 relay/에 있다. 키는 이 저장소 어디에도 없다.
+없으면 키를 서버에만 둔 중계 서버(GENRANK_PROXY)를 거친다. 중계 서버의 코드는 https://github.com/kevin9327/opencheck-genrank 에 있다. 키는 이 저장소 어디에도 없다.
 사용법: python3 scripts/collect.py <작업 폴더>"""
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
