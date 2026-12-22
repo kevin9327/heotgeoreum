@@ -1,0 +1,35 @@
+import{Engine,norm}from'./engine.mjs';import{shop,esc,ymd}from'./shop.mjs';
+const root=document.documentElement.dataset.root,E=new Engine(root+'data/'),$=s=>document.querySelector(s);
+const LABEL={closed:'폐업 기록',moved:'다른 주소에서 영업',check:'전화로 확인',open:'영업 중',similar:'전화로 확인',unknown:'대장에 없음'};
+const naver=q=>'https://map.naver.com/p/search/'+encodeURIComponent(q);
+const WK='heot-watch',watch=()=>{try{return JSON.parse(localStorage.getItem(WK))||[]}catch{return[]}};
+const save=w=>{try{localStorage.setItem(WK,JSON.stringify(w))}catch{}};
+const f=$('#ask');
+if(f){const t=$('#t'),sel=$('#rg'),out=$('#out'),btn=f.querySelector('.go');
+ fetch(root+'data/regions.json').then(r=>r.json()).then(L=>{for(const g of L)sel.add(new Option(g,g))}).catch(()=>{});
+ const say=m=>{out.innerHTML=`<p class="msg wrap" role="status">${m}</p>`};
+ const run=async()=>{const v=t.value.trim();if(!v){t.focus();say('AI가 한 답이나 가게 이름을 먼저 넣어 주세요.');return}
+  btn.disabled=true;say('인허가 대장에서 찾고 있습니다.');
+  try{const{regs,items}=await E.check(v,sel.value);const hit=items.filter(x=>x.s!=='unknown'),un=items.filter(x=>x.s==='unknown');
+   if(!items.length){say('가게 이름을 골라내지 못했습니다. 이름만 한 줄에 하나씩 넣어 보세요.');return}
+   const bad=hit.filter(x=>x.s==='closed'||x.s==='moved').length;
+   const alts=bad||hit.some(x=>x.s==='check')?await alt(hit.find(x=>x.s==='closed'||x.s==='moved'||x.s==='check')):null;
+   const h=bad?`${hit.length}곳 가운데 ${bad}곳은 셔터가 내려갔습니다`:hit.length?`${hit.length}곳 모두 폐업 기록이 없습니다`:'대장에서 찾은 가게가 없습니다';
+   out.innerHTML=`<div class="wrap" style="padding-top:44px"><h2 tabindex="-1" id="rh">${h}</h2><p class="lead">${regs.length?esc(regs.length>3?regs[0].split(' ')[0]+' 지역':regs.join(', '))+' 기준으로 찾았습니다.':'지역을 알 수 없어 전국에서 찾았습니다. 지역을 고르면 더 정확합니다.'}</p></div>`+
+    (hit.length?`<div class="street fall"><div class="lane">${hit.map((x,i)=>shop({...x,cap:`<b>${LABEL[x.s]}</b>${esc((x.addr||'').split(' ').slice(1,4).join(' '))}`,href:'#i'+i},i)).join('')}</div></div>`:'')+
+    `<div class="wrap"><ul class="list">${hit.map((x,i)=>row(x,i)).join('')}</ul>${un.length?`<p class="src">대장에서 못 찾은 이름: ${un.map(x=>esc(x.name)).join(', ')}. 간판과 등록 상호가 다르거나, 식당이 아닌 말일 수 있습니다.</p>`:''}${alts||''}<div class="act" style="margin-top:14px"><button type="button" id="share">이 결과 주소 복사</button></div><p class="src">인허가 대장 ${E.m.date.replace(/-/g,'. ')} 갱신분. 휴업, 임시휴무, 영업시간은 대장에 나오지 않습니다.</p></div>`;
+   $('#rh').focus({preventScroll:true});out.scrollIntoView({block:'start'});
+   $('#share').onclick=async e=>{const u=location.origin+location.pathname+'#q='+encodeURIComponent(hit.map(x=>x.name).join('\n'))+(sel.value||regs.length===1?'&r='+encodeURIComponent(sel.value||regs[0]):'');try{await navigator.clipboard.writeText(u);e.target.textContent='복사했습니다'}catch{prompt('주소를 복사하세요',u)}};
+   out.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const x=hit[+b.dataset.w],w=watch().filter(y=>y.n!==x.n);w.push({n:x.n,name:x.name,g:regs.length===1?regs[0]:(x.addr||'').split(' ').slice(0,2).join(' '),s:x.s,d:E.m.date});save(w);b.textContent='지켜보는 중';b.disabled=true;drawWatch()})
+  }catch(e){say(esc(e.message||'')+' 잠시 뒤 다시 눌러 주세요.')}finally{btn.disabled=false}};
+ const row=(x,i)=>`<li id="i${i}"><span class="nm">${esc(x.name)}</span><span class="st ${x.s}">${LABEL[x.s]}${x.close&&x.s!=='open'?' '+ymd(x.close):''}</span><p>${esc(x.addr||'')}${x.why?'<br>'+esc(x.why):''}${x.other&&x.s==='moved'?`<br>${esc(x.other.name)}: ${esc(x.other.addr)}`:''}${x.other&&x.s==='closed'?`<br>지금 그 자리에는 ${esc(x.other.name)}`:''}</p><div class="act">${x.s==='moved'?`<a href="${naver(x.other.addr+' '+x.name)}">옮긴 주소 지도</a>`:`<a href="${naver((x.addr||'').split(' ').slice(0,2).join(' ')+' '+x.name)}">${x.s==='open'?'지도에서 길 찾기':'지도에서 전화번호 보기'}</a>`}${x.known&&x.href?`<a href="${root+x.href}">AI가 뭐라고 했나</a>`:''}${x.s==='open'?`<button type="button" data-w="${i}">지켜보기</button>`:''}</div></li>`;
+ const alt=async x=>{const map=E.k.regions.find(r=>x.addr&&r.match.every(m=>x.addr.slice(0,26).includes(m)));if(!map)return'';const d=await(await fetch(`${root}data/r/${map.slug}.json`)).json(),L=d[/cafes/.test(x.leaf||'')?'cafes':'dining'].slice(0,5);if(!L.length)return'';
+  return`<h3 style="margin-top:38px">대신 갈 만한 ${esc(map.name)} ${/cafes/.test(x.leaf||'')?'카페':'식당'}</h3><p class="src" style="margin-top:4px">AI가 이번 주 많이 꼽은 곳 가운데 대장에 영업 중으로 있는 집입니다.</p><ul class="list">${L.map(y=>`<li><span class="nm">${esc(y.name)}</span><span class="st open">영업 중</span><p>${esc(y.addr)}</p><div class="act"><a href="${naver(map.name+' '+y.name)}">지도에서 길 찾기</a><a href="${y.gen}">GenRank.com에서 순위 보기</a></div></li>`).join('')}</ul><p class="src">출처: <a href="${map.gen}">GenRank.com ${esc(map.name)}</a>, ${E.k.week.replace(/-/g,'. ')} 주간 집계</p>`};
+ f.addEventListener('submit',e=>{e.preventDefault();run()});
+ $('#ex').onclick=async()=>{const x=await(await fetch(root+'data/example.json')).json();t.value=x.text;sel.value='';t.scrollTop=0;run()};
+ const h=new URLSearchParams(location.hash.slice(1));if(h.get('q')){t.value=h.get('q');setTimeout(()=>{sel.value=h.get('r')||'';run()},600)}
+ const drawWatch=async()=>{const w=watch(),b=$('#watch');if(!b)return;if(!w.length){b.hidden=true;return}b.hidden=false;
+  try{await Promise.all([E.meta(),E.known()]);const L=await Promise.all(w.map(async y=>({...(await E.judge({name:y.name,n:y.n,w:3},E.m.sgg.filter(g=>g.startsWith(y.g)))),was:y.s})));
+  b.innerHTML=`<h2>지켜보는 집</h2><ul class="list">${L.map((x,i)=>`<li><span class="nm">${esc(x.name)}</span><span class="st ${x.s}">${LABEL[x.s]}</span><p>${x.s!==x.was?'지난번과 달라졌습니다. ':'지난번과 같습니다. '}${esc(x.addr||'')}</p><div class="act"><button type="button" data-x="${i}">그만 보기</button></div></li>`).join('')}</ul>`;
+  b.querySelectorAll('[data-x]').forEach(q=>q.onclick=()=>{save(watch().filter((_,i)=>i!=q.dataset.x));drawWatch()})}catch{b.hidden=true}};drawWatch();
+}

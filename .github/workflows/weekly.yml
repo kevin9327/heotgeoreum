@@ -1,0 +1,39 @@
+name: 매주 다시 확인
+on:
+  schedule:
+    - cron: '20 21 * * 0'   # 월요일 06:20 KST, GenRank 주간 집계가 끝난 뒤
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: weekly
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 전국 인허가 대장 받기
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir -p work
+          gh release download registry -p registry.csv.gz -D work
+          python3 scripts/registry.py work
+      - name: 이번 주 AI 추천 받기
+        env: { GENRANK_PROXY: "${{ vars.GENRANK_PROXY || 'https://opencheck-genrank.vercel.app/api/genrank' }}" }
+        run: python3 scripts/collect.py work
+      - name: 판정하고 사이트 만들기
+        run: |
+          python3 scripts/judge.py work data/verdict.json > /dev/null
+          python3 scripts/index_national.py work data/n
+          python3 scripts/prepare.py work
+          node build.mjs
+          CHROME=$(which google-chrome) node scripts/og.mjs
+          node build.mjs
+          node scripts/test_engine.mjs || echo "예시 가게의 상태가 바뀌었습니다"
+      - name: 올리기
+        run: |
+          cd dist && git init -q -b gh-pages && git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A && git commit -qm "주간 갱신 $(date +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gh-pages

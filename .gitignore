@@ -1,0 +1,10 @@
+dist/
+work/
+og/
+data/n/
+data/verdict.json
+data/judge.log
+data/og.log
+.claude/
+.DS_Store
+__pycache__/
