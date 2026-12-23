@@ -1,0 +1,1396 @@
+cafe	CAFE(천자봉카페)		239	입면 입면로 491	20190624
+cafe	cafe(카페)	20240322	10	솔매로 109	20111223
+cafe01	Cafe 01(영일)		223	가남읍 경충대로 1472-19	20120202
+cafe0125	cafe(카페) 0125		252	완도읍 개포로 34-1	20190125
+cafe0126살맛나는커피			193	통영해안로 335-10	20090925
+cafe023			58	자유공원로 76	19900831
+cafe033			120	태백산로 4420	20220412
+cafe0396	cafe0396(카페0396)		131	양양읍 남문로 17	20230119
+cafe0505	CAFE 0505		230	덕월3길 24	20150706
+cafe051부산대학병원점	cafe051 부산대학병원점		32	구덕로193번길 12-10	20210525
+cafe051성신여대역점	cafe051 성신여대역점		3	동소문로20길 28-4	20220106
+cafe051정관점	CAFE051정관점(카페051)		47	정관읍 정관로 560	20180605
+cafe06	cafe06(카페공육)		211	효행로 1363	20191018
+cafe09	CAFE09(카페영구)		26	지제동삭1로 41	20230424
+cafe0영	cafe, 0영		9	면목로 362	20251205
+cafe100	Cafe-100		229	여서1로 50	20170120
+cafe101	Cafe 101(카페101)	20250224	231	나주로 101	20220701
+cafe1014	CAFE1014(카페1014)	20240607	82	수인로 196	20210513
+cafe1014	Cafe1014(카페일공일사)	20240923	82	수인로 196	20240607
+cafe1015	CAFE1015	20241230	212	순암로36번길 54	20190410
+cafe1023	CAFE1023		181	진보면 진보로 114	20170220
+cafe103	cafe103(카페103)	20230517	161	중앙로 93	20170331
+cafe1052		20240625	164	설천면 구천동로 1052	20181219
+cafe1077	CAFE 1077(까페 1077)		229	공화북2길 21-2	20220804
+cafe107byht	Cafe 107 by HT		23	여의대방로 107	20240807
+cafe107안성점	CAFE 107(카페107)안성점	20230515	113	중앙로 360	20200109
+cafe1080	cafe1080(카페1080)		196	무안면 무안로 96-19	20220310
+cafe109	cafe 109(백구)		253	의신면 돈지2길 27	20210625
+cafe1098	CAFE1098(카페1098)		227	1순환로 1098	20250718
+cafe10moo	cafe 10 moo	20230703	102	별양상가로 7	20200903
+cafe1101	cafe1101(카페1101)		209	향남읍 3.1만세로 1101	20230126
+cafe1113	CAFE 1113		205	차황면 황매산로1202번길 210	20220330
+cafe115	CAFE, 115	20230113	231	호수로 54	20210811
+cafe121	Cafe1-21		189	근남면 세포2길 1-21	20150813
+cafe1253	Cafe.1253	20230208	11	도봉로180길 6	20160303
+cafe128	cafe128(카페128)		31	중앙대로 128	20240229
+cafe12pm	cafe. 12pm(카페. 투엘브피엠)	20230329	28	논현로105길 46	20130205
+cafe130	CAFE130		152	홍성읍 도청대로 130	20220506
+cafe1369	Cafe1369		209	큰나래2길 4-2	20240531
+cafe1416	CAFE(카페)1416	20240422	215	평화로1416번길 66-2	20200210
+cafe143	Cafe143(카페143)		109	금학로 143	20241010
+cafe1440	CAFE1440(카페1440)		101	도래울3로 20	20251010
+cafe15	Cafe15(카페15)	20251230	101	도래울2로 15	20181015
+cafe1524	cafe.1524.(카페1524)	20240409	114	김포한강4로212번길 12	20170111
+cafe153	Cafe 153	20250620	176	청리면 청리중앙로 177	20190410
+cafe153	Cafe153	20241020	129	북면 십이선녀탕길 16	20240930
+cafe153	cafe 153		129	북면 원통로 250	20231019
+cafe153	cafe 153		28	일원로3길 28	20240723
+cafe153	cafe 153	20231208	149	규암면 계백로 8	20180430
+cafe153	cafe153(카페153)		26	안중읍 안현로서8길 57	20180723
+cafe153	cafe153(카페153)	20260729	248	일로읍 일로로 168	20230731
+cafe1555	cafe 1555	20250722	245	대구면 청자로 1555	20150212
+cafe1566	CAFE1566	20250626	254	압해읍 압해로 1566	20220627
+cafe1596	cafe1596(카페1596)	20260213	77	갈밭로46번길 11	20160512
+cafe15gram	CAFE 15GRAM(카페15그램)	20240808	110	서그내로16번길 30	20221011
+cafe161	Cafe161(카페161)		55	월곡로 16-1	20260122
+cafe168	CAFE168(카페168)		82	세화로168번길 6	20210210
+cafe173	caf'e 173	20240304	223	세종로 173-65	20161031
+cafe17347	CAFE 173-47		231	금영로 6	20211111
+cafe17mile	Cafe 17 mile		110	사은로 173	20180403
+cafe1800	CAFE 1800	20260414	29	위례광장로 199	20190225
+cafe1800	cafe 1800	20230111	4	만리재로 175	20191218
+cafe185	CAFE185		15	토정로 185	20230214
+cafe1865	Cafe 1865		133	청전대로15길 27	20030225
+cafe1911쌍화차	cafe 1911 쌍화차		34	송정해변로 28	20250808
+cafe1920	Cafe 1920		58	송학로 24-6	20210713
+cafe1967	(카페)cafe1967		26	지제동삭1로 163	20210719
+cafe1970	cafe1970(카페일구칠공)		64	오조산로45번길 8	20020625
+cafe1985	CAFE(카페)1985	20230616	215	옥정동로 274	20170126
+cafe1986	CAFE1986		112	장호원읍 경충대로597번길 237	20151104
+cafe1992		20240523	26	지산로19번길 7	20230110
+cafe1995	cafe 1995(카페 1995)		209	남양읍 현대연구소로 150	20211022
+cafe1liter	CAFE 1 LITER(카페일리터)	20251027	108	미사강변동로84번길 39	20210203
+cafe201	cafe 201	20231219	212	고불로 113	20190705
+cafe203mini	CAFE203mini		213	증평읍 반여울길 32	20180404
+cafe203roasters	CAFE203ROASTERS(카페203로스터즈)		137	진천읍 남산길 28	20210405
+cafe209	cafe 209(카페209)	20231122	29	송파대로 167	20160411
+cafe2099	Cafe2099(카페2099)	20250801	64	까치말로 12	20200806
+cafe214	CAFE214		212	초월읍 현산로 89-6	20120307
+cafe215	cafe.215	20231107	98	진밭로15번길 7-19	20220225
+cafe216	CAFE216		25	난향2길 8	20200721
+cafe21번지	cafe 21번지(카페 21번지)		229	삼동1길 21	20210506
+cafe22	CAFE22	20261102	246	해남읍 해남로 22	20181220
+cafe221		20240426	89	관악대로 221	20191203
+cafe229	cafe229(카페229)		239	옥과면 리문4길 5	20140728
+cafe231	CAFE 231		59	인주대로 255	20211112
+cafe235street	Cafe235street		112	영창로 235	20140108
+cafe242	Cafe242	20231023	96	신봉2로 94-40	20190311
+cafe255	cafe 255 (카페 이오오)		131	손양면 선사유적로 255	20180117
+cafe25k			25	봉천로12길 34	20160705
+cafe26ave	Cafe' 26 Ave		111	돌곶이길 86	20160926
+cafe27	cafe'27(카페27)	20250903	87	호동로 14	20230808
+cafe272	CAFE272		219	동읍 주남로 113	20241018
+cafe28	Cafe 28(카페28번지)		129	북면 원통로174번길 28	20130826
+cafe280	cafe280(카페280)		233	녹동길 88-16	20190329
+cafe282	Cafe282(까페282)	20260417	209	송산면 송산로467번길 5	20221201
+cafe2892	CAFE2892	20260722	23	국제금융로7길 22	20160722
+cafe29번지	cafe 29번지		176	북천로 29	20130812
+cafe2f	CAFE 2F(카페이에프)		113	미양로 786-14	20191004
+cafe2f	Cafe 2F(카페2F)		157	신금길 21	20220119
+cafe2fl	CAFE 2FL(카페 2에프엘)	20241127	82	삼천병마로 1563-2	20221103
+cafe31	CAFE31	20250521	120	고원로 31	20130729
+cafe311호		20230907	51	당산로47길 10	20191001
+cafe312	cafe 312 (카페312)	20250828	230	율전2길 108	20120719
+cafe325	CAFE325	20250620	183	각남면 각남로 325	20170704
+cafe33	Cafe33	20261031	154	태안읍 동문리 842	20261030
+cafe365		20240522	225	중앙로 182	20151026
+cafe365x폴바셋	CAFE365X폴바셋	20260930	152	홍북읍 도청대로 225	20250819
+cafe38	CAFE 38	20251205	39	구포시장길 67	20200428
+cafe38c	cafe38℃	20230117	27	방배로 165	20121026
+cafe39	Cafe39(카페39)	20250930	230	팔마2길 99	20140501
+cafe399	CAFE 399		67	화도면 마니산로675번길 8	20151223
+cafe3gyo	cafe 3GYO(카페삼교)		223	장여로 1661	20260529
+cafe3월17일	cafe 3월17일	20240912	23	여의대방로7길 5	20190910
+cafe40seconds	CAFE 40 SECONDS	20250210	98	중앙로 1036	20180906
+cafe410	CAFE410(카페410)	20230228	81	장다리로 325	20190603
+cafe410	Cafe 410 (카페 410)	20241231	67	내가면 중앙로 1282	20220825
+cafe42	CAFE42(카페42)		228	평화로83번길 16	20260112
+cafe42st	cafe 42st.	20241101	4	다산로42길 110	20170621
+cafe4498	cafe4498(카페4498)		113	죽산면 목동길 1	20240620
+cafe4b스케치	Cafe4B(카페사비)스케치		224	백봉로220번길 19	20140610
+cafe4월	Cafe4월		104	화도읍 경춘로 2224	20130121
+cafe5		20240603	12	중계로 230	20141205
+cafe5	Cafe5 (카페5)		27	신반포로 27-6	20220415
+cafe501	Cafe 501	20260219	252	완도읍 해변공원로124번길 15	20161014
+cafe516	Cafe-516	20250526	46	가야대로306번길 8	20001024
+cafe520	Cafe520#(까페520샵)	20260324	110	동백3로11번길 53	20170817
+cafe528	cafe.528(카페.528)		98	연리지로 51	20190523
+cafe55	CAFE55	20230327	29	새말로5길 5	20230221
+cafe57	CAFE57		23	경인로82길 3-4	20170403
+cafe601		20241203	233	남계길 60-1	20190621
+cafe60cm	CAFE60CM(카페60CM)		161	만경읍 두내산로 38	20200507
+cafe618	Cafe 618		29	송파대로45길 3-24	20200828
+cafe622	Cafe 622(카페 622)	20250610	29	충민로 5	20170627
+cafe66	cafe 66(카페 66)		25	난곡로 90	20170512
+cafe675			114	북변1로 18	20190516
+cafe70	CAFE70.(카페70.)		247	삼호읍 대불주거7로 19	20250327
+cafe7011	cafe 7011		232	다압면 원동길 70-11	20170303
+cafe7173	Cafe 717-3		57	을왕로13번길 5	20201020
+cafe729		20241220	238	용면 월계길 37-9	20190213
+cafe73	cafe.73(카페.73)		216	호병로 73	20190820
+cafe730	cafe730(카페칠삼공)	20241104	110	서천서로12번길 4-2	20220701
+cafe752	cafe'752(카페'752)		106	군포로529번길 16	20190114
+cafe7542	cafe 7542	20250822	17	방화대로8길 56	20220316
+cafe787	cafe(까페) 787		27	양재대로2길 8	20171109
+cafe79		20260331	111	문산읍 방촌로 1675-34	20201116
+cafe79	CAFE(카페)79		106	번영로200번길 23	20171201
+cafe79	cafe79(카페79)	20240104	1	갈현로33길 13	20230127
+cafe83	CAFE 83	20250102	136	영동읍 계산로 41-1	20230307
+cafe830			143	의당면 의당로 319	20230925
+cafe830	Cafe830	20230327	104	화도읍 비룡로 221	20220224
+cafe832	CAFE832	20241126	113	일죽면 사실로 316	20201216
+cafe83page	Cafe 83page	20230213	29	송이로 83	20171226
+cafe858	CAFE(카페) 858		154	고남면 월고지길 8-56	20150605
+cafe87	CAFE87	20241111	4	남대문시장8길 7	20240729
+cafe88	CAFE88(카페88)		232	용지길 4	20220826
+cafe88	cafe 88		67	강화읍 갑룡길 29	20170623
+cafe880	cafe 880	20260320	39	의성로33번길 237	20201008
+cafe8eight	cafe 8 eight(카페 8 에이트)		227	창신로 8	20150602
+cafe909	Cafe 909(카페 909)		169	변산면 변산해변로 277	20200113
+cafe9092동	Cafe 909(카페909) 2동		169	변산면 변산해변로 277	20200326
+cafe917	cafe 917	20250203	10	노해로9길 11	20211008
+cafe933	cafe 933(카페 933)		108	하남대로933번길 50	20190724
+cafe95	CAFE 95(카페 95)		20	가마산로 245	20180329
+cafe967	CAFE967	20260305	101	서오릉로 625	20230914
+cafe975	Cafe 975(카페975)		227	두꺼비로70번길 113	20230727
+cafe982	Cafe 982(카페982)		50	건천읍 내서로 982	20180710
+cafeaba	Cafe ABA (카페아바)	20260915	146	번영로35번길 21	20160621
+cafeabyss	Cafe Abyss(카페어비스)	20251224	109	명지로 173	20230329
+cafeacc	cafe ACC		25	호암로20길 17	20250909
+cafeahava	CAFE AHAVA(카페아하바)	20260812	172	대항면 영남대로 956-17	20201021
+cafeaid	cafe aid	20241231	112	대월면 사동로 163	20180927
+cafeair	Cafe Air(카페 에어)		248	망운면 공항로 970-260	20220615
+cafeallri	Cafe ALLRI(올리)	20231128	98	중앙로 1129	20221111
+cafealo	cafe ALO(카페 알로)		113	보개원삼로 35	20201015
+cafealo	cafeALO(카페알로)		51	국채보상로 381	20140926
+cafealtura	CAFE ALTURA(카페알투라)	20251001	82	상탑로 49	20230919
+cafeamani	cafe` AMANI(카페 아마니)		230	기적의도서관길 26	20150216
+cafeanthony	Cafe Anthony(카페 앤써니)	20230331	212	파발로 73	20161115
+cafeart	Cafe Art(카페아트)	20230727	27	명달로9길 57	20210913
+cafeartue	Cafe Artue	20241105	5	대사관로34길 21	20220816
+cafeast	CAFEAST(카페이스트)		44	법원북로 71	20210416
+cafeat176	CAFE AT 176(카페앳176)		96	동천로 18	20151016
+cafeatbmk	Cafe at BMK		223	명품로 316-16	20170913
+cafeatelier	Cafe Atelier(카페 아뜰리에)		27	방배천로4길 48	20190318
+cafeattheend	cafe at the end(카페앳디엔드)		82	경수대로54번길 99-19	20241004
+cafeaussie	cafe aussie(카페 오지)		169	부안읍 군청길 19	20231116
+cafeaussie	cafe aussie(카페 오지)	20231116	169	부안읍 군청길 19	20210521
+cafeavenue	cafe avenue		83	하률로12번길 5	20150331
+cafeavocado	cafe avocado		89	동편로 41	20140605
+cafeb	Cafe B(카페 비)		1	통일로83길 5-18	20171106
+cafeb	cafe B(카페비)		23	국제금융로 39	20260507
+cafeb1	cafe B1		4	칠패로 27	20190726
+cafebada	CAFE BADA(카페바다)		202	고성읍 공룡로 3135	20260304
+cafebasileia	CAFE BASILEIA(카페 바실레이아)		87	송현로 89	20140721
+cafebeanbeansofangel보라매역점	Cafe Bean & Beans of Angel 보라매역점	20250327	23	신풍로 113	20100726
+cafebearsi베아르시	CAFE, BEARSI 베아르시	20231127	89	시민대로 190	20211001
+cafebeato	CAFE BEATO(카페베아또)		230	고지5길 3	20141111
+cafebeau	Cafe BEAU(카페보우)		229	고소3길 24-1	20190701
+cafebeau	Cafe BEAU(카페보우)		229	고소3길 24-1	20190701
+cafebee	CAFE BEE	20250109	138	사리면 모래재로 941	20220712
+cafebee	Cafe Bee(카페 비)		87	청사로47번길 18	20160805
+cafebello	Cafe Bello(카페벨로)		139	삼성면 덕정로 160	20220609
+cafeberr	Cafe Berr(카페베르)	20231222	110	관곡로 15	20200619
+cafebespoke	CAFE BESPOKE(카페비스포크)		89	경수대로 721	20240712
+cafebetween	CAFE BETWEEN(카페 비트윈)		29	충민로 10	20201102
+cafebianco카페비앙코	cafe bianco  카페 비앙코	20240603	1	연서로3길 26	20141111
+cafebigger	CAFE BIGGER(카페비거)	20240130	25	과천대로 909	20220908
+cafebilly	cafe billy		170	철강로 362	20120820
+cafebin	cafe bin(카페 빈)	20230117	223	신륵로 31	20180418
+cafebini	cafe bini(카페비니)	20240202	108	미사강변한강로158번안길 36	20180402
+cafeblack	Cafe Black(카페 블랙)		98	성현로 187	20210719
+cafeblanc	CAFE BLANC (alice's closet)		4	을지로 264	20130514
+cafeblessing	Cafe Blessing (블레싱 카페)	20230614	17	양천로24길 70	20210907
+cafeblin	CAFE BLIN(카페 블린)		124	영월읍 단종로 187-13	20240624
+cafebliss	Cafe Bliss(카페블리스)	20240229	10	오현로31길 51	20210601
+cafeblock	CafeBlock	20240507	122	남면 양덕원로 89-2	20210518
+cafebloom	CAFE BLOOM(카페 블룸)		57	은하수로29번길 31	20260407
+cafeblooms	CAFE BLOOMS(카페블룸스)		109	경안천로258번길 27	20221101
+cafebloomyellow	Cafe BLOOM YELLOW(블룸옐로우)		58	제물량로 167	20210906
+cafeblossom	cafeBlossom	20260605	112	경충대로2697번길 231	20150407
+cafebogota	Cafe BOGOTA(카페보고타)		27	강남대로41길 17	20170725
+cafebom	cafe BOM(카페 봄)	20230105	98	중앙로1275번길 38-31	20211013
+cafebona	CAFE BONA(카페보나)		50	건천읍 대곡용명길 20	20190325
+cafeboon카페분	cafe BOON 카페분	20241106	23	양산로 138-1	20240902
+cafeboxbox	CAFE BOXBOX(카페 박스박스)	20230524	109	포곡읍 에버랜드로 69	20220513
+cafebricks	CAFEBRICKS(카페브릭스)		105	오산로 347	20220311
+cafebrixton	Cafe Brixton(카페브릭스턴)		110	탑실로 38-1	20180406
+cafebro	Cafe Bro(카페브로)	20250401	216	소흘읍 솔모루로 31	20220624
+cafebronte카페브론테	CafeBronte카페브론테		106	산본천로 182-1	20210302
+cafebrunch정원	Cafe&Brunch 정원	20230913	51	통학로21길 22	20130912
+cafebs86	CAFE BS86	20231201	135	옥천읍 옥천로 1702	20180508
+cafeby	cafe-by(카페바이)	20240305	82	세지로 99	20210428
+cafebybor	CAFE BYBOR		46	학감대로191번길 16	20220617
+cafecafella	CAFE CAFELLA		112	경충대로 3044	20101022
+cafecalo	Cafe Calo(카페 깔로)	20261014	57	넙디로 116	20200424
+cafecamino	CAFE CAMINO(카페 카미노)	20250630	84	백현로 97	20120514
+cafecand	CAFE CAN D'(카페캔디)	20231113	157	백토로 29	20180326
+cafececcobeppe	Cafe Cecco Beppe	20260812	27	서초대로40길 49	20091019
+cafecheondo	Cafe Cheondo(카페천도)	20240102	129	서화면 천도로 118	20170116
+cafecherish	cafe cherish(카페체리쉬)		91	부천로476번가길 35	20200109
+cafechu	Cafe Chu(카페추)	20241021	110	서천서로20번길 4	20201201
+cafechurchavenue까페쳐치애비뉴	Cafe Church Avenue 까페 쳐치 애비뉴		29	오금로32길 37	20130603
+cafecivet	Cafe Civet	20251027	25	신원로4길 6	20111004
+cafecliff	CAFECLIFF(카페클리프)		194	용현면 선진1길 20	20250519
+cafeclo	CAFE CLO(카페클로)	20250604	25	난우길 45	20231023
+cafecobb	cafe COBB(카페 코브)	20240219	87	오목로225번길 78	20220617
+cafecobh	cafe cobh(카페코브)	20251120	29	가락로15길 9	20210115
+cafecoco	CAFE COCO(코코)	20260612	82	하탑로 7	20260406
+cafecode	CAFE CODE(카페코드)	20230313	27	방배천로6길 37	20160509
+cafecohi	CAFE CO:HI(코하이)		159	태평1길 11-1	20170925
+cafecomete	Cafe Comete(카페 코메트)		1	진흥로 136	20200507
+cafecomfort	cafe comfort (카페 컴포트)	20230220	29	중대로 105	20151127
+cafecomfy카페콤피	Cafe Comfy 카페 콤피		29	올림픽로35가길 9	20200624
+cafecomma	cafe,comma(카페콤마)	20230417	206	함양읍 고운로 35	20180406
+cafeconeco	cafe coneco(카페 코네코)	20240102	25	남부순환로 1527	20220413
+cafecozy	CAFE COZY(카페 코지)		25	관천로 69-1	20260320
+cafecream	Cafe Cream(카페크림)	20260317	82	칠보로 169	20240116
+cafecreamful	cafe creamful(카페크림풀)		109	낙은로 52	20220701
+cafecream카페크림	cafe CREAM 카페크림	20240501	1	가좌로9길 26	20150313
+cafecube	Cafe CUBE	20231011	107	새터말아랫로 6-2	20170331
+cafecurve	cafe curve(카페커브)		24	보라매로 98-6	20141126
+cafed	CAFE : D		25	봉천로 497	20261216
+cafed	cafe:D		1	진흥로 173	20120402
+cafed55	cafe-D55		0	삼청로5길 5	20101005
+cafeda62	CafeDa62(카페다육이)		64	주부토로448번길 11	20231023
+cafedam	CAFE DAM(카페담)		112	마장면 억만리로 107	20160407
+cafedamda담다	CAFE DAMDA 담다		106	송부로34번길 2	20181102
+cafedamso	cafe DamSo		167	복흥면 정산로 1	20181211
+cafedandessert	cafe dan & dessert		140	단양읍 삼봉로 107-1	20220510
+cafedaon	cafe DAON		158	학곤로 154-26	20241226
+cafedar	CAFE DAR(카페달)	20230308	113	원곡면 대소길 5-1	20180126
+cafedarb	CAFE DARB(카페다브)	20230208	109	이동읍 이원로80번길 37-3	20220721
+cafedareum	CAFE,DAREUM(카페,다름)		98	호수로 358-26	20160307
+cafedarkmoon	Cafe Dark moon(카페다크문)	20250305	77	월평로 31	20231228
+cafedd	Cafe D.D(카페디닷디)		44	금용로11번길 17	20240419
+cafeddoah	Cafe DdoAh(카페또아)	20260910	113	원곡면 만세로 1227	20230317
+cafedear	Cafe Dear.(디어)		17	마곡중앙6로 10	20260402
+cafedear너에게	cafeDear너에게	20230602	72	문정로122번길 36	20190716
+cafedecen	Cafe de cen(까페 드 센)		27	반포대로 13	20140627
+cafedechatcha	Cafe de ChatCha(카페드샤샤)	20240320	101	동송로 33	20210304
+cafedecine	Cafe de Cine	20250908	27	남부순환로339길 47-1	20240509
+cafedecote카페드꼬떼			77	남산로44번길 40	20160711
+cafedecraft	Cafe de craft(까페드크래프트)		114	김포한강8로 314	20220818
+cafedecreme	cafe de creme	20241231	202	고성읍 중앙로 34	20201006
+cafededartagnan	cafe de d'artagnan(달타냥의 커피)	20240910	29	동남로18길 32	20201113
+cafedediana	Cafe de Diana(카페 데 디아나)		109	이동읍 덕성산단1로 8	20240829
+cafedeflore	cafe de flore(카페드플로르)	20231016	25	남부순환로152길 17	20200619
+cafedehana	CAFE DEHANA(카페드하나)		79	화동15길 1-9	20150216
+cafedehyssop	CAFE DE HYSSOP(카페드히솝)		237	남동길 10-2	20151008
+cafedelamant	Cafe de Lamant(카페드라망)		233	제봉로 50	20140922
+cafedelcielo	CAFE del cielo(카페델씨엘로)	20240412	27	신반포로 22	20090814
+cafedelight카페딜라이트	cafe delight 카페 딜라이트	20240311	231	상야3길 8	20170913
+cafedelyoncakeboutique	CAFE DE LYON CAKE BOUTIQUE(카페드리옹 케이크부띠끄)		27	서래로7길 18	20161114
+cafedema	CAFE DEMA(카페디마)	20251211	114	김포한강11로140번길 69	20240806
+cafedemuja	Cafe Demuja(데무자)	20231204	114	솔터로 22	20210412
+cafedeprecioso	Cafe de Precioso(카페 데 프레시오소)		110	동백죽전대로527번길 100-13	20220803
+cafedeujung	cafe de ujung (카페드유중)	20261022	140	단성면 상방1길 4	20110405
+cafede가을	cafe de 가을		209	팔탄면 마곡길 64	20240325
+cafede가을	cafe de 가을	20261011	208	동탄순환대로 69	20261007
+cafede앙쥬	CAFEDE앙쥬		110	용구대로 2216	20220329
+cafede오투	cafe de(카페드)오투		113	안성맞춤대로 833	20190308
+cafedilly	cafe Dilly (카페딜리)		212	도척면 도척로 604	20171206
+cafedimora카페디모라	cafe dimora 카페디모라		114	김포한강1로84번길 16	20190920
+cafedo	cafe D.O(카페디오)		113	아양1길 40	20230209
+cafedobo	CAFEDOBO(카페도보)	20240813	17	금낭화로 56	20221223
+cafedol	cafe dol(카페돌)	20250602	9	봉화산로 107	20181210
+cafedoor	cafe door(카페도어)	20250417	231	대호길 49-1	20150210
+cafedoou	CAFE DOOU(카페두유)	20241231	82	호매실로90번길 101	20170619
+cafedoux까페두	Cafe doux 까페두	20241213	16	지양로9길 8-1	20180612
+cafedozen	cafe dozen(더즌)	20231226	22	독산로 194	20180105
+cafeduo	cafe Duo(카페듀오)	20230630	87	오목로205번길 21	20221026
+cafedw	Cafe DW(카페디더블유)		98	일산로 439	20190918
+cafeeel	CAFE E-EL(카페이엘반월점)		211	효행로 1318-3	20170711
+cafeeephus	CAFE EEPHUS(이퍼스)	20251230	27	양재천로21길 48	20141126
+cafeeephus	CAFE EEPHUS(카페 이퍼스)	20251230	27	바우뫼로33길 7-8	20160725
+cafeelim	cafe Elim (카페 엘림)	20250219	108	미사대로 410	20210406
+cafeepic	CAFE EPIC (카페 에픽)		131	현남면 동산큰길 19	20171219
+cafeespresso	cafe espresso		27	사평대로53길 22	20120404
+cafeeuna카페은아	Cafe-eunA 카페은아	20230302	110	이현로30번길 3	20210428
+cafeeunoia	cafe eunoia (카페 유노이아)		1	갈현로9길 18	20230201
+cafefactory	cafe factory		122	홍천읍 와동로 302	20260323
+cafefavor	Cafe Favor(카페페이버)	20230127	110	서천서로12번길 4-7	20200312
+cafefeel	CAFE FEEL (카페필)		28	역삼로25길 27	20160905
+cafefelice	cafe Felice(카페 펠리체)	20250516	29	오금로 151	20130328
+cafefine	CAFE FINE		213	증평읍 초중6길 23	20260102
+cafefiore	CAFE FIORE(카페피오레)		208	경기동로 467	20190702
+cafeflat	CAFE FLAT(카페 플렛)	20260506	29	정의로8길 13	20180430
+cafefleur	cafe fleur(카페 플뢰르)		13	덕이로 209-16	20221223
+cafefloffee	CAFE FLOFFEE(카페 플로피)	20230427	25	난곡로 296	20120404
+cafeflori	cafe FLORI		29	올림픽로 145	20121011
+cafefof	cafe FOF(카페퐆)	20240717	110	동백5로 21-11	20220509
+cafefolk	Cafe Folk(카페포크)		1	서오릉로 149-17	20200114
+cafefood김밥천국	CAFE&FOOD 김밥천국		127	상서면 영서로 7750	20160106
+cafeforest	Cafe Forest (카페 포레스트)		128	국토정중앙면 정중앙로 37	20051228
+cafeforet카페포레	Cafe foret 카페포레		39	은행나무로 15	20220125
+cafeforknocks	cafe for_knocks(카페 포낙스)		235	봉선중앙로68번길 5	20250221
+cafeforrest까페포레스트	CAFE FOR REST 까페 포레스트		28	일원로9길 68	20160503
+cafeforyou	cafe for you	20230110	238	담양읍 시산1길 3	20150703
+cafefruit프루잇	cafe fru.it 프루.잇	20230907	29	오금로46길 18	20220518
+cafeg	Cafe G		4	퇴계로 45	20191108
+cafegallerygrapher	cafe&gallery Grapher(카페&갤러리 그라퍼)		208	동탄치동천로3길 6-32	20170306
+cafegelato	CafeGelato(카페젤라또)	20230521	76	샛강남길 5	20230516
+cafegelato	CafeGelato(카페젤라또)	20231029	76	중앙길 145	20231020
+cafegelato	cafegelato(카페젤라또)	20231029	76	샛강남길 5	20231026
+cafegelato	cafegelato(카페젤라토)		77	은월로2번길 39	20230323
+cafegelato	cafegelato(카페젤라토)	20230827	77	눌재로 24	20230824
+cafegelato	cafegelato(카페젤라토)	20240414	77	장생포고래로 244	20240412
+cafegelato	cafegelato(카페젤라토)	20240505	77	장생포고래로 244	20240502
+cafegelato	cafegelato(카페젤라토)	20240601	79	신천동 745-118 매곡천 모모광장	20240528
+cafegelato	cafegelato(카페젤라토)	20240907	77	신정동 1468 번지	20240906
+cafegelato	cafegelato(카페젤라토)	20250427	50	황남동 493-34	20250418
+cafegelato	cafegelato(카페젤라토)	20250628	79	호수1로 18	20250623
+cafegelato	cafegelato(카페젤라토)	20250928	77	장생포고래로 244	20250922
+cafegelato	cafegelato(카페젤라토)	20251026	50	황남동 493-34 대릉원 돌담길 행사장 내	20251016
+cafegelato	cafegelato(카페젤라토)	20260328	80	온산읍 덕남로 4	20260326
+cafegelato	cafegelato(카페젤라토)	20260613	80	온산읍 덕남로 4	20260612
+cafegelato	cafegelato(카페젤라토)	20260711	80	삼남읍 울산역로 255	20260708
+cafegelato	cafegelato(카페젤라토)	20260822	76	문화의거리 42	20260806
+cafegelato	cafegelato(카페젤라토)	20260829	77	신정동 1714	20260722
+cafegelato	cafegelato(카페젤라토)	20260913	77	남산로 383	20260911
+cafegelato	cafegelato(카페젤라토)	20260919	77	번영로 200	20260918
+cafegelato	cafegelato(카페젤라토)	20261011	80	삼남읍 울산역로 255	20261007
+cafegelato	cafegelato(카페젤라토)	20261129	80	삼남읍 울산역로 255	20261123
+cafegela카페젤라	cafegela 카페젤라		5	우사단로10가길 10	20240729
+cafegg	cafe G&G(터와뜰)		111	문산읍 당동2로 14-56	20250408
+cafegg	cafe gg(카페지지)		84	벌말로50번길 41	20220812
+cafeginger	cafe ginger		162	삼례읍 만경강로 313-7	20161216
+cafegneo거여1호점	CAFE G NEO 거여1호점		29	양산로4길 13	20190304
+cafegodot	cafe Godot(카페 고도)	20240801	27	효령로52길 12	20180523
+cafegomgom	cafe:gomgom(카페:곰곰)		1	연서로13길 29-6	20210903
+cafegoodday	CAFE GOOD DAY		203	남면 무지개로 380	20230214
+cafegourmet	Cafe GOURMET(카페고메이)	20260123	208	삼성1로5길 6	20250320
+cafegoutier	CAFE GOUTIER(카페구띠에)		27	효령로 304	20021026
+cafegran	cafe gran		27	반포대로 157	20191231
+cafegrandpapa	Cafe Grandpapa(카페그랜드파파)		21	지봉로115번길 30	20230109
+cafegravity	Cafe GRAVITY(카페그래비티)		146	둔포면 중앙공원로33번길 3	20160928
+cafegreen	cafe green(카페 그린)	20230803	214	엄사면 번영로 44	20190703
+cafegreen308	cafe green 308 (카페그린 308)		209	남양읍 신남로 308	20230509
+cafegreenbe	cafe GREENBE(까페그린비)	20260401	64	경명대로 1107	20160718
+cafegreens	cafegreens(카페그린스)		29	성내천로 243	20200825
+cafeguilly	Cafe guilly (카페 912)	20250414	225	상당로302번길 132-6	20210302
+cafeh	CAFE H	20250425	25	봉천로6길 17	20120302
+cafeh	Cafe  H	20250120	246	해남읍 교육청길 38	20140317
+cafeh	cafe H	20251117	213	증평읍 증평로 31-11	20231204
+cafehalo	Cafe halo(카페 헤일로)		245	마량면 미항로 123	20160707
+cafehane	cafe HANE		67	양사면 서사길 183-1	20210910
+cafehanulso김포	CAFE HANULSO(카페하늘소) 김포	20241119	114	감정로 85	20221118
+cafehary	Cafe Hary		223	청심로 17-14	20170802
+cafehe	Cafe He(카페 에이치이)	20251215	14	이화여대5길 35	20230503
+cafeheize	cafe Heize	20230314	214	엄사면 전원로 63	20170928
+cafehej카페헤이	Cafe hej 카페헤이	20230126	98	일산로427번길 44	20210518
+cafehelens	CafeHelens(까페헬렌스)	20231016	54	수성로76길 26	20130329
+cafehello	CAFE,HELLO(카페,헬로우)	20240101	57	영종해안남로321번길 186	20231205
+cafehello	CAFE,HELLO(카페,헬로우)	20251224	114	고촌읍 태리로 289	20221111
+cafehere	CAFE HERE	20241202	59	학익소로 53	20191122
+cafehere	Cafe Here (카페히얼)		27	효령로 46	20160607
+cafehere	cafe here(카페..여기)		207	대양면 동부로 32-2	20191128
+cafehere	cafe here(카페..여기)	20240105	207	대양면 동부로 32-2	20191114
+cafehill	Cafe hill(카페힐)		35	오동꽃길 32	20221111
+cafehive	CAFE HIVE(카페 하이브)		58	금곡로 32	20210506
+cafehodu	cafe HODU(카페호두)		160	의총로 138	20210510
+cafeholic	cafe-holic(까페홀릭)		87	동일로 640	20180607
+cafehomely	cafe homely(카페홈리)		82	상탑로53번길 2	20240422
+cafehoneybee	Cafe honeybee(카페 허니비)		138	사리면 모래재로 941	20250114
+cafehope	CAFE HOPE(카페 홉)		176	화동면 이소1길 33	20211201
+cafehororok	Cafe Hororok(카페 호로록)	20230726	98	월드고양로 21	20210831
+cafehub	Cafe HUB(카페허브)		27	고무래로10길 26	20171013
+cafehygge호두당세종조치원점	CAFE hygge(카페 휘게), 호두당 세종조치원점		222	조치원읍 서북부로 85	20220527
+cafehyu휴	cafe HYU 휴		121	고한읍 고한7길 5-35	20220622
+cafei	cafe i(카페아이)	20240912	82	금곡로140번길 95-64	20200325
+cafeicam	cafe ICAM		0	삼청로 65-4 (팔판동	20070709
+cafeillouis	cafe illouis(카페일루이스)		233	금남로 161-42	20061218
+cafeillum	CAFE ILLUM(카페 일룸)		67	불은면 중앙로 730-2	20200107
+cafeimago	cafe imago(카페 이마고)		29	송이로36길 15	20160603
+cafeimc	CAFE IMC (카페 아이엠씨)		29	위례성대로 28	20041203
+cafeimt	CAFE IMT(카페 아이엠티)		27	서운로 138	20130710
+cafeimt	cafeimt(카페아이엠티)		236	용봉로 7	20160125
+cafein	CAFE-IN		154	태안읍 동백로 125	20210705
+cafein	CAFE-IN	20240131	25	남부순환로190길 13	20230914
+cafein	CAFE_IN(카페_인)		149	부여읍 중앙로 6-21	20231106
+cafein	Cafe IN(카페인)	20260527	209	서신면 궁평항로 1069-31	20210209
+cafein	Cafe in		104	화도읍 수레로 910	20180306
+cafein	Cafe in(카페인)		109	포곡읍 포곡로 97-4	20250321
+cafein	Cafe,in(카페,인)		67	강화읍 강화대로 365-6	20201106
+cafein	Cafe-in(카페인)	20240808	110	강남동로 14	20240711
+cafein	cafe in		12	상계로10길 8	20160524
+cafein	cafe.IN	20250813	112	갈산로 115	20170817
+cafein	cafe: in (카페 인)		231	세지면 동창로 107	20170307
+cafeinangel	CafeInAngel(카페인엔젤)		228	해양대학로 240	20190822
+cafeincaritas	cafe in caritas(카페인카리타스)		58	답동로 23	20181210
+cafeincne	cafe incne(카페 인씨네)		162	고산면 고산천로 799	20220829
+cafeingarden	Cafe in Garden		250	영광읍 영광로 545-11	20060504
+cafeinnamhae	Cafe in Namhae	20231114	203	남면 남면로1103번길 43-14	20051019
+cafeinru	Cafe in Ru:		11	도봉로109길 46	20110818
+cafeinsanri	Cafe INSANRI		196	청도면 창밀로 2210	20240913
+cafeinsociety	Cafe in Society(카페인소사이어티)		114	김포한강1로97번길 32-25	20250903
+cafeinstead	Cafe INSTEAD(카페 인스테드)		32	보수대로 198	20220211
+cafeinthehouse2호점	Cafe in the house 2호점(카페 인더 하우스 2호점)	20240328	25	보라매로 13	20220627
+cafeinurbanspace	Cafe in Urban Space(카페인어반스페이스)		146	배방읍 고속철대로 63	20140114
+cafein개나리	cafe in 개나리		208	동탄반송3길 36-17	20211201
+cafein공감	cafe in 공감	20260209	30	성안로 10	20190801
+cafein동호리	cafe' in 동호리		131	손양면 선사유적로 240-29	20200616
+cafein세종	cafe-in 세종		27	반포대로14길 71	20131209
+cafein시루	CAFE in 시루		110	동백죽전대로 444	20211104
+cafein알베로	cafe.in 알베로	20261120	59	소성로 173	20110524
+cafeiya	cafe IYA(카페이야)	20230410	28	강남대로58길 61	20130227
+cafeizzy	cafe izzy(카페이지)		101	동세로 63	20230908
+cafej	CAFE,J (카페제이)	20241231	1	갈현로 231	20210820
+cafej	Cafe J		201	계성면 명달길 82	20240228
+cafej	Cafe J (카페J)		183	이서면 학산길 22-1	20200811
+cafej	Cafe J(카페제이)	20251103	205	산청읍 중앙로 41	20190524
+cafej	CafeJ(카페제이)		110	평촌2로1번길 25-1	20080228
+cafej	cafe.J		167	순창읍 순창로 133	20120229
+cafej2j	CAFE J2J		29	백제고분로39길 22-17	20250218
+cafeja	Cafe Ja(카페 자)		0	청계천로 99	20150807
+cafejd	CAFE JD(카페 제이디)		87	체육로 250-34	20250613
+cafejessica	CAFEJESSICA(카페제시카)		106	송부로 42	20190603
+cafejibob	cafe JiBob(카페지밥)		0	북촌로 137-19	20120210
+cafejin	cafe jin(카페 진)	20240621	3	보문로30가길 41-5	20211001
+cafejjcrema안동점	CAFE JJ CREMA(카페 제이제이 크레마) 안동점	20241006	173	육사로 239	20240924
+cafejjcrema안동점	CAFE JJ CREMA(카페 제이제이 크레마)안동점		173	북문옥정길 9	20211020
+cafejosh	Cafe Josh(카페조쉬)		96	성복1로 286	20180309
+cafejs	cafe J&S		16	화곡로4길 2 (신월동	19980331
+cafejsgarden	cafe J's garden		202	거류면 은황길 82-89	20200623
+cafejun	Cafe JUN (까페준)		23	대림로 153	20100903
+cafejun	Cafe Jun(카페준)	20250113	39	만덕고개길 63	20190814
+cafejune	Cafe June		27	서초중앙로5길 10-8	20001030
+cafej카페제이	CAFE J 카페제이		29	올림픽로 119	20100119
+cafej카페제이	Cafe' J 카페제이	20240312	27	동작대로 172	20181121
+cafek	CAFE K	20250613	115	연천읍 연천역로 14-1	20200407
+cafekallista	CAFE Kallista (카페 칼리스타)		20	디지털로31길 20	20200728
+cafekg	CAFE KG(카페 케이지)		4	통일로 92	20190530
+cafekingdom	cafe king DoM (카페킹덤)	20241223	230	중앙로 282	20160118
+cafekizuna	cafe kizuna(카페 키즈나)	20260212	157	구영3길 41	20190315
+cafeknockknock	Cafe knock_knock(노크노크)		171	천마로71번길 18	20210506
+cafelaforet	CAFE LA FORET(카페 라 포레)		50	양정로 229	20140318
+cafelajoy	CAFE LA JOY	20241031	23	여의동로 343 (여의도동	20160719
+cafelaura	CAFE, LAURA(카페로라)	20251223	18	양평읍 공흥리 29-1	20190805
+cafelayout	cafe layout(카페 레이아웃)		14	연희로11다길 15	20221103
+cafelematin	cafe le matin	20230511	144	영해면 예주2길 32-1	20170405
+cafelily	CAFE LILY		12	동일로 1456	20260227
+cafelily	Cafe Lily(카페 릴리)	20240912	47	기장읍 차성동로 90-1	20220726
+cafelime	CAFE LIME(카페라임)		50	천북면 산업로 4958	20180803
+cafeline	CAFE LINE(카페 라인)		92	서촌로38번길 6	20260106
+cafelinea	Cafe LINEA(리네아)		228	해안로165번길 41-1	20230921
+cafelisian카페리시안	CAFE LISIAN 카페 리시안		152	홍성읍 남학길 146-25	20201027
+cafelivre	cafe Livre(카페리브르)		230	충효로 148	20140923
+cafelizz	cafe LIZZ(카페 리즈)		111	탄현면 헤이리마을길 18-6	20261014
+cafelog	cafe log (카페로그)		131	현북면 송이로 86-32	20210628
+cafelookin	CAFE LOOKIN'(카페루킨)	20240329	211	병점1로 124	20170724
+cafelotus	cafe Lotus		182	영양읍 삼지길 55	20230217
+cafelouistime	Cafe Louistime(카페 루이스타임)		29	법원로11길 25	20180118
+cafelouisvis	Cafe Louisvis(까페 루이비스)		29	법원로9길 26	20180118
+cafelovely	Cafe Lovely(카페 러블리)		223	산북면 광여로 1118	20260522
+cafelovin	CAFE LOVIN'	20230118	223	세종대왕면 능서로 112	20180419
+cafelua카페루아	Cafe Lua  카페루아		80	범서읍 두동로 365	20160919
+cafeluce	cafe' LUCE(카페루체)		129	서화면 천도촌1길 2	20150506
+cafeluchino	Cafe Luchino(카페루치노)		110	동백죽전대로 507	20220712
+cafeluna	Cafe Luna		254	지도읍 해제지도로 815	20230905
+cafeluv	CAFE LUV(카페럽)		231	예향로 4206	20190509
+cafelynn	(카페린)cafe LYNN		61	아트센터대로 203	20231124
+cafem	cafe M(카페 엠)		241	고흥읍 백련장전길 38-1	20200513
+cafem99	cafeM99(카페엠99)		154	남면 몽산포길 99-40	20210607
+cafemama	cafe mama (카페마마)	20260724	212	이배재로 405	20150316
+cafemamedro	cafe mamedro (카페 마메드로)	20260422	47	정관읍 구연방곡로 106	20240509
+cafemarina	Cafe Marina(까페 마리나)		189	후포면 울진대게로 169-49	20170221
+cafemaro	Cafe MARO(카페마로)	20230117	216	소흘읍 호국로 689	20200714
+cafemaru	cafe' MARU	20230428	23	영중로 15	20091105
+cafematin	Cafe Matin(카페마틴)	20250102	17	강서로 419	20220927
+cafemaum	CAFE MAUM(카페마음)	20240315	50	충효3길 7	20180409
+cafemeissa	Cafe Meissa (카페 메이사)		35	동삼로29번길 5	20190415
+cafemelma	CAFE MELMA		112	마장면 지산로160번길 16	20230414
+cafemelodia	CAFE MELODIA(카페 멜로디아)	20250321	59	숙골로95번길 9	20200714
+cafemg	cafe MG(카페 엠지)		216	가산면 정금로 177	20260720
+cafemiel	cafe miel(카페 미엘)		20	공원로 83	20110727
+cafemillo	Cafe Millo		67	강화읍 중앙로 9	20130208
+cafemimi	cafe Mi & Mi (카페 미앤미)		87	둔야로 35	20110413
+cafemine	CAFE Mi.Ne		209	향남읍 발안서로 15	20170628
+cafemins	cafe Min's	20260424	33	성남일로 5	20210602
+cafemiro	CAFE MIRO(카페미로)	20230426	209	향남읍 한절이2길 5-16	20220308
+cafemiso	cafe Miso	20230718	212	오포로 118	20130109
+cafemj	cafe mj(카페엠제이)	20240819	109	금령로39번길 8-6	20220524
+cafemodernb	CAFE MODERN B (카페 모던비)		29	백제고분로34길 24	20181127
+cafemoment	Cafe Moment		166	오수면 충효로 2110	20250321
+cafemoon	Cafe moon		229	소호6길 7-1	20180517
+cafemoon	Cafe.MOOn(카페.문)		152	홍북읍 충남대로 24	20150429
+cafemoon	CafeMoon(카페문)		77	달삼로 75	20161010
+cafemoran	cafe Moran(카페모란)		160	금동로 15-12	20260828
+cafemorrow	Cafe. MORROW(카페마로우)		27	서초대로 253	20100303
+cafemoslow	Cafemoslow(카페모슬로우)		256	대정읍 신영로 46	20250211
+cafemozart	Cafe Mozart(카페 모짜르트)	20240425	63	열우물로 97	20170919
+cafemule	CAFE MULE(카페뮬)		3	동소문로22길 64	20170315
+cafemundo	CAFE MUNDO(카페문도)		3	장위로 27	20180627
+cafemusto	Cafe Musto(카페 무스토)	20240528	27	효령로 83	20210813
+cafemy89	Cafe MY89(2호점)	20260530	196	해천길 20	20260528
+cafen	cafe N	20241220	203	삼동면 죽방로 39	20220408
+cafen	cafe N(카페앤)		223	소양로 105	20260313
+cafenabi	Cafe Nabi(카페나비)		29	백제고분로34길 19	20111207
+cafenamoo	Cafe Namoo (카페나무)	20230203	25	신림로11길 40	20110222
+cafenamu영우성균관대	Cafe Namu 영우 성균관대		0	성균관로 25-2	20130911
+cafenana	cafe nana(카페나나)		87	호국로1351번길 14	20190326
+cafenata	Cafe Nata		33	대영로243번길 46	20160609
+cafend	Cafe N.D (카페 엔디)		176	낙동면 영남제일로 51-14	20121108
+cafeneung	cafe neung(카페능)		50	포석로1068번길 3	20190123
+cafenewel	cafe.newEL(카페.뉴엘)		145	대해로 890	20140605
+cafenewyork	CAFE NEWYORK		112	장호원읍 장터로 26	20161220
+cafeni	CAFENI(카페니)		82	덕영대로1142번길 5	20221222
+cafenine	CAFE.NINE(카페.나인)		186	지천면 신동로 95-8	20200317
+cafenine	cafe nine(카페나인)	20260728	208	동탄대로6길 19	20170925
+cafeniz	Cafe Niz(카페니즈)		121	화암면 화암동굴길 12-19	20221017
+cafeno37	CAFE NO 37(37번지 카페)		0	삼청로2길 지하 29-1	20120814
+cafenoah	cafe NOAH (카페노아)	20251107	16	목동중앙남로3길 23	20210226
+cafenunu	cafenunu(카페누누)		143	공주여고길 3	20090824
+cafeo	CAFE O		27	효령로29길 52	20241204
+cafeo	CAFE O (카페 오)		220	팔용로 36-1	20221021
+cafeoas	cafe oas	20240109	112	어재연로 21	20230428
+cafeoasis	Cafe Oasis(카페 오아시스)		57	하늘달빛로64번길 4	20260115
+cafeofus	CAFE OF US	20230919	240	산동면 지리산온천로 261	20130529
+cafeoger	cafe O ger(카페 오거)		162	구이면 덕평로 189	20230222
+cafeohlala	Cafe Oh Lala (까페 올랄라)	20240830	108	신우실로 65	20220829
+cafeolive	CAFE OLIVE(카페 올리브)	20231113	162	이서면 이서로 61	20200402
+cafeoma	cafe oma(카페 오마)	20251014	233	서석로 85	19880120
+cafeon	CAFE ON(카페온)		114	김포한강1로97번길 32-35	20240603
+cafeon	Cafe on		213	증평읍 충청대로 1758	20120413
+cafeon	Cafe on (카페온)	20261109	107	내손순환로 32	20160330
+cafeon	cafe ON(카페온)		176	삼백로 255	20200804
+cafeon	cafe:on(카페:온)	20260713	109	포곡읍 포곡로272번길 11	20230504
+cafeone	Cafe One(카페 원)	20261204	27	신반포로 176	20181016
+cafeone	cafe On.E(카페온이)		230	자경1길 10-73	20260220
+cafeone	cafe On.E(카페온이)	20260220	230	팔마1길 3	20130924
+cafeoneu	CafeONE.U(카페원유)	20261201	91	까치로20번길 24-39	20201214
+cafeoni	CAFE Oni(카페오니)	20230403	17	강서로45가길 54	20211005
+cafeonna	CAFE ONNA(카페 온나)		169	변산면 채석강길 25	20210907
+cafeonset카페온셋	cafe onset 카페온셋		5	회나무로26길 26	20260209
+cafeonulun	Cafe OnuLun(카페오느른)		110	동백죽전대로 444	20160203
+cafeonus	cafe onus(카페 온어스)		29	석촌호수로 61	20190403
+cafeoort	cafe oort(카페 오르트)		108	미사대로 520	20210521
+cafeopening	CAFE OPENING		204	금남면 섬진강대로 962	20170110
+cafeoppen카페오픈	CAFE OPPEN 카페오픈		193	남망공원길 3	20221209
+cafeorange	cafe orange(까페오렌지)		0	수표로 96	20111124
+cafeorosina	Cafe' Orosina (오롯이,나)	20260129	111	탄현면 헤이리마을길 93-102	20240508
+cafeougi	Cafe OUGI	20260130	22	독산로58나길 48	20180420
+cafeoz	CAFE OZ(카페오즈)	20240930	17	강서로 178	20220502
+cafepaam	Cafe PAAM(카페 팜)		106	산본로323번길 26-18	20110317
+cafepage	cafe page(카페 페이지)	20230930	126	동송읍 이평3로 154-5	20230331
+cafepapago	Cafe Papago(카페 파파고)		3	종암로 12	20140610
+cafeparis	Cafe Paris (카페파리)		116	청평면 경춘로 1401	20030623
+cafepart	Cafe Part(카페파트)		21	부천로 47	20121224
+cafepasadena	Cafe Pasadena		25	신림로59길 14	20231207
+cafepasadena	Cafe Pasadena	20231207	25	신림로59길 14	20121008
+cafepaul	Cafe Paul		107	초평동 278-9 왕송호수공원 내	20161220
+cafephilo	cafe PHILO(카페필로)		17	강서로56길 44	20211001
+cafephilos	CAFE PHILOS(카페필로스)		110	서천동로83번길 2	20211025
+cafepinggr	cafe pinggr (카페 핑그르)		16	신목로5길 10	20061109
+cafeponte	Cafe Ponte(폰테)		68	영흥면 선재로 76-16	20190409
+cafepoodle	Cafe Poodle	20230126	229	신기남1길 19	20180409
+cafepos	Cafe Pos(카페포스)	20250903	3	솔샘로16길 11	20210325
+cafepromenadesdete	cafe promenadesdete(카페프롬나즈데떼)	20240816	16	신정중앙로 48	20180528
+cafepub	Cafe Pub(카페 피유비)	20260805	24	사당로17길 3	20240304
+cafepvcs	CAFE PVCS(카페 피브이씨에스)		28	언주로164길 15-8	20221201
+cafepvcs	CAFE PVCS(카페 피브이씨에스)	20260903	5	이태원로 210	20221201
+cafequerencia	cafe Querencia(카페 케렌시아)	20251105	98	일산로 368	20230807
+cafequerenciacc	Cafe Querencia C&C(케렌시아)	20260922	27	신반포로 205	20180913
+cafequestion	CAFE QUESTION(카페퀘스쳔)		136	영동읍 눈어치중2길 18	20170217
+cafer	CAFE R(카페알)		114	양촌읍 학운산단3로25번길 13-22	20200708
+caferain	cafe rain(카페레인)	20240415	114	김포한강10로133번길 82	20220308
+caferainbow	CAFE RAINBOW(무지개 카페)	20251216	87	범골로 137	20150514
+caferainbow	cafe rainbow (카페 레인보우)		27	강남대로8길 16-17	20130704
+caferatu	Cafe Ratu(카페라뚜)	20231226	81	장다리로306번길 13	20140305
+cafere	cafe Re& (리엔)		27	사평대로55길 123	20180523
+cafere	cafeRe		112	부발읍 무촌로18번길 123	20161101
+caferee	cafe Ree(카페리)	20230102	210	정남면 수면길 44	20201204
+cafere차지	CAFE RE,차지		11	마들로 672-24	20220622
+cafere호떡	cafe Re 호떡	20241119	222	마음로 272-11	20221123
+cafericco	CAFE RICCO(카페리코)	20230330	231	상야4길 16-10	20190816
+cafericco	CAFE RICCO(카페리코)	20230330	231	상야4길 16-10	20190816
+caferiposo	CafeRiposo(카페리포소)		225	안덕벌로98번길 1	20181024
+caferirissblue	Cafe ririss blue(카페 리리스 블루)		145	해수욕장3길 11-10	20110714
+caferitz	Cafe Ritz (카페리츠)	20251210	30	양재대로102길 26	20141217
+caferosa	cafe Rosa(카페로사)		238	담양읍 추성로 1356	20180302
+caferoum	CAFE ROUM	20240823	4	칠패로 27	20090507
+caferoutine	(카페루틴)CAFE ROUTINE		21	상동로117번길 43	20210831
+caferuhe	CAFE RUHE		207	야로면 가야산로 966	20230908
+caferyul	cafe ryul(카페률)		202	고성읍 성내로135번길 10	20210430
+cafes1025	CAFE S1025	20240626	254	암태면 박달로 362-4	20230118
+cafesangd	CAFE SANG:D(카페 상디)	20260409	46	광장로56번길 67	20240719
+cafescenecafe	cafe scene cafe(카페 씬 카페)	20240702	1	연서로 31	20220308
+cafescent247	Cafe Scent 24.7	20240131	29	올림픽로35가길 16	20180921
+cafesea	cafe＆sea	20250424	97	장사항해안길 64-3	20110720
+cafeseason23	Cafe season 23'(카페시즌23')		109	모현읍 외개일로 16	20230116
+cafeseattle	cafe seattle(카페시애틀)	20260729	230	삼산로 20	20140320
+cafeseek	Cafe Seek(카페씨크)	20240426	229	장성5길 16	20200417
+cafeseemo	CAFE SEEMO (카페씨모)		30	고덕로38길 69	20180523
+cafeserendipitybrunchdining	cafe serendipity brunch&dining(세렌디피티 브런치		87	쌀광길 66	20230724
+cafesesi	cafe sesi(카페세시)		113	서인동 13 B동 18	20220926
+cafeskylibrary	CAFE SKY & LIBRARY(카페하늘도서관)	20250110	27	서래로 32	20120814
+cafeslate	cafe SLATE(슬레이트)		70	추부면 서대산로 533	20210525
+cafesloop	cafe sloop(카페 슬루프)		113	안성맞춤대로 1328	20190604
+cafeslur	cafe slur(카페슬러)	20230901	22	독산로67길 9	20191021
+cafesociety감정수거함	cafe society(카페 소사이어티) 감정수거함	20230620	1	증산로 337	20210712
+cafesol	CAFE SOL(까페솔)	20251231	82	세지로126번길 47-1	20230915
+cafesolo	Cafe solo(카페솔로)	20250317	65	검암동 876-1 시천교8	20160518
+cafesom	cafe SOM (카페솜)	20251217	208	동탄반송3길 50-1	20130814
+cafesoo	Cafe SOO(카페수)		113	강변남로 82	20210604
+cafesopia커피볶는집	Cafe Sopia 커피볶는집		29	양재대로 1222	20120214
+cafesorbus	cafe SORBUS	20231206	27	방배로26길 71-5	20201201
+cafesoul	cafe soul(카페소울)	20240322	3	고려대로1길 17	20180831
+cafesoulmate	Cafe Soulmate(소울메이트)	20240910	171	장량로18번길 12-28	20180828
+cafespeciale스페찰레	cafe speciale 스페찰레		20	개봉로18길 25	20180221
+cafestay	CAFE STAY		223	가남읍 경충대로 1265	20180608
+cafestay	Cafe Stay(카페 스테이)		22	독산로 267	20150205
+cafestella	cafe stella(카페 스텔라)		22	가산디지털2로 53	20260325
+cafestone	CAFE STONE		179	부계면 한티로 1525-6	20190723
+cafestone	CAFE STONE		223	월평로 7	20190509
+cafestone	CAFE STONE(카페스톤)		222	연서면 도신고복로 903	20160526
+cafestreet1597	Cafe Street 1597(카페스트릿 1597)	20231208	25	남부순환로 1597-6	20221004
+cafesunny	cafe sunny		103	동구릉로136번길 57	20210526
+cafesweetbitter	Cafe Sweet & Bitter(카페 스위트 앤 비터)	20240122	152	홍성읍 내포로 127	20200617
+cafesweetbox	cafe sweet box		108	미사강변동로 100-1	20211008
+cafet	CAFE T	20240725	12	동일로 992	20130401
+cafet	CAFE T(카페티)	20240618	27	강남대로79길 35	20190514
+cafetan	CAFE tan	20251113	108	미사강변한강로334번안길 19	20210517
+cafetang	Cafe tang(카페탕)		211	효행로707번길 30	20141113
+cafete	CAFETE(카페트)	20231220	84	느티로51번길 5	20220503
+cafeteatime	cafe Tea Time(카페 티타임)		129	서화면 금강로 1761	20220824
+cafeteria	CAFETERIA(대식당)		216	내촌면 금강로2536번길 27	19941228
+cafeteria	Cafeteria(카페테리아)		229	내동길 24	20151217
+cafeteria	cafeteria(카페테리아)		78	명덕로 10	19980624
+cafeteriahome	Cafeteria Home(카페테리아홈)		3	지봉로 175	20191122
+cafeterrace	Cafe terrace (카페테라스)		146	온궁로 28-1	20160429
+cafethanku	Cafe Thank U(카페땡큐)		35	중리로 35	20190712
+cafethat	Cafe That(카페댓)	20230220	27	사평대로53길 64	20181105
+cafethe	CAFE THE(더샾)		103	동구릉로136번길 37	20141215
+cafethe	Cafe'The'(카페떼)	20250923	226	월평로184번길 101	20130524
+cafethe	Cafe. The	20240710	20	경인로 31-32	20060914
+cafethe1stcare카페더퍼스트케어	CAFE, The 1st Care 카페, 더 퍼스트케어		27	강남대로 381	20180205
+cafethe9	Cafe The 9		1	통일로 623	20151102
+cafethecoke	Cafe The Coke	20231004	251	장성읍 역전로 87	20170207
+cafethegreen	Cafe. The Green(카페 더 그린)	20260511	195	가야로22번길 11	20190516
+cafethehume	cafe the hume(카페더흄)		34	APEC로 17	20220511
+cafethemany카페더마니	CAFE THE MANY 카페 더 마니		5	새창로45길 26-1	20260401
+cafethemoon	Cafe the MOON	20260604	27	동산로6길 41-14	20231124
+cafethen	Cafe The N (카페더앤)		131	현남면 개매길 260	20200908
+cafetheriver	CAFE THE RIVER	20260604	223	강변유원지길 105	20170421
+cafethetree	Cafe The Tree		27	서초대로77길 54	20100331
+cafetheyoul	cafe the youl(카페더율)		211	세자로 480	20181112
+cafethe띤뚜	CAFE THE 띤뚜		25	관악로16길 41	20230720
+cafethe윤	CAFE  THE 윤	20260716	245	마량면 마량5길 33	20170710
+cafethirstea	cafe thirstea (카페 썰스티)		29	오금로16길 12	20180503
+cafethreemonkeys	Cafe Three Monkeys(카페쓰리몽키즈)		82	율전로63번길 5-10	20200318
+cafetiling	Cafe TILING(카페타일링)		22	시흥대로150길 11-7	20191122
+cafetime	Cafe Time		106	금산로50번길 9	20230203
+cafetime	cafe Time(카페타임)	20251223	222	마음로 151	20221102
+cafetorrado	cafe torrado(까쎄 토라도)		152	홍성읍 문화로80번길 12	20150706
+cafetory	cafe tory(카페토리)	20231219	109	백옥대로 1396	20210325
+cafetouche	CAFE Touche(카페 투셰)		5	신흥로12길 1	20260826
+cafetowb	CAFE TOWB(카페토브)		106	산본로 390	20020517
+cafeumplate	Cafe um plate(카페움플레이트)		17	마곡중앙1로 72	20161109
+cafeuni	Cafe UNI(카페 유앤아이)	20260918	91	소사로819번길 33	20190328
+cafeurbanite	Cafe Urbanite		27	서초대로 261	20150326
+cafeurbanos카페얼바노스	Cafe Urbanos 카페 얼바노스	20250925	221	시청1로 75	20250402
+cafeurp	CAFEURP(카페유알피)		117	세계로 10	20230210
+cafeurpresent	cafe ur present		112	백사면 청백리로 42	20190802
+cafev	cafe V	20260330	98	무궁화로 43-55	20151116
+cafevallure	cafe vallure		10	도봉로23나길 2	20211021
+cafevenezia	cafe venezia		254	암태면 진작지길 227-2	20190429
+cafeverona	Cafe Verona(카페 베로나)		22	서부샛길 584	20170213
+cafeview	Cafe VIEW(까페 뷰)		229	장성3길 6	20190923
+cafeview	Cafe View(카페뷰)	20231128	110	강남동로 3	20220531
+cafevilladegrick	Cafe villa de Grick(카페 빌라 드 그릭)	20230403	14	연세로11길 28	20210331
+cafevilladegrick	Cafe villa de Grick(카페 빌라 드 그릭)	20241230	14	연세로11길 28	20230403
+cafevollmoon	Cafe Vollmoon(카페폴문)	20250602	82	수인로621번길 60	20160112
+cafewalnut	Cafe Walnut(커피, 호두나무)	20230620	108	하남대로 747	20230615
+cafewalnut	Cafe Walnut(커피,호두나무)		108	서하남로390번길 96 (춘궁동	19960806
+cafewalnut	Cafe Walnut(커피,호두나무)	20240910	108	하남대로 747	20240909
+cafewalnut	Cafe Walnut(커피,호두나무)	20241015	108	하남대로 747	20241011
+cafewalnut	Cafe Walnut(커피,호두나무)	20241112	108	하남대로 747	20241106
+cafewalnut	Cafe Walnut(커피,호두나무)	20241119	108	하남대로 747	20241118
+cafewayhome	cafe wayhome(카페 웨이홈)		29	풍성로26길 47	20180725
+cafewim	cafe wim(카페윔)	20230127	25	신림로66길 15	20171114
+cafewithd도봉점	Cafe with :D 도봉점	20230801	11	마들로 695-1	20180918
+cafewon	cafe won		122	홍천읍 와동로 42	20260611
+cafewua	cafe Wu.A(카페우아)		212	퇴촌면 천진암로 336	20150521
+cafey	CAFE Y(카페와이)		113	원곡면 원암로 114-1	20200106
+cafey	Cafe Y(카페 와이)	20231128	64	마장로 550	20131216
+cafey	cafe y(카페와이)		113	대덕면 대학1길 17-2	20220727
+cafeyah고양스타필드점	CAFE YAH(카페야) 고양스타필드점	20230608	101	고양대로 1955	20210909
+cafeyello	Cafe YELLO(카페 옐로)	20250214	106	금산로 4	20230824
+cafeyep	cafe YEP(카페 옙)	20260121	145	대천방조제로 18	20170207
+cafeyes	CAFE YES(카페예스)	20260511	239	옥과면 대학로 141	20240222
+cafeyolo	cafe yolo		252	신지면 명사십리길 71-28	20170404
+cafeyoni	Cafe YONI(카페 요니)		105	박동길 7	20220629
+cafeyoon	Cafe YOON(카페윤)	20240701	29	거마로15길 18	20180529
+cafeyoung	cafe.young (카페영)	20250226	20	고척로 127	20191021
+cafeyo카페요	CAFEYO카페요	20240607	29	백제고분로12길 8	20190729
+cafeyulpy	cafe yulpy(율피카페)	20240409	207	봉산면 영서로 1556	20200224
+cafeyulpy	cafe yulpy(율피카페)	20240424	207	봉산면 영서로 1556	20200224
+cafeyuri	Cafe Yu-Ri(카페 유리)	20260219	230	해룡면 매안2길 17	20190201
+cafey카페와이	cafe Y 카페 와이		29	송파대로 366-9	20211029
+cafezone	cafe zone(카페존)		109	원삼면 원양로 475	20260909
+cafezygo	cafe Zygo(카페자이고)		22	가산디지털1로 226	20170705
+cafe人	cafe人 (카페인)	20241210	25	성현로 80	20160129
+cafe安	cafe 安(편안할안)		27	양재대로11길 36	20091112
+cafe愛오다경남도의회점	Cafe愛오다 경남도의회점		219	상남로 290	20190328
+cafe愛오다단감점	Cafe愛오다 단감점	20250312	219	동읍 동읍로359번길 27	20161026
+cafe愛오다무동점	Cafe愛오다 무동점		219	북면 무동리 103-2 최윤덕도서관 지하1층	20171130
+cafe甫	Cafe 甫	20250423	0	창경궁로 136	20160425
+cafe靑	Cafe 靑		189	울진읍 읍내5길 29	20190923
+cafe가곡리	cafe 가곡리		136	양산면 송호로 8	19970730
+cafe가막재다원	Cafe 가막재다원		242	보성읍 봉화로 53	20130326
+cafe가온			212	경안안길 47-3	20250806
+cafe감꽃	cafe 감꽃		161	금구면 대율2길 83	20250221
+cafe감추	Cafe(카페)감추		119	감추로 35-1	20220517
+cafe갑비고차	cafe 갑비고차	20230411	67	강화읍 북문길 30	20150318
+cafe강낭콩	cafe.강낭콩	20250623	16	월정로 234	20211022
+cafe갤러리펫	cafe&갤러리펫		111	상지석길 404-3	20150403
+cafe거기	Cafe(카페)거기		64	장기로14번길 1	20140528
+cafe건			157	월명로 384	19991231
+cafe경성레코드			98	무궁화로 31-1	20220825
+cafe고냥고냥	CAFE. 고냥고냥	20230308	113	공도읍 대림동산길 113-13	20200103
+cafe골목	cafe 골목		200	가야읍 함안대로 555	20230621
+cafe골목	cafe 골목	20230621	200	가야읍 함안대로 555	20170731
+cafe곰퀼트	Cafe 곰퀼트		1	수색로 217	20120518
+cafe공간			229	흥국상가길 26	20240722
+cafe공간		20240625	186	석적읍 서중리1길 32	20200722
+cafe공감	CAFE 공감	20241224	129	북면 원통로 292	20160629
+cafe공감	Cafe 공감		216	소흘읍 송우로 101-12	20120625
+cafe공감	Cafe 공감		95	중앙로33번길 105-21	20160929
+cafe공일공칠	CAFE공일공칠	20251208	9	숙선옹주로 6-9	20180612
+cafe구산블루스	Cafe 구산블루스		189	기성면 기성로 108	20170310
+cafe구장길9			209	팔탄면 구장길 9	20171117
+cafe그꽃길	Cafe 그꽃길		230	덕암삼거리길 38	20170714
+cafe그랑아벤트리	cafe 그랑 아벤트리	20230113	0	우정국로 46	20120928
+cafe그런날in서초	cafe 그런날 in 서초		27	명달로 105	20250425
+cafe그루	cafe 그루		29	새말로10길 14-1	20160422
+cafe그리팅스하우스	Cafe 그리팅스하우스	20260402	4	후암로58길 21	20160714
+cafe그림	Cafe(카페)그림	20230602	64	아나지로198번길 12	20140508
+cafe그집	Cafe 그집		218	진동면 신서촌3길 19	20210331
+cafe글로리즈	CAFE 글로리즈		169	변산면 변산해변로 796	20221221
+cafe글린공원	Cafe글린공원	20251210	114	양촌읍 석모로5번길 34-1	20181002
+cafe금천리	CAFE 금천리	20251021	206	안의면 광풍로 132	20230215
+cafe기억나	Cafe 기억나	20250110	67	선원면 선원사지로191번길 19	20211130
+cafe기와giwa	CAFE 기와 GIWA	20240422	50	원화로181번길 13-2	20130701
+cafe기찻길옆	cafe 기찻길 옆(카페 기찻길 옆)	20250926	58	샛골로73번길 44	20220519
+cafe까망콩withrestaurant	cafe.까망콩with Restaurant		247	영암읍 기찬랜드로 41-7	20240726
+cafe깔룽	cafe 깔룽	20231229	37	명서로 154	20211208
+cafe꼬다리	cafe 꼬다리	20250701	82	정조로 574	20140523
+cafe꽁이네	Cafe꽁이네		104	수동면 비룡로1378번길 9	20180619
+cafe꽃	Cafe꽃	20260406	16	오목로 1	20240403
+cafe꽃섬	Cafe, 꽃섬		245	강진읍 향교로 54-1	20210804
+cafe꽃섬	Cafe, 꽃섬	20231028	245	마량면 미항로 152	20220504
+cafe꽃섬	Cafe, 꽃섬	20261031	245	마량면 미항로 154	20260331
+cafe꽃섬	Cafe, 꽃섬(마량놀토)	20241109	245	마량면 미항로 152	20240417
+cafe꽃섬	Cafe, 꽃섬(마량놀토수산시장)	20251025	245	마량면 미항로 152	20250310
+cafe꽈배기어라	cafe 꽈배기어라		253	지산면 소앵무길 42	20211214
+cafe끌림	CAFE끌림	20260406	203	미조면 미조로 220	20161219
+cafe나누기	cafe(카페)나누기	20261116	3	돌곶이로22길 14	20181227
+cafe나는	cafe 나는	20230707	158	무왕로20길 25	20220607
+cafe나로미갤러리	cafe 나로미 갤러리	20240305	0	자하문로 298	20131021
+cafe나무	CAFE 나무(카페 나무)	20260430	98	산두로 187	20140326
+cafe내가	Cafe 내가		67	내가면 고비고개로741번길 56-20	20211201
+cafe냥		20241226	82	권선로544번길 15-4	20230227
+cafe냥갱	cafe 냥갱	20241129	44	거제천로230번길 17	20210604
+cafe너나들이	cafe 너나들이	20250402	3	솔샘로25길 20	20190923
+cafe너에오늘	Cafe 너에 오늘		151	정산면 천장호길 145	20221014
+cafe노들수	cafe 노들수	20250702	24	노량진로 223	20111124
+cafe눈코입꽃	CAFE 눈코입&꽃	20250116	9	양원역로 2	20130521
+cafe느티나무	cafe 느티나무		176	은척면 봉중1길 5	20250310
+cafe늘	cafe 늘		160	큰들2길 12-38	20260819
+cafe늘봄	Cafe 늘봄		158	무왕로 969	20150128
+cafe늪	Cafe(카페):늪		76	중앙2길 4-2	20210701
+cafe다구스토	Cafe 다 구스토		4	퇴계로50길 56	20170202
+cafe다얼	CAFE. 다얼		239	옥과면 리문5길 11-5	20200715
+cafe다얼	CAFE.다얼	20230531	239	곡성읍 곡성로 898	20230427
+cafe다온		20260130	26	비전4로 47	20230330
+cafe다온	Cafe 다온		34	센텀중앙로 170	20220107
+cafe다온	Cafe, 다온	20240925	25	신림로 212	20220922
+cafe다옴		20261119	96	신봉1로 296-19	20190719
+cafe다품	cafe 다-품		0	율곡로23길 18-8	20190404
+cafe달촌	cafe 달촌	20250415	201	계성면 평성길 31	20240909
+cafe담길	cafe 담길		161	백구면 금백로 1218	20251217
+cafe대명리472	CAFE대명리472		114	대곶면 대명항1로28번길 43	20201104
+cafe대치리155	CAFE대치리155		153	덕산면 대치3나길 40-1	20260312
+cafe더담	cafe 더담	20230918	34	윗반송로51번길 119	20191007
+cafe더담	cafe 더담	20261102	34	윗반송로51번길 119	20230918
+cafe더명가	Caf'e 더명가		99	각골로7길 5	20261008
+cafe더뷰			196	삼랑진로 1540-9	20210531
+cafe더숲	Cafe(카페) 더 숲		106	용호2로 9	20020906
+cafe더존	Cafe 더 존		23	경인로 833-1	20250416
+cafe데미타세		20261201	65	가정로 315	20210120
+cafe도란	Cafe도란		75	석봉로58번길 73	20261217
+cafe도란도란		20260128	85	박석로 26	20210726
+cafe도로시	CAFE도로시		104	와부읍 덕소로 180	20190705
+cafe도토리	cafe(카페)도토리	20230911	114	대곶면 대곶북로 389	20221121
+cafe돌피	Cafe_돌피	20250807	227	두꺼비로19번길 5-1	20210924
+cafe돌하우스월드			83	서부로2181번길 7	20100823
+cafe동피랑에서		20260304	193	동문로 22	20160215
+cafe동행		20230303	233	구성로194번길 19	20170331
+cafe뚜기	cafe 뚜기		58	자유공원로 5-1	20131205
+cafe뜨레	cafe 뜨레		28	테헤란로114길 11	20180201
+cafe라떼	cafe. 라떼		189	평해읍 직산리 174	20240318
+cafe라또르	Cafe 라또르	20251229	222	마음안1로 137	20241212
+cafe라온			216	화현면 화동로 564 (2층 일부) 2층 8호	20190926
+cafe라온		20231215	183	화양읍 양정길 94	20150706
+cafe라움	CAFE라움		118	금성로23번길 16	20171114
+cafe라움	CAFE라움(2026 월화거리야시장 4월)	20260424	118	금학동 9-9 월화거리 일원	20260423
+cafe라이스	cafe 라이스		30	구천면로 442	20090903
+cafe라임	CAFE라임		17	곰달래로 173	20180509
+cafe랑	Cafe'랑'	20250122	109	동부로 46-1	20230706
+cafe레몬	CAFE레몬(카페레몬)	20231127	25	신원로3나길 2	20200527
+cafe레브	cafe 레브		33	정공단로 27	20170607
+cafe레이크한	cafe, 레이크한		128	양구읍 고대리 636-1	20200507
+cafe루살로메		20230523	209	수노을2로 11	20190719
+cafe루앤비	Cafe루앤비(예산터미널점)	20240408	153	예산읍 금오대로 35-21	20200423
+cafe루앤비	cafe루앤비(울산송정점)	20240417	79	화동로 36-2	20171026
+cafe룸335	Cafe룸335	20230914	211	병점동로 151-1	20220113
+cafe르느와르	cafe(카페) 르느와르	20230623	61	앵고개로 94	20191213
+cafe리치모아	cafe.리치모아	20230303	45	가음로15번길 52	20210222
+cafe리프부산송점본점	Cafe 리프 부산 송점 본점		34	송정해변로 30	20240705
+cafe마노아	cafe 마노아	20230330	207	봉산면 압곡3길 9	20031119
+cafe마당e			209	남양읍 고향의봄길 269	20230828
+cafe마로니에	Cafe 마로니에		0	이화장길 66	20220523
+cafe마루	cafe 마루		61	앵고개로87번길 39	20240419
+cafe마를린먼로	cafe 마를린먼로		250	백수읍 백수로 843-4	20170406
+cafe마망드팡	cafe 마망드팡	20250729	87	장곡로 620	20200604
+cafe마북로71	CAFE마북로71		110	마북로 71	20230710
+cafe마북로71	CAFE마북로71	20230710	110	마북로 71	20230706
+cafe마시다	Cafe(카페)마시다		216	군내면 호국로 1536-22	20201015
+cafe마실	cafe 마실		250	영광읍 물무로2길 45	20111124
+cafe마카리조	cafe마카리조(카페마카리조)		237	풍영로101번안길 11-8	20120427
+cafe만나	(카페)cafe만나		226	용암로103번길 19	20241008
+cafe맑은	Cafe,맑은(카페,맑은)	20230413	64	장제로743번길 2	20170803
+cafe맑음	Cafe 맑음		23	선유동2로 65-1	20011024
+cafe망월천		20230526	108	미사강변중앙로 173	20180911
+cafe멈	CAFE멈		82	호매실로166번길 10	20211018
+cafe메가cgb	Cafe 메가 CGB	20251015	1	갈현로4길 26	20240419
+cafe멜바스			97	중앙로 245	20240110
+cafe모이라	cafe 모이라		137	덕산읍 자안로 9	20230418
+cafe무학정거장	CAFE 무학정거장		202	고성읍 송학고분로300번길 3	20210804
+cafe미뇽	cafe'미뇽(카페미뇽)	20230515	72	용소로 16	20170828
+cafe미수씨	Cafe미수씨	20240806	112	마장면 서이천로 21	20200722
+cafe미완성	CAFE(카페) 미완성,	20230220	87	오목로225번길 105	20170811
+cafe미후	cafe 미후	20231222	161	금산면 모악로 464	20180702
+cafe민들레	CAFE & 민들레	20230523	107	갈미2로 30	20170331
+cafe밀양	Cafe 밀양		196	중앙로 118	20170327
+cafe백파선	Cafe 백파선		195	상동면 상동로 562	20170511
+cafe벌통	cafe 벌통		222	조치원읍 세종로 2649	20250226
+cafe베네치아	CAFE 베네치아		16	지양로17길 1	20260508
+cafe베델	cafe(카페)베델		26	평택5로 254	20230501
+cafe별	cafe 별		207	합천읍 동서로 91	20141010
+cafe별채	Cafe 별채		3	고려대로27길 20	20010829
+cafe보니파시오	CAFE 보니파시오	20261102	67	길상면 까치골길 180	20250428
+cafe보들	cafe 보들		231	나주로 41-5	20220516
+cafe보라	Cafe보라		110	민속촌로11번길 14	20150731
+cafe봄	CAFE 봄		152	홍성읍 월산1길 43-4	20161220
+cafe봄	CAFE 봄		254	지도읍 해제지도로 1283-24	20260728
+cafe봄날	CAFE봄날	20231005	23	도신로4길 2	20160519
+cafe봄날	cafe 봄날		200	칠서면 계룡로 113-17	20230620
+cafe봄날	cafe 봄날		87	가능로15번길 23	20171127
+cafe봄봄예천점	CAFE 봄봄 예천점	20261020	187	예천읍 중앙로 20	20180626
+cafe봄봄의정부점	cafe봄봄 의정부점	20251231	87	장곡로 22	20180622
+cafe봉봉		20251231	82	정조로 520	20211007
+cafe봉봉	Cafe봉봉(카페봉봉)		47	기장읍 차성로436번길 8	20180509
+cafe봉봉	cafe 봉봉		152	홍성읍 법원로 10	20170324
+cafe북동56			236	금재로36번길 47-4	20201020
+cafe브리드	cafe브리드(카페브리드)		72	관저동로 158	20150202
+cafe블랑누아			160	주천면 정령치로 88	20190103
+cafe블리스9	cafe 블리스9	20240919	27	남부순환로364길 7-24	20190527
+cafe비온디앤	CAFE 비온디앤		4	세종대로18길 28	20250131
+cafe빙수	cafe&빙수		100	산단로 325	20250801
+cafe빨간비디오	cafe.빨간비디오		53	칠곡중앙대로95길 55	20230710
+cafe빨강머리anne	cafe빨강머리Anne	20260319	65	신현로 44	20140106
+cafe사개	CAFE사개		211	반월체육공원길 71-16	20230316
+cafe사과나무	cafe 사과나무	20250429	23	버드나루로7길 7	20071130
+cafe산책			26	안중읍 덕우2길 92-66	20180621
+cafe산청요	CAFE산청요		205	단성면 강누방목로499번길 106-13	20200311
+cafe산토리니	CAFE&산토리니		193	미수해안로 45	20190904
+cafe상화헌	cafe 상화헌		145	웅천읍 무챙이2길 24-15	20210402
+cafe샌드백	CAFE 샌드백		17	등촌로39길 17-5	20230418
+cafe서동리32	Cafe 서동리32		50	양남면 동남로 370-8	20210909
+cafe서면에가면	cafe 서면에 가면		150	서면 서인로 760	20240830
+cafe선물		20241224	92	심곡로 62	20230619
+cafe설렘	Cafe 설렘		113	공도읍 대신두길 28	20210611
+cafe소풍			176	북천로 91	20160901
+cafe소풍	cafe 소풍		248	삼향읍 삼향로 127-8	20210215
+cafe솔	CAFE 솔		121	신동읍 천포안길 32	20210709
+cafe솔바람	cafe 솔바람		247	삼호읍 용당로 320	20140822
+cafe솔향			68	북도면 시도로86번길 291-90	20160623
+cafe숍	cafe(카페).숍	20240320	110	강남서로67번길 1	20190306
+cafe수	Cafe 수		114	청송로 35	20210416
+cafe수니		20230810	119	샘실3길 80	20190906
+cafe수니의정원	CAFE수니의정원		122	홍천읍 마지기로142번길 27	20121026
+cafe수다	CAFE수다		18	강상면 강남로 697	20180821
+cafe수앤루	CAFE 수앤루		82	서부로1596번길 10	20160912
+cafe숲	Cafe 숲		216	소흘읍 송우로 39	20140528
+cafe숲	Cafe, 숲		208	동탄숲속로 68	20160630
+cafe숲	cafe' 숲		223	강변로 10	20160411
+cafe쉼	CAFE 쉼,		114	유현로238번길 8	20260415
+cafe쉼	Cafe 쉼		23	국회대로70길 23	20240715
+cafe쉼	Cafe(카페) 쉼;		23	신길로39길 20-1	20211207
+cafe쉼	cafe(카페)쉼		114	통진읍 김포대로 2096-33	20230526
+cafe쉼	cafe. 쉼,	20240201	176	서성로 8	20211202
+cafe쉼표하나	CAFE 쉼표하나		204	화개면 화개로 19	20140312
+cafe슈	cafe 슈		171	용두산길 26	20160811
+cafe슘	CAFE슘	20260427	82	서둔로251번길 23	20230811
+cafe스러움	Cafe, 스러움		24	보라매로3길 29	20100906
+cafe스피커	CAFE스피커		208	동탄기흥로257번나길 30-2	20240722
+cafe슬	CAFE슬	20240904	210	비봉면 양노로 108	20210917
+cafe시4랑	cafe 시4랑		22	독산로36길 14	20190226
+cafe시드니	cafe 시드니		29	정의로7길 13	20170516
+cafe시소	cafe 시소		27	강남대로 193	20210813
+cafe시오	Cafe.시오 (카페시오)		232	공영로 102	20181112
+cafe쑥꿀레			228	영산로59번길 43-2	20240812
+cafe씨게시판신서혁신도시점	CAFE씨게시판 신서혁신도시점	20250207	49	이노밸리로 322	20170117
+cafe씨밀레	Cafe 씨밀레		112	마장면 지산로 168	20230221
+cafe아니스	Cafe 아니스(Anise)	20260624	101	고양대로1384번길 60	20240208
+cafe아뜰리에	Cafe, 아뜰리에		22	디지털로9길 47	20210311
+cafe아띠124	Cafe 아띠124		206	안의면 광풍로 124	20250306
+cafe아리랑2호점	cafe아리랑 2호점		196	시청로 28	20200326
+cafe아우라지	cafe 아우라지	20260824	121	여량면 여량6길 30	20240306
+cafe아주좋은날	cafe 아주 좋은 날		214	금암로 183	20231012
+cafe아화2023	CAFE아화2023	20250804	50	서면 내서로 378	20230731
+cafe안경다리	cafe 안경다리		121	신동읍 함백로 563	20160329
+cafe안녕하루			111	탄현면 검산로519번길 48-28	20200217
+cafe알랑몰랑	CAFE알랑몰랑	20231005	170	오천읍 남원로 85-73	20210726
+cafe야그	Cafe-야그(카페-야그)		238	창평면 의병로 37	20170405
+cafe어울	CAFE어울(소사점)		92	경인옛로 73	20200120
+cafe어울	CAFE어울(원미점)		21	부천로136번길 27	20171129
+cafe어퍼스트로피	cafe 어퍼스트로피	20230925	118	금성로 7	20191108
+cafe언제나봄	CAFE, 언제나봄	20260427	64	장제로997번길 20	20240930
+cafe엘림	cafe 엘림		13	호수로 710-1	20250425
+cafe여기	CAFE, 여기		36	서면로 39	20211223
+cafe여기	Cafe_여기	20241230	22	시흥대로142길 7	20190819
+cafe여기	cafe_여기	20260915	22	시흥대로142길 7	20241231
+cafe여기잇다	Cafe 여기,잇다	20240531	108	신평로 39-13	20220502
+cafe여로	cafe 여로		87	버들로47번길 13-66	20180430
+cafe여서	Cafe(카페)여서	20230131	229	여서1로 51	20220720
+cafe연	Cafe연(緣)	20250401	3	화랑로19길 70-14	20200814
+cafe연지곤지			212	곤지암읍 경충대로 729	20181207
+cafe열매맺은무화과나무	cafe 열매 맺은 무화과나무	20260928	108	미사강변한강로 146	20170316
+cafe예나	cafe 예나	20231204	87	회룡로105번길 14	20191021
+cafe예술가의정원	CAFE 예술가의 정원	20261002	147	부석면 간월도1길 59-20	20230426
+cafe오가다	cafe 오가다		22	디지털로 185	20180314
+cafe오가다	cafe 오가다	20250204	234	금화로 240	20160517
+cafe오늘		20241120	195	계동로129번길 8	20181207
+cafe오늘	Cafe 오늘		251	황룡면 뱃나드리로 168-1	20191106
+cafe오늘도봄	Cafe '오늘도 봄'(카페 '오늘도 봄')	20241107	29	새말로8길 25	20230413
+cafe오라	cafe 오라		67	불은면 삼동암길106번길 27-3	20200915
+cafe오르다	cafe 오르다		202	삼산면 두포5길 214	20240521
+cafe오사팔구		20251012	166	성수면 도인2길 50	20250923
+cafe오수올래	cafe 오수올래!		166	오수면 충효로 2050	20260312
+cafe오일제			157	수송동로 3	20181102
+cafe오하이오	CAFE 오하이오		183	청도읍 청화로 215	20170623
+cafe온	CAFE 온		182	영양읍 여남길 1	20220726
+cafe온담	Cafe.온담		124	영월읍 하송로 146-25	20261105
+cafe온재호두당평택팽성점	cafe온재,호두당 평택팽성점		26	팽성읍 송화택지로 150	20151118
+cafe옹글다			211	화산중앙로 28	20200709
+cafe옹달샘			163	백운면 임진로 1319	20220121
+cafe와디즈303	cafe 와디즈 303	20230904	15	토정로3길 11	20170523
+cafe와플리	CAFE와플리	20260608	82	덕영대로 1083	20230526
+cafe왜목			221	석문면 왜목길 33	20250709
+cafe요거프레소	Cafe 요거프레소	20231208	29	올림픽로 145	20131210
+cafe용문	Cafe용문		18	용문면 용문산로 634	20161005
+cafe용산로607			240	산동면 용산로 607	20200814
+cafe우든필	Cafe 우든필		58	인중로 43	20200821
+cafe우리사이	cafe(카페) 우리사이	20240513	1	은평로 42	20230512
+cafe윤슬	CAFE 윤슬		212	곤지암읍 광여로 63	20241122
+cafe윤슬	CAFE,윤슬		162	봉동읍 둔산1로 107	20220210
+cafe이렇듯우리는	CAFE 이렇듯우리는		176	모서면 백화로 780	20190212
+cafe이레	cafe이레(카페이레)	20250219	72	탄방로 85	20210330
+cafe이음	cafe 이음	20231127	108	신장동로29번길 25	20200717
+cafe이팝			205	금서면 동의보감로150번길 115	20130826
+cafe이플	Cafe'이플	20251210	208	동탄공원로1길 26-4	20250205
+cafe일산일상by빙수팝	cafe일산,일상 by빙수팝	20251020	98	무궁화로181번길 48	20150225
+cafe일오	CAFE 일오		4	남대문시장4길 28-12	20091016
+cafe일일	Cafe(카페)일일		3	삼양로 27	20190412
+cafe작은씨앗	Cafe 작은씨앗		133	용두천로44길 12	20171205
+cafe잔잔잔	Cafe 잔잔잔		235	군분로13번길 22	20201207
+cafe잠시여유	Cafe 잠시,여유	20250212	37	충렬대로 278	20191227
+cafe정	cafe정(情)	20250529	121	여량면 노추산로 749	20210426
+cafe정남진	cafe 정남진	20251002	244	장흥읍 토요시장2길 5	20170720
+cafe정모정모	Cafe 정모, 정모(情慕)	20240910	224	사운로 271	20200130
+cafe정원	CAFE정원		176	신서문1길 148	20161024
+cafe제동리	Cafe.제동리		219	대산면 제동길42번길 46	20240823
+cafe제리무드	Cafe제리무드		186	왜관읍 석전로 52-1	20190806
+cafe제월리	cafe 제월리		138	괴산읍 제월로 169	20220221
+cafe제이와이	Cafe 제이와이	20260225	224	덕암로108번길 65	20230222
+cafe제페토	cafe 제페토	20240417	24	남부순환로 2019	20150617
+cafe좋은날	CAFE 좋은날		65	가경주로40번길 10	20250611
+cafe좋은날	CAFE좋은날		219	천주로36번길 38-1	20210415
+cafe좋은날	cafe 좋은 날		23	신풍로 1	20251217
+cafe좋은데	CAFE좋은데(카페좋은데)	20241029	209	향남읍 발안공단로5길 7-3	20231107
+cafe준	CAFE준		236	중흥로173번길 7-2	20250818
+cafe중리북로46			35	중리북로 46	20180921
+cafe지산	CAFE지산		198	하북면 지산마을1길 10-17	20171129
+cafe집		20240902	51	서대구로62길 15-2	20160329
+cafe창고	CAFE 창고		106	엘에스로45번길 76	20240501
+cafe창평마실	cafe 창평마실		238	창평면 창평로 624	20200303
+cafe채송화	CAFE채송화(카페채송화)	20240220	65	가정로 322	20150326
+cafe천년	cafe 천년		245	대구면 청자촌길 8-4	20220329
+cafe천리향	CAFE 천리향		46	백양대로950번나길 14	20190619
+cafe춤추는사람들	cafe 춤추는 사람들	20230131	0	성균관로3길 11	20190401
+cafe치유하다	cafe,치유하다		222	보듬3로 95	20240501
+cafe치자옥수수찐빵	Cafe 치자옥수수찐빵		218	3·15대로 202	20210514
+cafe카페또우넛	CAFE 카페 또우넛	20241218	106	당산로 74	20220727
+cafe커피아노드립전문점	Cafe커피아노드립전문점		105	오산로62번길 15-8	20240816
+cafe커피연구소		20231108	114	김포한강4로 118	20200714
+cafe커피콩	cafe(카페) 커피콩	20250812	27	방배로 116	20150803
+cafe콩당콩당	CAFE 콩당콩당		231	교육길 45	20220412
+cafe쿠키당	cafe 쿠키당		214	서금암2길 20	20220404
+cafe쿰	Cafe쿰(카페쿰)		12	상계동 720-3 노원창일교회 1층	20230628
+cafe퀸	cafe 퀸		177	중앙로 115	20220531
+cafe태오			65	건지로 403-7	20220823
+cafe테이블		20240603	96	신봉1로 52-8	20190926
+cafe팔탄	CAFE 팔탄	20250930	209	팔탄면 온천로 561	20230112
+cafe팥지	CAFE 팥지(카페 팥지)		195	김해대로2324번길 29	20240402
+cafe폭포	CAFE 폭포(카페 폭포)		14	홍은동 429	20230315
+cafe풍차	CAFE 풍차		140	단양읍 수변로 61-1	20191216
+cafe프라하			231	내동길 14-2	20181203
+cafe피플	Cafe피플		106	금재로 58	20060822
+cafe하늘			129	인제읍 인제로112번길 40-22	20170822
+cafe하늘과땅사이	Cafe 하늘과 땅 사이	20230428	103	아차산로 356-1	20230411
+cafe하늘정원	Cafe 하늘정원		251	장성읍 내기길 16-35	20190611
+cafe하루	Cafe, 하루	20260413	82	서둔로 270-6	20231128
+cafe하비비	CAFE 하비비	20250602	29	법원로4길 17	20161108
+cafe하예랑	Cafe 하예랑	20250115	159	샘골로 151	20200529
+cafe하우스		20240201	135	옥천읍 신기2길 15-3	20170825
+cafe하임	cafe 하임		108	하남대로802번길 15	20151125
+cafe해	cafe(카페)ㄱ해	20260210	113	양성면 양성로 17-1	20170419
+cafe해랑	Cafe해랑(카페해랑)	20250529	61	봉재산로 20	20210416
+cafe해올			247	군서면 정자등길 17-10	20240722
+cafe해와달	Cafe 해와달	20250311	159	수성3로 53	20160107
+cafe헤븐	cafe 헤븐		29	마천로41길 23	20221013
+cafe호두나무		20250612	179	부계면 한티로 2128	20130927
+cafe홍	cafe 홍	20251224	80	온산읍 덕신1길 14	20161026
+cafe화산	Cafe 화산		246	화산면 해남화산로 1074	20210405
+cafe황토네	Cafe 황토네		57	용유서로172번길 28	20230807
+cafe후유	cafe(카페) 후유		200	칠원읍 함의로 47	20180517
+cafe희희	cafe 희&희		17	화곡로61길 122	20210210
+cafe힐링	cafe 힐링		98	소개울3길 54	20150721
+caffe123	CAFFE:123		222	부강면 시장길 2	20210518
+caffeancora	Caffe Ancora(카페 앙코라)		0	창덕궁길 124	20261012
+caffeattico	Caffe Attico(카페아티코)		17	강서로 419	20160219
+caffedz	Caffe DZ(카페디지)		1	진흥로1길 24	20161206
+caffeforesta카페포레스타	caffe foresta 카페 포레스타	20250703	20	디지털로33길 50	20101230
+caffegrego	Caffe grego(카페그레고)	20231206	114	양촌읍 양곡2로80번길 61	20220727
+caffeinthecorner	CAFFE IN THE CORNER(카페인더코너)		96	풍덕천로129번길 9	20181221
+caffeinthecorner광교상현점	CAFFE IN THE CORNER(카페인더코너) 광교상현점		96	광교중앙로 305	20250415
+caffelotus	Caffe Lotus(로터스)		107	초평동 370-2 	20170919
+caffemiso	CAFFE MISO(까페미소)		40	수영로 493	20050215
+caffemytien	caffe my tien(카페 마이티엔)	20240312	50	외동읍 모화남2길 5	20220518
+caffenostalgico	caffe NOSTALGICO(카페 노스탈지코)		215	덕계로4길 4	20250820
+caffespazio	Caffe SPAZIO(카페스파치오)		162	고산면 남봉로 126	20190116
+caffet	caffe T(카페 티)		72	만년로67번길 22	20120601
+caffeyoon	Caffe Yoon(카페윤)	20250604	176	시민운동장로 11	20231030
+caffe라면	CAFFE(카페) 라면	20230414	28	언주로 604	20211130
+caffe반월	CAFFE 반·월	20240307	29	법원로11길 25	20210820
+caffe오후		20250805	230	연향번영5길 6	20080325
+caffe츄러스	Caffe&츄러스	20241019	1	증산로 444	20241017
+caffe츄러스	caffe&츄러스		1	응암로4길 27-1 (응암동	20170214
+caffe츄러스	caffe&츄러스	20250405	1	증산로 444	20250401
+caffe츄러스	caffe&츄러스	20251025	1	증산로 444	20251021
+caffe츄러스	caffe&츄러스	20261030	1	연서로 231	20261016
+caffe츄러스	caffe＆츄러스	20260404	1	증산로 444	20260325
+caffe푸른나래	Caffe푸른나래	20231215	109	양지면 교동로 10	20170530
+caffe향	caffe 향		106	산본로323번길 21	20101102
+jycoffeeroasters	JY COFFEE ROASTERS(제이와이 커피로스터스)		47	기장읍 두호길 8-26	20150714
+matacasa	MATA CASA		112	영창로163번길 46	20240122
+matana	Matana(마타나)		109	백암면 삼백로503번길 2	20251209
+matcoffee	mat coffee(매트커피)	20251226	172	양금로 192	20220419
+matineecake	matinee cake(마티네케이크)		58	화도진로 28-1	20210416
+matok	Matok(마톡)	20250508	29	가락로11길 25	20230501
+mattjigo	Mattjigo(맛지고)		1	역말로 32	20210309
+savg	SAVG(세비지)		158	하나로11길 36-6	20261007
+savie	Sa Vie(사비)		139	금왕읍 탑골길 14	20100407
+savor	SAVOR(세이버)	20250707	98	고양대로1021번길 39	20210827
+savorite	savorite(세이버릿)		29	송파대로49길 50	20220907
+savorycoffee	savory coffee(세이보리 커피)		223	가남읍 태평2길 44	20130522
+眞갈비	眞(진)갈비		25	광신길 237	20010824
+갈곶야식당			105	경기대로 15	20181108
+감칠			15	와우산로3길 32	20240306
+감칠			8	능동로31길 22 (군자동	20110616
+감칠		20240122	117	지정면 신지정로 322-1	20201127
+강청마을식당		20231221	230	서면 강청길 100	20170120
+갬성떡볶이꼬마김밥	갬성떡볶이&꼬마김밥	20231123	44	고분로 141	20231107
+겐고			40	수영로408번길 20	20200311
+공명선산곱창본점			172	부곡길 110	20190809
+광석한우		20261218	148	광석면 논산평야로 1014	20160630
+교동홍양양꼬치	교동 홍양 양꼬치		48	교동3길 36	20240104
+구오			12	동일로 1414	20200529
+구오			17	하늘길 38	20111208
+구오			208	동탄역로 160	20260527
+구오			218	합포로 251	20180409
+구오			229	시청동4길 6	20220802
+구오			233	독립로 268	20261124
+구오			256	보목포로65번길 40	20260204
+구오			29	올림픽로 240	20080819
+구오			4	퇴계로 77	20190411
+구오			48	경상감영길 41	20260219
+구오			49	동부로 149	20240408
+구오			59	연남로 35	20190423
+구오			63	장제로249번길 9-11	20230704
+구오			65	길주로88번길 7	20140918
+구오			73	엑스포로 1	20210819
+구오			8	능동로 92	20180621
+구오			81	행궁로 30-1	20230707
+구오			84	황새울로360번길 42	20200501
+구오			87	평화로 525	20260316
+구오			96	포은대로 536	20170726
+구오		20240318	48	달구벌대로445길 44-25	20220804
+구오		20240426	4	소공로 63	20240418
+구오		20240711	155	온고을로 2	20240628
+구오		20240711	23	영중로 9	20240612
+구오		20240725	77	삼산로 288	20240719
+구오		20240808	45	중앙대로 124	20240730
+구오		20240822	34	센텀남대로 35	20240731
+구오		20241017	155	온고을로 2	20240924
+구오		20241026	34	센텀남대로 35	20240925
+구오		20241030	31	중앙대로 2	20240925
+구오		20241130	31	중앙대로 2	20241106
+구오		20241130	34	센텀남대로 35	20241106
+구오		20241212	34	센텀남대로 35	20241205
+구오		20250106	34	센텀남대로 35	20241219
+구오		20250206	234	무진대로 932	20250120
+구오		20250220	45	중앙대로 124	20250204
+구오		20250327	218	합포로 251	20250311
+구오		20250515	10	도봉로 62	20250422
+구오		20250605	103	경춘로 261	20250516
+구오		20250724	208	동탄역로 160	20250626
+구오		20250808	3	동소문로20길 16-9	20220812
+구오		20250917	28	압구정로 343	20250428
+구오		20251023	36	가야대로 772	20240829
+구오		20251127	141	만남로 43	20251112
+구오		20251206	103	경춘로 261	20251029
+구오		20260104	4	퇴계로 77	20251201
+구오		20260118	103	경춘로 261	20251210
+구오		20260129	103	경춘로 261	20260119
+구오		20260129	4	퇴계로 77	20260105
+구오		20260308	208	동탄역로 160	20260202
+구오		20260318	4	퇴계로 77	20260202
+구오		20260507	89	시민대로 180	20260421
+구오		20260530	208	동탄역로 160	20260428
+구오		20260709	4	남대문로 81	20260615
+구오		20260924	89	시민대로 180	20260825
+구오		20261015	4	퇴계로 77	20260930
+구오		20261024	89	시민대로 180	20260921
+구오		20261126	155	온고을로 2	20261105
+구오		20261216	29	올림픽로 300	20261022
+구오	구오(95)	20231117	197	아주1로 16	20190305
+구오	구오(GUO)		108	미사대로 750	20250305
+구오	구오(GUO)		21	길주로 300	20250520
+구오	구오(GUO)		23	영중로 15	20240711
+구오	구오(GUO)		234	무진대로 932	20250415
+구오	구오(GUO)		34	센텀남대로 35	20090217
+구오	구오(GUO)		45	중앙대로 124	20250221
+구오	구오(GUO)		5	이태원로54길 58-28	20260227
+구오	구오(GUO)		81	덕영대로 924	20180625
+구오	구오(GUO)	20240410	27	신반포로 176	20240329
+구오	구오(GUO)	20240613	4	남대문로 81	20240531
+구오	구오(GUO)	20241230	83	수성로 175	20240902
+구오	구오(GUO)	20250306	108	미사대로 750	20250228
+구오	구오(GUO)	20250710	6	광교중앙로 124	20250612
+구오	구오(GUO)	20250807	72	대덕대로 211	20250707
+구오	구오(GUO)	20251015	4	소공로 63	20240426
+구오	구오(GUO)	20260630	36	가야대로 772	20260527
+구오	구오(GUO)	20260806	31	중앙대로 2	20260714
+구오	구오(GUO)	20260827	27	신반포로 176	20260819
+구오	구오(GUO)	20260909	36	가야대로 772	20260805
+구오	구오(GUO)(한시적)	20250220	87	평화로 525	20250210
+구오	구오(GUO)(한시적)	20250619	87	평화로 525	20250528
+구오	구오(한시적)		28	도곡로 401	20261217
+구오	구오(한시적)	20241024	28	압구정로 343	20241007
+구오	구오(한시적)	20250427	28	압구정로 343	20250324
+구오	구오(한시적)	20250731	28	도곡로 401	20250722
+구오	구오(한시적)	20251124	28	테헤란로 517	20251029
+꿩박사			132	수안보면 수안보로 364	20131011
+나루213		20240712	23	여의나루로 117	20160415
+나안	나안(naan)		5	원효로 263	20261001
+대복족발			80	웅촌면 삼동로 1621	20090608
+동백감자탕			110	동백3로11번길 33	20240221
+동백감자탕			217	충장로 138	20210217
+땅콩들어간호떡	땅콩들어간 호떡	20261025	115	전곡읍 양연로 1510	20261012
+땅콩들어간호떡과땅콩붕어빵	땅콩 들어간 호떡과 땅콩붕어빵	20251026	115	전곡읍 양연로 1510	20251023
+똑똑푸드		20230309	60	함송로14번길 5-16	20210621
+뚱뎅이감자탕			108	미사강변동로 125	20010413
+띵똥김밥	띵똥 김밥		0	창경궁로29길 28	20011218
+띵똥와플			14	명지대2길 9	20160531
+띵똥와플			158	무왕로4길 18-1	20181102
+띵똥와플			21	신흥로52번길 35	20021203
+띵똥와플			7	마조로1길 32 (행당동	20110413
+띵똥와플건대점			8	능동로13길 10	20140707
+띵똥와플숙명여대점	띵똥와플 숙명여대점	20260827	5	청파로47길 84 (청파동2가	20060328
+띵똥와플오산세교점		20241224	105	수목원로 606	20141117
+띵똥와플중앙대점		20250421	24	흑석로 95-1	20090709
+라디			20	디지털로32다길 46	20230609
+라디	라디(RADI)		64	효서로 145	20260526
+롤로		20250210	178	들뫼길31길 12-21	20240919
+롤로	롤로(LOLLO)	20230224	38	분포로 145	20210527
+롤로	롤로(Rollo)		218	장장군로 35	20140313
+리앤		20230717	208	동탄대로 537	20210413
+명궁칼국수			157	구영4길 16-6	19800424
+명량간장게장마곡점	명량간장게장(주) 마곡점	20250522	17	공항대로 261	20170105
+목동돈가스			16	목동중앙본로7길 37-20	20131002
+목동돈가스			21	부천로96번길 81	20160120
+목동돈가스			59	용삼길 38	20260421
+목동돈가스			65	원적로96번길 11-1	20160108
+목동돈가스		20241031	21	지봉로 116	20160729
+목동돈가스	목동 돈가스(구일점)		20	구일로4길 33	20230605
+목동돈가스땅스부대찌개			63	시장로51번길 24	20170417
+목동돈까스			59	낙섬중로46번길 4	20200818
+목동돈까스			83	장안로89번길 44	20161021
+목동돈까스		20230811	63	경원대로1240번길 5-6	20160929
+목동돈까스	목동 돈까스		10	오패산로30길 6	20140214
+무릉족발			13	원일로21번길 6	20240711
+문경송어			177	산양면 산양로 40-30	19980728
+미온			171	흥해읍 초곡지구로127번길 2-2	20260313
+미온			225	안덕벌로 58	20201102
+미온			26	자유로 18	20261123
+미온	미온(MION)		139	금왕읍 덕금로 1177	20200501
+밀양장수돼지국밥			198	물금읍 화합길 40	20090120
+밀양장어마을	밀양장어 마을		196	산외면 산외강변로 425	20140117
+본죽횡성점			123	횡성읍 문정로 22	20090702
+봉학골오리			139	음성읍 용광로230번길 68	20120417
+봉학골황태전문점	봉학골 황태 전문점		26	무지개공원4길 5	20190701
+봉학골황태전문점	봉학골 황태 전문점	20260706	113	원곡면 가천중앙3길 38	20190701
+봉학골황태전문점	봉학골황태전문점(평택2호점)	20231106	26	소사2길 108	20030814
+부산			231	영산3길 29	19671208
+부산		20250911	226	중고개로141번길 11-6	20220913
+부산		20260401	181	진보면 진보로 111-2	19900608
+분식장			59	주안로 68	20260521
+분식장인		20250627	255	한림읍 한림로6길 23	20250113
+비젼			111	탄현면 성동로 36-30	20161222
+비젼			221	합덕읍 합우로 175-7	20111223
+비젼		20231020	195	장유로307번길 15	20230103
+비젼		20240318	59	인주대로 173	19931117
+빠삐		20251127	48	동성로4길 28-7	20240118
+사랑각			233	백서로125번길 35-1 (금동	20050804
+사랑각	사랑각(상무점)		234	시청로60번길 17-5 (치평동	20051215
+사랑각	사랑각(안산고잔점)		100	광덕2로 193-5	20260506
+사랑각	사랑각(첨단점)		237	첨단중앙로106번길 50	20070406
+사랑각김제신풍점			161	도작8길 45	20121107
+사랑각김해외동점	사랑각 김해외동점		195	함박로119번길 17	20070504
+사랑각대구동성로점	사랑각 대구동성로점		48	동성로4길 30	20200622
+사랑각동명점	사랑각 동명점		233	제봉로110번길 9-2	20260915
+사랑각둔산점	사랑각 둔산점		72	둔산로 32-27	20061107
+사랑각목포평화광장점			228	평화로73번길 23-1	20140611
+사랑각부산경성대점	사랑각 부산경성대점		38	용소로13번길 10	20010316
+사랑각부산서면점	사랑각 부산서면점		36	중앙대로680번가길 9	20150730
+사랑각수완점			237	수완로74번길 12-2	20130802
+사랑각순천조례점			230	남신월3길 6	20211209
+사랑각여수학동점	사랑각 여수 학동점		229	시청동4길 13	20160905
+사랑각용봉점	사랑각 용봉점		236	용봉택지로 80	20220720
+사랑각전북대점			156	명륜4길 17-2	20011222
+사랑각전주신시가지점	사랑각 전주신시가지점		155	홍산중앙로 35	20150803
+사랑각창원상남점	사랑각 창원상남점		45	마디미동로 35	20200622
+사랑각천안두정점			142	원두정7길 14	20051102
+사랑각천안신부점			141	먹거리10길 10	20230503
+사창역열차카페	사창역 열차카페		248	몽탄면 우명길 104	20241120
+새명동구우미닭갈비			19	시청길10번길 16	20100405
+새장승포맛집			197	능포로2길 63	20061019
+새장승포식당			197	장승포로2길 19	19890213
+샵족발			183	청도읍 청화로 100	20160728
+샵족발울진후포점			189	후포면 삼율6길 16-9	20180418
+서동막걸리			161	신풍길 183	20110513
+서동막걸리국수		20250714	158	서동로4길 22-1	20210305
+성복실비식당		20230418	220	북성로 337	20050906
+숨길		20230519	111	조리읍 봉천로 49-1	20220427
+시장복어			56	화원읍 비슬로512길 66	20240711
+쌍용돌판구이		20240328	142	월봉10길 18	20070730
+아꼼			232	광양읍 서평10길 37	20200615
+앞마을생고기		20240701	12	공릉로 139	20160718
+양양인사이드	양양 인사이드		131	현남면 인구중앙길 93	20230531
+양양인심양양표고어묵	'양양인심' 양양표고어묵(2024년 송이연어축제)	20241006	131	양양읍 남문리 226-2 외 3필지	20240924
+언양홍선당고로케	언양(서울방향휴게소)홍선당고로케		80	언양읍 경부고속도로 44	20180614
+영흥샤브			68	영흥면 영흥로 259	20261211
+오숙성갈비			158	동서로 532	20260624
+옹막골			76	함월로 96	20230912
+용강포레			219	동읍 의창대로 449-7	20220627
+원츠		20231204	89	관평로182번길 23	20211029
+윌비			19	삭주로 96-1	20021016
+윌비	윌비(will.B)	20250306	28	강남대로158길 26	20210316
+유정곱창			212	중앙로 307-11	20120224
+유정곱창		20250210	3	화랑로5길 54	20030515
+유정곱창	유정곱창(안스우스)	20240215	212	양촌길 158	20211118
+육식파			34	중동1로19번길 10	20180802
+육식파			39	모분재로 24	20260109
+육식파		20250328	228	용당로331번길 13	20240719
+읏챠탕후루		20231022	192	거창읍 거함대로 3372-60	20231018
+읏챠탕후루		20231118	192	거창읍 심소정길 39-36	20231116
+읏챠탕후루		20240322	192	거창읍 중앙로 140	20230823
+의송식당		20250805	178	압량읍 의송길 94	20030207
+자쿠		20250502	139	음성읍 중앙로 100	20180130
+장유숯불고기		20230117	195	장유로334번길 18	20130916
+장흥우리병원중앙장례식장			244	장흥읍 남부관광로 6	20060330
+재인fb	재인F&B		110	금화로108번길 36-3	20220818
+전국5大짬뽕하오치			64	임학서로 5	20140120
+전국5대교동짬뽕			228	원산로85번길 17	20131111
+전국5대교동짬뽕	전국5대 교동짬뽕	20241030	145	구시3길 19	20070503
+전국5대직화교동짬뽕			101	마상로 144	20031202
+전국5대짬뽕			86	산성대로93번길 28	20171215
+전국5대짬뽕	전국5대짬뽕(연화산)		84	서판교로58번길 14	20120224
+전국5대짬뽕교동짬뽕			99	항가울로 166	20020807
+전국5대짬뽕교동짬뽕	전국5대짬뽕 교동짬뽕		81	세지로 407-1	19900615
+전국5대짬뽕교동짬뽕	전국5대짬뽕 교동짬뽕		87	비우로 106-1	19910320
+전국5대짬뽕명가교동짬뽕		20251125	103	갈매순환로204번길 7-4	20180220
+전국5대짬뽕연화산			208	금곡로 257	20091020
+전국5대짬뽕연화산	전국5대짬뽕 연화산		6	매영로345번길 95	20261030
+전국5대짬뽕연화산	전국5대짬뽕 연화산	20261030	6	매영로345번길 95	20140304
+전국5대짬뽕홍시부평점	전국5대짬뽕 홍시 부평점		63	배곶로 70	20181120
+정성라멘		20230525	28	테헤란로52길 21	20210204
+정성라멘		20260821	28	언주로150길 14	20230511
+정성라멘송파점	정성라멘 송파점	20230614	29	양재대로64길 28	20220413
+정성라멘압구정점	정성라멘 압구정점	20230525	28	테헤란로52길 21	20210310
+정성일미		20251215	88	수출대로31길 18	20230713
+제내			50	외동읍 내외로 620-9	20090122
+제족족발			106	군포로456번길 13	20190129
+제족족발			208	동탄대로6길 9	20200212
+즉떡연구소			146	배방읍 호서로79번길 5	20240227
+진흥국수		20260713	9	겸재로 207	20240517
+짜이			50	백율로 36	20000725
+책방오다			243	화순읍 알메로 5	20240216
+책방오론도론			255	조천읍 신촌7길 24	20240129
+책방오월			40	수영로607번길 28	20230102
+책방오월		20230628	40	민락로13번길 21	20160601
+책방오월		20230731	40	민락로13번길 21	20230628
+책방오월		20240807	40	민락로13번길 21	20230905
+책속의커피		20260126	114	사우중로 79	20180720
+책속의커피	책속의 커피		114	사우중로 79	20260127
+초옹장			209	남양읍 역골중앙로41번길 39	20260227
+충장로가든			167	팔덕면 강천산길 85	20081127
+충장로길맥주		20250410	233	서석로 34-4 (광산동	20080306
+충장로도깨비장터		20260502	233	충장로46번길 3	20260430
+충장로도깨비장터	충장로 도깨비장터	20260606	233	충장로46번길 3	20260604
+충장로설렁탕			233	충장로58번길 3	20160401
+충장로이레보쌈			217	충장로82번길 18	19911218
+컵컵샐러드		20261216	29	가락로 148	20240627
+킹콩안정점			26	팽성읍 안정쇼핑로 16	20190404
+타티			219	용지로285번길 1	20241107
+토원			171	우현동 186	20041213
+토원		20261024	171	창포동 557-1 우창동 마장지 일원	20261014
+토원	토원(포항시새마을부녀회)	20231026	170	희망대로 814	20231025
+팔합곱창		20231130	0	진흥로 483	19930511
+편백국수			23	국제금융로8길 25	20240315
+퐁당대구만촌점			54	화랑로 122	20240415
+풋풋야탑점	풋풋 야탑점		84	야탑로167번길 13	20221114
+피쯔			36	전포대로246번길 13-6	20190128
+한보			228	영산로 155	19890111
+한양흑염소			2	전농로 48	19920420
+한양흑염소		20231226	119	감추5길 13-6	20010801
+한양흑염소		20250417	2	전농로 48	20171123
+함평축산업협동조합		20250506	249	함평읍 곤재로 27	20250401
+함평축산업협동조합		20251109	249	함평읍 곤재로 27	20251013
+함평축산업협동조합		20260505	249	함평읍 함장로 1160	20260417
+함평축산업협동조합		20261108	249	함평읍 함장로 1160	20261013
+횡성쭈꾸미			123	횡성읍 읍하로37번길 10	20181002
