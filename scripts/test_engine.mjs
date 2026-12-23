@@ -1,4 +1,5 @@
-import { Engine } from '../src/engine.mjs';
+import { Engine, recheck } from '../src/engine.mjs';
+import { ics, slots } from '../src/plan.mjs';
 import { truth } from '../src/clock.mjs';
 import fs from 'fs';
 globalThis.fetch = async (u) => {
@@ -48,5 +49,42 @@ X.forEach(([h, f], i) => {
     console.log('유통기한 실패', i);
   }
 });
+// 지켜보던 집이 문을 닫으면 알림 대상이 되고, 그대로인 집은 빠진다
+{
+  const L = await recheck(
+    [
+      { name: '진정생고기', n: '진정생고기', g: '충청북도 청주시', s: 'open' },
+      { name: '난포', n: '난포', g: '서울특별시 성동구', s: 'open' },
+    ],
+    E,
+  );
+  if (
+    L.filter((x) => x.now !== x.s)
+      .map((x) => x.name + x.now)
+      .join() !== '진정생고기closed'
+  ) {
+    bad++;
+    console.log('다시 확인 실패', L);
+  }
+}
+// 가는 날: 이미 지난 토요일 점심은 다음 주로 넘기고, 달력 파일은 한 줄 75바이트를 넘지 않는다
+{
+  const S = slots(new Date(2026, 11, 26, 13)),
+    c = ics('https://example.com/', {
+      id: 'p1',
+      at: S[0].at,
+      g: '서울특별시 성동구',
+      items: [{ name: '난포' }, { name: '성수명당 가나다라마바사아자차카타파하' }],
+    });
+  if (
+    S[0].at !== '2027-01-02T12:00' ||
+    S[1].at !== '2026-12-26T18:00' ||
+    c.split('\r\n').some((l) => Buffer.byteLength(l) > 75) ||
+    !c.includes('TRIGGER:-PT3H')
+  ) {
+    bad++;
+    console.log('가는 날 실패', S, c);
+  }
+}
 console.log(bad ? `실패 ${bad}` : `${T.length + X.length}개 입력 모두 통과`);
 process.exit(bad ? 1 : 0);

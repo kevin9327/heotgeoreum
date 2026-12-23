@@ -290,3 +290,18 @@ export class Engine {
     return { regs, items: found.sort((a, b) => o[a.s] - o[b.s]) };
   }
 }
+// 약속한 집과 지켜보는 집 [{ n, name, g, s }]을 지금 자료로 다시 판정한다. 서비스 워커가 쓴다
+export const recheck = async (L, E) => {
+  await Promise.all([E.meta(), E.known()]);
+  return Promise.all(
+    L.map(async (x) => ({
+      ...x,
+      now: (
+        await E.judge(
+          { name: x.name, n: x.n, w: 3 },
+          E.m.sgg.filter((g) => g.startsWith(x.g)),
+        )
+      ).s,
+    })),
+  );
+};

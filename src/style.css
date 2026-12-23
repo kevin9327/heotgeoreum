@@ -995,3 +995,70 @@ footer p + p {
   color: #fff;
   font-size: 17px;
 }
+/* 가는 날 */
+.plan {
+  margin-top: 40px;
+  padding: 20px 18px 22px;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+}
+.plan > p {
+  margin-top: 6px;
+  max-width: 34em;
+}
+.plan fieldset {
+  border: 0;
+  padding: 0;
+  margin: 18px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.plan legend {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.pk {
+  position: relative;
+  cursor: pointer;
+}
+.pk input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.pk span {
+  display: block;
+  border: 1px solid var(--ink);
+  padding: 10px 14px;
+  min-height: 46px;
+}
+.pk input:checked + span {
+  background: var(--ink);
+  color: #fff;
+}
+.pk input:focus-visible + span {
+  box-shadow: 0 0 0 3px var(--tape);
+}
+.plan input[type='datetime-local'] {
+  border: 1px solid var(--ink);
+  background: transparent;
+  padding: 10px 12px;
+  min-height: 46px;
+}
+.plan > .cta {
+  margin-top: 20px;
+}
+.plan .act {
+  margin-top: 12px;
+  gap: 8px 18px;
+}
+.act .cta {
+  background: var(--ink);
+  padding: 12px 20px;
+  text-decoration: none;
+}
+#watch .list p .st {
+  margin-left: 8px;
+}

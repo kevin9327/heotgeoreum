@@ -2,6 +2,7 @@ import { Engine } from './engine.mjs';
 import { shop, esc, ymd } from './shop.mjs';
 import { addSaid, saidLine } from './said.mjs';
 import { truth, verdict, clockHtml, runClock } from './clock.mjs';
+import { plans, savePlans, planForm, planDone, saveIcs, google, recheck, names, when } from './plan.mjs';
 const root = document.documentElement.dataset.root,
   E = new Engine(root + 'data/'),
   $ = (s) => document.querySelector(s);
@@ -26,6 +27,41 @@ const save = (w) => {
   try {
     localStorage.setItem(WK, JSON.stringify(w));
   } catch {}
+};
+const HOME = new URL(root, location.href).href.split('#')[0];
+// 약속한 집과 지켜보는 집을 서비스 워커에 넘긴다. 알림을 허락했을 때만 쓴다
+const box = () => [
+  ...new Map(
+    [...watch(), ...plans().flatMap((p) => p.items.map((x) => ({ ...x, g: x.g || p.g })))]
+      .filter((x) => x.n)
+      .map((x) => [x.n + x.g, { n: x.n, name: x.name, g: x.g || '', s: x.s }]),
+  ).values(),
+];
+const tell = async (first) => {
+  if (!('serviceWorker' in navigator)) return;
+  (await navigator.serviceWorker.ready).active.postMessage({ box: box(), first });
+};
+// 주기 확인은 홈 화면에 설치한 안드로이드 크롬에서만 된다. 안 되는 곳에서는 단추를 보이지 않는다
+const canPush = async () => {
+  try {
+    if (!('Notification' in window) || !('serviceWorker' in navigator)) return false;
+    return (
+      'periodicSync' in (await navigator.serviceWorker.ready) &&
+      (await navigator.permissions.query({ name: 'periodic-background-sync' })).state === 'granted'
+    );
+  } catch {
+    return false;
+  }
+};
+const pushOn = async (b) => {
+  if ((await Notification.requestPermission()) !== 'granted') {
+    b.textContent = '브라우저에서 알림이 막혀 있습니다';
+    return;
+  }
+  await (await navigator.serviceWorker.ready).periodicSync.register('heot-check', { minInterval: 864e5 });
+  await tell(true);
+  b.textContent = '알림을 켰습니다';
+  b.disabled = true;
 };
 const f = $('#ask');
 if (f) {
@@ -79,8 +115,9 @@ if (f) {
         (hit.length
           ? `<div class="street fall"><div class="lane">${hit.map((x, i) => shop({ ...x, cap: `<b>${LABEL[x.s]}</b>${esc((x.addr || '').split(' ').slice(1, 4).join(' '))}`, href: '#i' + i }, i)).join('')}</div></div>`
           : '') +
-        `<div class="wrap"><ul class="list">${hit.map((x, i) => row(x, i)).join('')}</ul>${un.length ? `<p class="src">대장에서 못 찾은 이름: ${un.map((x) => esc(x.name)).join(', ')}. 간판과 등록 상호가 다르거나, 식당이 아닌 말일 수 있습니다.</p>` : ''}${ask(hit, regs)}${alts || ''}<div class="act" style="margin-top:14px"><button type="button" id="share">이 결과 보내기</button></div><p class="src">인허가 대장 ${E.m.date.replace(/-/g, '. ')} 갱신분. 휴업, 임시휴무, 영업시간은 대장에 나오지 않습니다.</p></div>`;
+        `<div class="wrap"><ul class="list">${hit.map((x, i) => row(x, i)).join('')}</ul>${un.length ? `<p class="src">대장에서 못 찾은 이름: ${un.map((x) => esc(x.name)).join(', ')}. 간판과 등록 상호가 다르거나, 식당이 아닌 말일 수 있습니다.</p>` : ''}${planForm(hit)}${ask(hit, regs)}${alts || ''}<div class="act" style="margin-top:14px"><button type="button" id="share">이 결과 보내기</button></div><p class="src">인허가 대장 ${E.m.date.replace(/-/g, '. ')} 갱신분. 휴업, 임시휴무, 영업시간은 대장에 나오지 않습니다.</p></div>`;
       runClock(out, hit, T);
+      bindPlan(hit, regs);
       $('#rh').focus({ preventScroll: true });
       out.scrollIntoView({ block: 'start' });
       $('#share').onclick = async (e) => {
@@ -117,6 +154,7 @@ if (f) {
               w = watch().filter((y) => y.n !== x.n);
             w.push({ n: x.n, name: x.name, g: regs.length === 1 ? regs[0] : (x.addr || '').split(' ').slice(0, 2).join(' '), s: x.s, d: E.m.date });
             save(w);
+            tell();
             b.textContent = '지켜보는 중';
             b.disabled = true;
             drawWatch();
@@ -127,6 +165,50 @@ if (f) {
     } finally {
       btn.disabled = false;
     }
+  };
+  // 가는 날을 정하고 달력으로 넘긴다
+  const bindPlan = (hit, regs) => {
+    const p = $('#plan');
+    if (!p) return;
+    const pd = $('#pd');
+    p.onchange = (e) => {
+      if (e.target.name === 'd') pd.hidden = !!e.target.value;
+    };
+    p.onsubmit = async (e) => {
+      e.preventDefault();
+      const F = new FormData(p),
+        at = F.get('d') || pd.value,
+        items = F.getAll('s').map((i) => {
+          const x = hit[+i];
+          return { n: x.n, name: x.name, s: x.s, g: (x.addr || '').split(' ').slice(0, 2).join(' ') };
+        }),
+        done = $('#pdone');
+      if (!items.length || !(Date.parse(at) > Date.now())) {
+        done.innerHTML = `<p class="fact">${items.length ? '지금보다 뒤의 시각을 골라 주세요.' : '갈 집을 하나 이상 골라 주세요.'}</p>`;
+        return;
+      }
+      const q = { id: 'p' + Date.now(), at, g: common(items.map((x) => x.g)), items };
+      savePlans([...plans(), q]);
+      tell();
+      done.innerHTML = planDone(HOME, q, await canPush());
+      bindCal(done);
+      drawWatch();
+    };
+  };
+  // 갈 집이 모두 한 시군구면 시군구, 아니면 시도까지만 같이 넘긴다
+  const common = (G) => (G.every((g) => g === G[0]) ? G[0] : G.every((g) => g.split(' ')[0] === G[0].split(' ')[0]) ? G[0].split(' ')[0] : '');
+  const bindCal = (el) => {
+    el.querySelectorAll('[data-ics]').forEach(
+      (b) =>
+        (b.onclick = () => {
+          saveIcs(
+            HOME,
+            plans().find((p) => p.id === b.dataset.ics),
+          );
+          b.textContent = '달력 파일을 열어 저장하세요';
+        }),
+    );
+    el.querySelectorAll('[data-push]').forEach((b) => (b.onclick = () => pushOn(b)));
   };
   // 큰 글씨: 이 답의 유통기한. 날짜를 댈 수 없으면 폐업 수만 알린다
   const top = (T, count, hit) => {
@@ -174,7 +256,9 @@ if (f) {
     if (h.get('q')) {
       t.value = h.get('q');
       setTimeout(() => {
-        sel.value = h.get('r') || '';
+        const r = h.get('r') || '';
+        if (r && ![...sel.options].some((o) => o.value === r)) sel.add(new Option(r, r));
+        sel.value = r;
         run();
       }, 600);
     }
@@ -200,34 +284,65 @@ if (f) {
   };
   const drawWatch = async () => {
     const w = watch(),
+      P = plans(),
       b = $('#watch');
     if (!b) return;
     b.dataset.empty ??= b.innerHTML;
     const bk = $('#back');
     bk.dataset.empty ??= bk.innerHTML;
-    if (!w.length) {
+    if (!w.length && !P.length) {
       b.innerHTML = b.dataset.empty;
       bk.innerHTML = bk.dataset.empty;
       return;
     }
     try {
       await Promise.all([E.meta(), E.known()]);
-      const L = await Promise.all(
-        w.map(async (y) => ({
-          ...(await E.judge(
-            { name: y.name, n: y.n, w: 3 },
-            E.m.sgg.filter((g) => g.startsWith(y.g)),
-          )),
-          was: y.s,
-        })),
-      );
+      const again = (A) =>
+        Promise.all(
+          A.map(async (y) => ({
+            ...(await E.judge(
+              { name: y.name, n: y.n, w: 3 },
+              E.m.sgg.filter((g) => g.startsWith(y.g)),
+            )),
+            was: y.s,
+          })),
+        );
+      const L = await again(w),
+        Q = await Promise.all(P.map(async (p) => ({ ...p, L: await again(p.items) })));
+      const state = (p) => {
+        const bad = p.L.filter((x) => x.s !== x.was || x.s === 'closed');
+        return bad.length
+          ? `<b>${bad.map((x) => `${esc(x.name)} ${LABEL[x.s]}`).join(', ')}</b>`
+          : p.L.every((x) => x.s === 'open')
+            ? '모두 영업 중으로 나옵니다'
+            : '정한 날과 달라진 집이 없습니다';
+      };
       const diff = L.filter((x) => x.s !== x.was);
-      bk.innerHTML = `지켜보는 집 <b>${L.length}곳</b>: ${diff.length ? `${diff.map((x) => `${esc(x.name)} ${LABEL[x.s]}`).join(', ')}, 지난번과 달라졌습니다.` : '지난번 확인한 뒤로 달라진 집이 없습니다.'} <a href="#watch">목록 보기</a>`;
-      b.innerHTML = `<h2>지켜보는 집</h2><ul class="list">${L.map((x, i) => `<li><span class="nm">${esc(x.name)}</span><span class="st ${x.s}">${LABEL[x.s]}</span><p>${x.s !== x.was ? '지난번과 달라졌습니다. ' : '지난번과 같습니다. '}${esc(x.addr || '')}</p><div class="act"><button type="button" data-x="${i}">그만 보기</button></div></li>`).join('')}</ul>`;
+      const next = Q[0];
+      bk.innerHTML = next
+        ? `<b>${when(next.at)}</b>에 갈 ${esc(names(next.items))}: ${state(next)}. <a href="${esc(recheck(HOME, next))}">다시 확인</a>`
+        : `지켜보는 집 <b>${L.length}곳</b>: ${diff.length ? `${diff.map((x) => `${esc(x.name)} ${LABEL[x.s]}`).join(', ')}, 지난번과 달라졌습니다.` : '지난번 확인한 뒤로 달라진 집이 없습니다.'} <a href="#watch">목록 보기</a>`;
+      b.innerHTML = `${Q.length ? `<h2>가기로 한 날</h2><ul class="list">${Q.map((p) => `<li><span class="nm">${when(p.at)}</span><p>${p.L.map((x) => `${esc(x.name)} <span class="st ${x.s}">${LABEL[x.s]}</span>`).join('<br>')}</p><div class="act"><a href="${esc(recheck(HOME, p))}">지금 다시 확인</a><button type="button" data-ics="${p.id}">휴대폰 달력에 넣기</button><a href="${esc(google(HOME, p))}" target="_blank" rel="noopener">구글 캘린더</a><button type="button" data-p="${p.id}">지우기</button></div></li>`).join('')}</ul>` : ''}${L.length ? `<h2${Q.length ? ' style="margin-top:44px"' : ''}>지켜보는 집</h2>` : ''}<ul class="list"${L.length ? '' : ' hidden'}>${L.map((x, i) => `<li><span class="nm">${esc(x.name)}</span><span class="st ${x.s}">${LABEL[x.s]}</span><p>${x.s !== x.was ? '지난번과 달라졌습니다. ' : '지난번과 같습니다. '}${esc(x.addr || '')}</p><div class="act"><button type="button" data-x="${i}">그만 보기</button></div></li>`).join('')}</ul>`;
+      if (await canPush()) {
+        b.insertAdjacentHTML(
+          'beforeend',
+          '<div class="act" style="margin-top:16px"><button type="button" data-push>그사이 문 닫으면 알림 받기</button></div>',
+        );
+      }
+      bindCal(b);
+      b.querySelectorAll('[data-p]').forEach(
+        (q) =>
+          (q.onclick = () => {
+            savePlans(plans().filter((p) => p.id !== q.dataset.p));
+            tell();
+            drawWatch();
+          }),
+      );
       b.querySelectorAll('[data-x]').forEach(
         (q) =>
           (q.onclick = () => {
             save(watch().filter((_, i) => i != q.dataset.x));
+            tell();
             drawWatch();
           }),
       );
@@ -238,4 +353,5 @@ if (f) {
   drawWatch();
 }
 
-if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register(root + 'sw.js').catch(() => {});
+if ('serviceWorker' in navigator && location.protocol !== 'file:')
+  navigator.serviceWorker.register(root + 'sw.js', { type: 'module' }).catch(() => {});
